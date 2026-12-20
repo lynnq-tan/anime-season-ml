@@ -28,7 +28,7 @@ const html = htm.bind(h);
 
 const PAGINAS = [
   ['visao', 'Visão geral'], ['estudios', 'Estúdios'], ['generos', 'Gêneros'],
-  ['temporadas', 'Temporadas'], ['titulos', 'Títulos']
+  ['temporadas', 'Temporadas'], ['titulos', 'Títulos'], ['analise', 'Análise']
 ];
 
 function contar(items, chave) {
@@ -182,6 +182,43 @@ function PaginaTitulos({ items }) {
   </div>`;
 }
 
+function PaginaAnalise({ historico }) {
+  const rotulo = s => `${s.season} ${s.season_year}`;
+  const serie = chave => historico.map(s => [rotulo(s), chave(s.items)]);
+  const generosTop = contar(historico.flatMap(s => s.items), i => i.genres).slice(0, 5).map(g => g[0]);
+  const linhasGenero = generosTop.map(g => [g, ...historico.map(s =>
+    s.items.filter(i => (i.genres || []).includes(g)).length)]);
+  const estudiosTop = contar(historico.flatMap(s => s.items), i => i.studios).slice(0, 5).map(g => g[0]);
+  const linhasEstudio = estudiosTop.map(g => [g, ...historico.map(s =>
+    s.items.filter(i => (i.studios || []).includes(g)).length)]);
+  const contagens = historico.map(s => s.count);
+  const mediaRecente = media(contagens.slice(-4));
+  const tendencia = contagens.length > 1 ? contagens[contagens.length - 1] - contagens[0] : 0;
+  return html`<div class="space-y-5">
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+      ${[['Temporadas', historico.length],
+         ['Média recente', fmt(mediaRecente, 0) + ' animes'],
+         ['Tendência', (tendencia >= 0 ? '+' : '') + tendencia],
+         ['Previsão simples', fmt(mediaRecente, 0) + ' animes']]
+        .map(([r, v]) => html`
+        <div class="bg-white rounded-2xl border border-rosa/50 p-4 shadow-sm" title="${r}: ${v}">
+          <div class="text-sm">${r}</div><div class="text-2xl font-black text-rosaforte">${v}</div>
+        </div>`)}
+    </div>
+    <main class="grid md:grid-cols-2 gap-5">
+      <${Grafico} titulo="Lançamentos por temporada" dados=${serie(items => items.length)} limite=${20} />
+      <${Grafico} titulo="Nota média por temporada" dados=${serie(items => Math.round(media(items.map(i => i.average_score).filter(x => x != null))))} limite=${20} />
+      <${Grafico} titulo="Adultos por temporada" dados=${serie(items => items.filter(i => i.is_adult).length)} limite=${20} />
+      <${Grafico} titulo="Estúdios ativos por temporada" dados=${serie(items => contar(items, i => i.studios).length)} limite=${20} />
+    </main>
+    <${Tabela} titulo="Gêneros líderes ao longo das temporadas"
+      colunas=${['Gênero', ...historico.map(rotulo)]} linhas=${linhasGenero} />
+    <${Tabela} titulo="Estúdios líderes ao longo das temporadas"
+      colunas=${['Estúdio', ...historico.map(rotulo)]} linhas=${linhasEstudio} />
+    <p class="text-sm">Previsão simples é a média das últimas quatro temporadas, só como linha de base até o motor em Rust chegar, pyon pyon.</p>
+  </div>`;
+}
+
 function App() {
   const [historico, setHistorico] = useState(null);
   const [erro, setErro] = useState(null);
@@ -223,6 +260,7 @@ function App() {
     ${pagina === 'generos' && html`<${PaginaGeneros} items=${items} />`}
     ${pagina === 'temporadas' && html`<${PaginaTemporadas} historico=${historico} />`}
     ${pagina === 'titulos' && html`<${PaginaTitulos} items=${items} />`}
+    ${pagina === 'analise' && html`<${PaginaAnalise} historico=${historico} />`}
     <footer class="mt-8 text-sm">Lynnq-tan com Mateus, doki doki. Dados da AniList, coleta semanal via CI.</footer>`;
 }
 render(html`<${App} />`, document.getElementById('app'));
