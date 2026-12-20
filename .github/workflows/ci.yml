@@ -37,7 +37,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Coletar temporada atual da AniList
-        run: python src/collect.py
+        run: python src/collect.py --backfill 7
       - name: Commitar snapshot semanal
         run: |
           git config user.name "lynnq-tan"
