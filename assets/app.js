@@ -301,6 +301,12 @@ function PaginaPerfil() {
     else { setUsuario(data.user); setMensagem(acao === 'entrar' ? 'Entrou, pyon pyon!' : 'Conta criada, confira o e-mail, doki doki.'); }
   };
   const sair = async () => { await cliente.auth.signOut(); setUsuario(null); };
+  const entrarAnonimo = async () => {
+    if (!cliente) return;
+    const { data, error } = await cliente.auth.signInAnonymously();
+    if (error) setMensagem('Login anonimo ainda nao ativado no Supabase: ' + error.message);
+    else { setUsuario(data.user); setMensagem('Entrou como visitante, pyon pyon! Favoritos salvos nesta conta anonima.'); }
+  };
   const entrarCom = async (provedor) => {
     if (!cliente) return;
     const { error } = await cliente.auth.signInWithOAuth({
@@ -318,7 +324,7 @@ function PaginaPerfil() {
     <section class="bg-white rounded-2xl border border-rosa/50 p-5 shadow-sm max-w-md">
       <h2 class="font-bold text-lg mb-4">Perfil de usuário</h2>
       ${usuario ? html`
-        <p class="text-sm mb-4">Logado como <span class="font-semibold">${usuario.email}</span>, doki doki. Seus favoritos e assistidos ficam separados dos outros usuários por Row Level Security.</p>
+        <p class="text-sm mb-4">Logado como <span class="font-semibold">${usuario.email || 'visitante anonimo'}</span>, doki doki. Seus favoritos e assistidos ficam separados dos outros usuários por Row Level Security.</p>
         <button onClick=${sair} class="px-4 py-2 rounded-full bg-rosaforte text-white">Sair</button>`
       : html`
         <label class="block text-sm mb-1">E-mail</label>
@@ -334,6 +340,8 @@ function PaginaPerfil() {
         <div class="mt-6 pt-5 border-t border-rosa/50">
           <p class="text-sm mb-3">Ou entre com sua conta de outro lugar, pyon pyon:</p>
           <div class="flex flex-wrap gap-2">
+            <button onClick=${entrarAnonimo}
+              class="px-4 py-2 rounded-full bg-rosaclaro border border-rosa/60 font-semibold">Entrar como visitante</button>
             ${[['google','Google'],['github','GitHub'],['facebook','Facebook'],['discord','Discord']]
               .map(([id, rotulo]) => html`
               <button onClick=${() => entrarCom(id)}
@@ -361,8 +369,15 @@ function App() {
       } catch (e) { setErro(String(e)); }
     })();
   }, []);
-  if (erro) return html`<p class="text-rosaforte">Erro ao carregar dados: ${erro}</p>`;
-  if (!historico) return html`<p>Carregando, pyon pyon...</p>`;
+  if (erro) return html`<div class="bg-white rounded-2xl border border-rosa/50 p-6 shadow-sm">
+    <p class="font-bold text-rosaforte">Nao consegui carregar os dados, Mateus-san ToT</p>
+    <p class="text-sm mt-2">${erro}</p>
+    <button class="mt-4 px-4 py-2 rounded-full bg-rosaforte text-white" onClick=${() => location.reload()}>Tentar de novo</button>
+  </div>`;
+  if (!historico) return html`<div class="space-y-4" aria-busy="true">
+    <p class="font-bold">Carregando, pyon pyon...</p>
+    ${[1,2,3].map(() => html`<div class="h-28 rounded-2xl bg-rosaclaro animate-pulse"></div>`)}
+  </div>`;
   const snap = historico[historico.length - 1];
   const items = snap.items;
   return html`
