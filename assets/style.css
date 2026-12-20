@@ -7,3 +7,12 @@ body { background: linear-gradient(180deg, #fff8fb, #fde7f0 240px, #fff8fb); col
   section:hover, .cartao:hover { box-shadow: 0 8px 24px rgba(231,84,128,.16); }
   nav a { transition: background .15s ease, color .15s ease; }
   ::selection { background: #f7a8c4; }
+
+:focus-visible { outline: 3px solid #e75480; outline-offset: 2px; border-radius: 8px; }
+button { cursor: pointer; transition: filter .15s ease, transform .1s ease; }
+button:hover { filter: brightness(1.06); }
+button:active { transform: scale(.98); }
+@media (max-width: 640px) {
+  nav a { padding: .45rem .8rem; font-size: .9rem; }
+  h1 { font-size: 1.6rem; }
+}
