@@ -1,0 +1,102 @@
+{
+  "temporadas": [
+    {
+      "season": "SPRING",
+      "season_year": 2025,
+      "total": 157,
+      "nota_media": 66.33,
+      "adultos": 14,
+      "estudios_ativos": 118,
+      "genero_lider": "Comedy",
+      "genero_lider_total": 58,
+      "estudio_lider": "MAPPA",
+      "estudio_lider_total": 3
+    },
+    {
+      "season": "SUMMER",
+      "season_year": 2025,
+      "total": 165,
+      "nota_media": 68.07,
+      "adultos": 15,
+      "estudios_ativos": 135,
+      "genero_lider": "Comedy",
+      "genero_lider_total": 62,
+      "estudio_lider": "CloverWorks",
+      "estudio_lider_total": 4
+    },
+    {
+      "season": "FALL",
+      "season_year": 2025,
+      "total": 164,
+      "nota_media": 67.39,
+      "adultos": 18,
+      "estudios_ativos": 127,
+      "genero_lider": "Action",
+      "genero_lider_total": 60,
+      "estudio_lider": "MAPPA",
+      "estudio_lider_total": 5
+    },
+    {
+      "season": "WINTER",
+      "season_year": 2026,
+      "total": 137,
+      "nota_media": 68.16,
+      "adultos": 13,
+      "estudios_ativos": 114,
+      "genero_lider": "Fantasy",
+      "genero_lider_total": 58,
+      "estudio_lider": "Studio DEEN",
+      "estudio_lider_total": 3
+    },
+    {
+      "season": "SPRING",
+      "season_year": 2026,
+      "total": 138,
+      "nota_media": 67.72,
+      "adultos": 16,
+      "estudios_ativos": 100,
+      "genero_lider": "Comedy",
+      "genero_lider_total": 51,
+      "estudio_lider": "TMS Entertainment",
+      "estudio_lider_total": 7
+    },
+    {
+      "season": "SUMMER",
+      "season_year": 2026,
+      "total": 159,
+      "nota_media": 68.64,
+      "adultos": 14,
+      "estudios_ativos": 129,
+      "genero_lider": "Fantasy",
+      "genero_lider_total": 68,
+      "estudio_lider": "Studio DEEN",
+      "estudio_lider_total": 4
+    },
+    {
+      "season": "FALL",
+      "season_year": 2026,
+      "total": 135,
+      "nota_media": 68.74,
+      "adultos": 13,
+      "estudios_ativos": 101,
+      "genero_lider": "Action",
+      "genero_lider_total": 54,
+      "estudio_lider": "J.C.STAFF",
+      "estudio_lider_total": 4
+    },
+    {
+      "season": "WINTER",
+      "season_year": 2027,
+      "total": 106,
+      "nota_media": null,
+      "adultos": 9,
+      "estudios_ativos": 92,
+      "genero_lider": "Action",
+      "genero_lider_total": 41,
+      "estudio_lider": "J.C.STAFF",
+      "estudio_lider_total": 5
+    }
+  ],
+  "previsao_simples_proxima_temporada": 134,
+  "metodo_previsao": "media das ultimas quatro temporadas, linha de base"
+}
