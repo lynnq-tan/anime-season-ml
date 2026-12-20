@@ -7,7 +7,7 @@ const PAGINAS = [
   ['visao', 'Visão geral', 'index.html'], ['estudios', 'Estúdios', 'estudios.html'],
   ['generos', 'Gêneros', 'generos.html'], ['temporadas', 'Temporadas', 'temporadas.html'],
   ['titulos', 'Títulos', 'titulos.html'], ['analise', 'Análise', 'analise.html'],
-  ['recomendacao', 'Recomendação', 'recomendacao.html'], ['perfil', 'Perfil', 'perfil.html']
+  ['recomendacao', 'Recomendação', 'recomendacao.html'], ['perfil', 'Perfil', 'perfil.html'], ['chat', 'Chat global', 'chat.html']
 ];
 
 function contar(items, chave) {
@@ -352,6 +352,68 @@ function PaginaPerfil() {
     </section>`;
 }
 
+function PaginaChat() {
+  const [mensagens, setMensagens] = useState([]);
+  const [texto, setTexto] = useState('');
+  const [nome, setNome] = useState('');
+  const [usuario, setUsuario] = useState(null);
+  const [aviso, setAviso] = useState('');
+  const cfg = window.SUPABASE_CONFIG || {};
+  const cliente = cfg.url && cfg.anonKey && window.supabase
+    ? window.supabase.createClient(cfg.url, cfg.anonKey) : null;
+  useEffect(() => {
+    if (!cliente) return;
+    let canal;
+    (async () => {
+      const { data } = await cliente.auth.getSession();
+      setUsuario(data.session?.user || null);
+      const { data: linhas, error } = await cliente.from('mensagens')
+        .select('*').order('criado_em', { ascending: false }).limit(50);
+      if (error) setAviso('Chat ainda nao acordou no banco: ' + error.message);
+      else setMensagens((linhas || []).reverse());
+      canal = cliente.channel('chat-global')
+        .on('postgres_changes', { event: 'INSERT', schema: 'public', table: 'mensagens' },
+          payload => setMensagens(prev => [...prev.slice(-99), payload.new]))
+        .subscribe();
+    })();
+    return () => { if (canal) cliente.removeChannel(canal); };
+  }, []);
+  const enviar = async () => {
+    if (!cliente || !texto.trim()) return;
+    if (!usuario) { setAviso('Entre em Perfil, nem que seja como visitante, para falar no chat, pyon pyon.'); return; }
+    const { error } = await cliente.from('mensagens').insert({
+      usuario_id: usuario.id,
+      nome: nome.trim() || usuario.email || 'visitante',
+      texto: texto.trim().slice(0, 500)
+    });
+    if (error) setAviso(error.message); else setTexto('');
+  };
+  return html`
+    <section class="bg-white rounded-2xl border border-rosa/50 p-5 shadow-sm">
+      <h2 class="font-bold text-lg mb-1">Chat global</h2>
+      <p class="text-sm mb-4">Todo mundo lê, quem está logado fala, inclusive visitante anônimo. Mensagem nova aparece na hora, via Realtime, doki doki.</p>
+      <div class="space-y-2 max-h-96 overflow-y-auto pr-2 mb-4">
+        ${mensagens.length === 0 && html`<p class="text-sm">Silêncio por enquanto, fuwa fuwa. Seja a primeira voz.</p>`}
+        ${mensagens.map(m => html`
+          <p class="text-sm" title="${new Date(m.criado_em).toLocaleString('pt-BR')}">
+            <span class="font-semibold text-rosaforte">${m.nome}</span>
+            <span class="font-mono text-xs"> ${new Date(m.criado_em).toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' })}</span>
+            <span class="block">${m.texto}</span>
+          </p>`)}
+      </div>
+      <div class="flex flex-col sm:flex-row gap-2">
+        <input class="border border-rosa/60 rounded-xl px-3 py-2 sm:w-40" placeholder="Seu nome"
+          value=${nome} onInput=${e => setNome(e.target.value)} />
+        <input class="flex-1 border border-rosa/60 rounded-xl px-3 py-2" placeholder="Mensagem, até 500 caracteres"
+          value=${texto} maxlength="500"
+          onInput=${e => setTexto(e.target.value)}
+          onKeyDown=${e => { if (e.key === 'Enter') enviar(); }} />
+        <button onClick=${enviar} class="px-4 py-2 rounded-full bg-rosaforte text-white">Enviar</button>
+      </div>
+      ${aviso && html`<p class="text-sm mt-3 text-rosaforte">${aviso}</p>`}
+    </section>`;
+}
+
 function App() {
   const [historico, setHistorico] = useState(null);
   const [erro, setErro] = useState(null);
@@ -400,6 +462,7 @@ function App() {
     ${pagina === 'analise' && html`<${PaginaAnalise} historico=${historico} />`}
     ${pagina === 'recomendacao' && html`<${PaginaRecomendacao} items=${items} />`}
     ${pagina === 'perfil' && html`<${PaginaPerfil} />`}
+    ${pagina === 'chat' && html`<${PaginaChat} />`}
     <footer class="mt-10 pt-5 border-t border-rosa/50 text-sm flex flex-wrap gap-2 justify-between">
       <span>Lynnq-tan com Mateus, doki doki.</span>
       <span>Dados da AniList · coleta e análise semanais via CI · motor em Rust</span>
