@@ -15,15 +15,21 @@ tailwind.config = { theme: { extend: { colors: {
   body { background: #fff8fb; color: #1a1216; font-family: ui-sans-serif, system-ui, sans-serif; }
   .barra { transition: width .4s ease; }
   .barra:hover { filter: brightness(1.12); }
+  table { font-variant-numeric: tabular-nums; }
 </style>
 </head>
 <body>
-<div id="app" class="max-w-5xl mx-auto p-6"></div>
+<div id="app" class="max-w-6xl mx-auto p-6"></div>
 <script type="module">
 import { h, render } from 'https://esm.sh/preact@10.24.3';
 import { useEffect, useState } from 'https://esm.sh/preact@10.24.3/hooks';
 import htm from 'https://esm.sh/htm@3.1.1';
 const html = htm.bind(h);
+
+const PAGINAS = [
+  ['visao', 'Visão geral'], ['estudios', 'Estúdios'], ['generos', 'Gêneros'],
+  ['temporadas', 'Temporadas'], ['titulos', 'Títulos']
+];
 
 function contar(items, chave) {
   const mapa = new Map();
@@ -36,6 +42,8 @@ function contar(items, chave) {
   }
   return [...mapa.entries()].sort((a, b) => b[1] - a[1]);
 }
+const media = xs => xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : 0;
+const fmt = (n, casas = 1) => n == null || Number.isNaN(n) ? '-' : n.toFixed(casas);
 
 function Grafico({ titulo, dados, limite = 12 }) {
   const visiveis = dados.slice(0, limite);
@@ -46,63 +54,175 @@ function Grafico({ titulo, dados, limite = 12 }) {
       <div class="space-y-2">
         ${visiveis.map(([rotulo, valor]) => html`
           <div class="flex items-center gap-3" title="${rotulo}: ${valor}">
-            <span class="w-36 shrink-0 text-sm truncate">${rotulo}</span>
+            <span class="w-40 shrink-0 text-sm truncate">${rotulo}</span>
             <div class="flex-1 bg-rosaclaro rounded-full h-5 overflow-hidden">
               <div class="barra bg-rosaforte h-5 rounded-full" style=${{ width: (valor / max * 100) + '%' }}></div>
             </div>
-            <span class="w-10 text-right font-mono text-sm">${valor}</span>
+            <span class="w-12 text-right font-mono text-sm">${valor}</span>
           </div>`)}
       </div>
     </section>`;
 }
 
+function Tabela({ titulo, colunas, linhas }) {
+  return html`
+    <section class="bg-white rounded-2xl border border-rosa/50 p-5 shadow-sm overflow-x-auto">
+      <h2 class="font-bold text-lg mb-4">${titulo}</h2>
+      <table class="w-full text-sm">
+        <thead><tr class="text-left border-b border-rosa/50">
+          ${colunas.map(c => html`<th class="py-2 pr-4">${c}</th>`)}
+        </tr></thead>
+        <tbody>
+          ${linhas.map(l => html`<tr class="border-b border-rosaclaro" title=${l.join(' · ')}>
+            ${l.map((c, i) => html`<td class="py-2 pr-4 ${i > 0 ? 'font-mono' : ''}">${c}</td>`)}
+          </tr>`)}
+        </tbody>
+      </table>
+    </section>`;
+}
+
+function agrupar(items, chave) {
+  const grupos = new Map();
+  for (const item of items) {
+    const valores = chave(item);
+    for (const v of (Array.isArray(valores) ? valores : [valores])) {
+      if (v == null || v === '') continue;
+      if (!grupos.has(v)) grupos.set(v, []);
+      grupos.get(v).push(item);
+    }
+  }
+  return [...grupos.entries()].map(([nome, lista]) => ({
+    nome,
+    total: lista.length,
+    nota: media(lista.map(i => i.average_score).filter(x => x != null)),
+    popularidade: media(lista.map(i => i.popularity).filter(x => x != null)),
+    episodios: media(lista.map(i => i.episodes).filter(x => x != null)),
+    duracao: media(lista.map(i => i.duration_min).filter(x => x != null)),
+    adultos: lista.filter(i => i.is_adult).length
+  })).sort((a, b) => b.total - a.total);
+}
+
+function PaginaVisao({ snap, items }) {
+  const adultos = items.filter(i => i.is_adult).length;
+  const kpis = [
+    ['Animes', snap.count], ['Estúdios', contar(items, i => i.studios).length],
+    ['Gêneros', contar(items, i => i.genres).length],
+    ['Nota média', fmt(media(items.map(i => i.average_score).filter(x => x != null)))],
+    ['Adultos', adultos],
+    ['Duração média', fmt(media(items.map(i => i.duration_min).filter(x => x != null))) + ' min']
+  ];
+  return html`
+    <div class="grid grid-cols-2 md:grid-cols-3 gap-4 mb-5">
+      ${kpis.map(([r, v]) => html`
+        <div class="bg-white rounded-2xl border border-rosa/50 p-4 shadow-sm" title="${r}: ${v}">
+          <div class="text-sm">${r}</div><div class="text-2xl font-black text-rosaforte">${v}</div>
+        </div>`)}
+    </div>
+    <main class="grid md:grid-cols-2 gap-5">
+      <${Grafico} titulo="Por estúdio" dados=${contar(items, i => i.studios)} />
+      <${Grafico} titulo="Por gênero" dados=${contar(items, i => i.genres)} />
+      <${Grafico} titulo="Por formato (tamanho)" dados=${contar(items, i => i.format)} />
+      <${Grafico} titulo="Faixa etária" dados=${[['Livre', items.length - adultos], ['Adulto', adultos]]} />
+      <${Grafico} titulo="Nota média" dados=${contar(items, i => i.average_score == null ? 'sem nota' : Math.floor(i.average_score / 10) * 10 + '-' + (Math.floor(i.average_score / 10) * 10 + 9))} />
+      <${Grafico} titulo="Status" dados=${contar(items, i => i.status)} />
+    </main>`;
+}
+
+function PaginaEstudios({ items }) {
+  const linhas = agrupar(items, i => i.studios).slice(0, 30)
+    .map(g => [g.nome, g.total, fmt(g.nota), Math.round(g.popularidade), fmt(g.episodios), fmt(g.duracao) + ' min', g.adultos]);
+  return html`<div class="space-y-5">
+    <${Grafico} titulo="Estúdios com mais lançamentos" dados=${contar(items, i => i.studios)} limite=${20} />
+    <${Tabela} titulo="Estúdios em detalhe" colunas=${['Estúdio', 'Títulos', 'Nota média', 'Popularidade média', 'Episódios médios', 'Duração média', 'Adultos']} linhas=${linhas} />
+  </div>`;
+}
+
+function PaginaGeneros({ items }) {
+  const linhas = agrupar(items, i => i.genres)
+    .map(g => [g.nome, g.total, fmt(g.nota), Math.round(g.popularidade), fmt(g.episodios), g.adultos]);
+  return html`<div class="space-y-5">
+    <${Grafico} titulo="Gêneros da temporada" dados=${contar(items, i => i.genres)} limite=${20} />
+    <${Tabela} titulo="Gêneros em detalhe" colunas=${['Gênero', 'Títulos', 'Nota média', 'Popularidade média', 'Episódios médios', 'Adultos']} linhas=${linhas} />
+    <${Grafico} titulo="Por fonte" dados=${contar(items, i => i.source)} />
+  </div>`;
+}
+
+function PaginaTemporadas({ historico }) {
+  const linhas = historico.map(s => {
+    const items = s.items;
+    return [`${s.season} ${s.season_year}`, s.count,
+      contar(items, i => i.studios).length,
+      fmt(media(items.map(i => i.average_score).filter(x => x != null))),
+      items.filter(i => i.is_adult).length,
+      contar(items, i => i.genres)[0]?.[0] || '-',
+      contar(items, i => i.studios)[0]?.[0] || '-'];
+  });
+  return html`<div class="space-y-5">
+    <${Grafico} titulo="Lançamentos por temporada" dados=${historico.map(s => [`${s.season} ${s.season_year}`, s.count])} limite=${20} />
+    <${Tabela} titulo="Temporadas coletadas" colunas=${['Temporada', 'Animes', 'Estúdios', 'Nota média', 'Adultos', 'Gênero líder', 'Estúdio líder']} linhas=${linhas} />
+  </div>`;
+}
+
+function PaginaTitulos({ items }) {
+  const [busca, setBusca] = useState('');
+  const filtrados = items
+    .filter(i => (i.title_romaji || '').toLowerCase().includes(busca.toLowerCase()))
+    .sort((a, b) => (b.popularity || 0) - (a.popularity || 0));
+  const linhas = filtrados.slice(0, 100).map(i => [
+    i.title_romaji, (i.studios || []).join(', '), (i.genres || []).join(', '),
+    i.format || '-', i.episodes ?? '-', i.duration_min ? i.duration_min + ' min' : '-',
+    i.average_score ?? '-', i.popularity ?? '-', i.is_adult ? 'adulto' : 'livre'
+  ]);
+  return html`<div class="space-y-5">
+    <input class="w-full bg-white border border-rosa/60 rounded-full px-5 py-3 outline-none focus:border-rosaforte"
+      placeholder="Buscar título..." value=${busca} onInput=${e => setBusca(e.target.value)} />
+    <${Tabela} titulo=${`Títulos (${filtrados.length})`}
+      colunas=${['Título', 'Estúdio', 'Gêneros', 'Formato', 'Episódios', 'Duração', 'Nota', 'Popularidade', 'Faixa']}
+      linhas=${linhas} />
+  </div>`;
+}
+
 function App() {
-  const [snap, setSnap] = useState(null);
+  const [historico, setHistorico] = useState(null);
   const [erro, setErro] = useState(null);
+  const [pagina, setPagina] = useState(location.hash.replace('#', '') || 'visao');
   useEffect(() => {
+    const aoMudar = () => setPagina(location.hash.replace('#', '') || 'visao');
+    addEventListener('hashchange', aoMudar);
     (async () => {
       try {
         const lista = await (await fetch('https://api.github.com/repos/lynnq-tan/anime-season-ml/contents/data')).json();
-        const jsons = lista.filter(f => f.name.endsWith('.json')).sort((a, b) => b.name.localeCompare(a.name));
-        if (!jsons.length) throw new Error('nenhum snapshot ainda');
-        setSnap(await (await fetch(jsons[0].download_url)).json());
+        const jsons = lista.filter(f => f.name.endsWith('.json') && !/^\d{4}-/.test(f.name))
+          .sort((a, b) => a.name.localeCompare(b.name));
+        const snaps = await Promise.all(jsons.map(async f => await (await fetch(f.download_url)).json()));
+        const ordem = { WINTER: 0, SPRING: 1, SUMMER: 2, FALL: 3 };
+        snaps.sort((a, b) => a.season_year - b.season_year || ordem[a.season] - ordem[b.season]);
+        setHistorico(snaps);
       } catch (e) { setErro(String(e)); }
     })();
+    return () => removeEventListener('hashchange', aoMudar);
   }, []);
   if (erro) return html`<p class="text-rosaforte">Erro ao carregar dados: ${erro}</p>`;
-  if (!snap) return html`<p>Carregando, pyon pyon...</p>`;
+  if (!historico) return html`<p>Carregando, pyon pyon...</p>`;
+  const snap = historico[historico.length - 1];
   const items = snap.items;
-  const adultos = items.filter(i => i.is_adult).length;
   return html`
     <header class="mb-6">
       <h1 class="text-3xl font-black">anime-season-ml <span class="text-rosaforte">(♡ω♡)</span></h1>
-      <p class="mt-1 text-sm">Lancamentos de anime por estudio, genero, faixa etaria, tamanho e temporada.</p>
+      <p class="mt-1 text-sm">Lançamentos de anime por estúdio, gênero, faixa etária, tamanho e temporada.</p>
       <p class="mt-2 font-mono text-sm bg-rosaclaro inline-block px-3 py-1 rounded-full">
-        ${snap.season} ${snap.season_year} · ${snap.count} animes · coleta ${snap.collected_at}
+        ${snap.season} ${snap.season_year} · ${snap.count} animes · coleta ${snap.collected_at} · ${historico.length} temporadas
       </p>
+      <nav class="flex flex-wrap gap-2 mt-4">
+        ${PAGINAS.map(([id, rotulo]) => html`
+          <a href="#${id}" class="px-4 py-2 rounded-full border ${pagina === id ? 'bg-rosaforte text-white border-rosaforte' : 'bg-white border-rosa/60'}">${rotulo}</a>`)}
+      </nav>
     </header>
-    <main class="grid md:grid-cols-2 gap-5">
-      <${Grafico} titulo="Por estudio" dados=${contar(items, i => i.studios)} />
-      <${Grafico} titulo="Por genero" dados=${contar(items, i => i.genres)} />
-      <${Grafico} titulo="Por formato (tamanho)" dados=${contar(items, i => i.format)} />
-      <${Grafico} titulo="Faixa etaria" dados=${[['Livre', items.length - adultos], ['Adulto', adultos]]} />
-      <${Grafico} titulo="Por fonte" dados=${contar(items, i => i.source)} />
-      <${Grafico} titulo="Por pais" dados=${contar(items, i => i.country)} />
-      <${Grafico} titulo="Nota media" dados=${contar(items, i => i.average_score == null ? 'sem nota' : Math.floor(i.average_score / 10) * 10 + '-' + (Math.floor(i.average_score / 10) * 10 + 9))} />
-      <${Grafico} titulo="Duracao por episodio" dados=${contar(items, i => i.duration_min == null ? 'sem duracao' : i.duration_min <= 5 ? 'ate 5 min' : i.duration_min <= 15 ? '6-15 min' : i.duration_min <= 30 ? '16-30 min' : 'mais de 30 min')} />
-      <${Grafico} titulo="Episodios" dados=${contar(items, i => i.episodes == null ? 'sem contagem' : i.episodes === 1 ? '1 (filme/especial)' : i.episodes <= 13 ? '2-13' : i.episodes <= 26 ? '14-26' : 'mais de 26')} />
-      <${Grafico} titulo="Status" dados=${contar(items, i => i.status)} />
-    </main>
-    <section class="bg-white rounded-2xl border border-rosa/50 p-5 shadow-sm mt-5">
-      <h2 class="font-bold text-lg mb-4">Mais populares da temporada</h2>
-      <ol class="space-y-2">
-        ${[...items].sort((a, b) => (b.popularity || 0) - (a.popularity || 0)).slice(0, 10).map((i, n) => html`
-          <li class="flex justify-between gap-3" title="${i.title_romaji}: popularidade ${i.popularity}, nota ${i.average_score ?? 'sem nota'}">
-            <span>${n + 1}. ${i.title_romaji} <span class="text-sm opacity-70">${(i.studios || []).join(', ')}</span></span>
-            <span class="font-mono text-sm">${i.popularity} · ${i.average_score ?? '-'}</span>
-          </li>`)}
-      </ol>
-    </section>
+    ${pagina === 'visao' && html`<${PaginaVisao} snap=${snap} items=${items} />`}
+    ${pagina === 'estudios' && html`<${PaginaEstudios} items=${items} />`}
+    ${pagina === 'generos' && html`<${PaginaGeneros} items=${items} />`}
+    ${pagina === 'temporadas' && html`<${PaginaTemporadas} historico=${historico} />`}
+    ${pagina === 'titulos' && html`<${PaginaTitulos} items=${items} />`}
     <footer class="mt-8 text-sm">Lynnq-tan com Mateus, doki doki. Dados da AniList, coleta semanal via CI.</footer>`;
 }
 render(html`<${App} />`, document.getElementById('app'));
