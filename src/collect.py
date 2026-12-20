@@ -110,6 +110,12 @@ def main() -> int:
     parser.add_argument("--season", choices=["WINTER", "SPRING", "SUMMER", "FALL"])
     parser.add_argument("--year", type=int)
     parser.add_argument("--out", default="data")
+    parser.add_argument(
+        "--backfill",
+        type=int,
+        default=0,
+        help="coletar tambem as N temporadas anteriores, para serie historica",
+    )
     args = parser.parse_args()
 
     today = datetime.date.today()
@@ -117,8 +123,30 @@ def main() -> int:
     if args.year:
         year = args.year
 
+    if args.backfill:
+        ordem = ["WINTER", "SPRING", "SUMMER", "FALL"]
+        idx = ordem.index(season)
+        alvos = []
+        s, y = season, year
+        for _ in range(args.backfill + 1):
+            alvos.append((s, y))
+            idx -= 1
+            if idx < 0:
+                idx = 3
+                y -= 1
+            s = ordem[idx]
+        for s, y in alvos:
+            items = collect(s, y)
+            gravar(items, s, y, today, args.out)
+        return 0
+
     items = collect(season, year)
-    out_dir = pathlib.Path(args.out)
+    gravar(items, season, year, today, args.out)
+    return 0
+
+
+def gravar(items, season, year, today, out):
+    out_dir = pathlib.Path(out)
     out_dir.mkdir(parents=True, exist_ok=True)
     snapshot = {
         "collected_at": today.isoformat(),
@@ -127,10 +155,9 @@ def main() -> int:
         "count": len(items),
         "items": items,
     }
-    path = out_dir / f"{today.isoformat()}-{season.lower()}-{year}.json"
+    path = out_dir / f"{season.lower()}-{year}.json"
     path.write_text(json.dumps(snapshot, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"{len(items)} animes de {season} {year} gravados em {path}")
-    return 0
 
 
 if __name__ == "__main__":
