@@ -301,6 +301,14 @@ function PaginaPerfil() {
     else { setUsuario(data.user); setMensagem(acao === 'entrar' ? 'Entrou, pyon pyon!' : 'Conta criada, confira o e-mail, doki doki.'); }
   };
   const sair = async () => { await cliente.auth.signOut(); setUsuario(null); };
+  const entrarCom = async (provedor) => {
+    if (!cliente) return;
+    const { error } = await cliente.auth.signInWithOAuth({
+      provider: provedor,
+      options: { redirectTo: location.origin + location.pathname }
+    });
+    if (error) setMensagem(error.message);
+  };
   if (!configurado) return html`
     <section class="bg-white rounded-2xl border border-rosa/50 p-5 shadow-sm">
       <h2 class="font-bold text-lg mb-2">Perfil de usuário</h2>
@@ -322,6 +330,15 @@ function PaginaPerfil() {
         <div class="flex gap-2">
           <button onClick=${() => agir('entrar')} class="px-4 py-2 rounded-full bg-rosaforte text-white">Entrar</button>
           <button onClick=${() => agir('criar')} class="px-4 py-2 rounded-full border border-rosa/60 bg-white">Criar conta</button>
+        </div>
+        <div class="mt-6 pt-5 border-t border-rosa/50">
+          <p class="text-sm mb-3">Ou entre com sua conta de outro lugar, pyon pyon:</p>
+          <div class="flex flex-wrap gap-2">
+            ${[['google','Google'],['github','GitHub'],['facebook','Facebook'],['discord','Discord']]
+              .map(([id, rotulo]) => html`
+              <button onClick=${() => entrarCom(id)}
+                class="px-4 py-2 rounded-full border border-rosa/60 bg-white">${rotulo}</button>`)}
+          </div>
         </div>`}
       ${mensagem && html`<p class="text-sm mt-4 text-rosaforte">${mensagem}</p>`}
     </section>`;
