@@ -1,0 +1,3037 @@
+{
+  "collected_at": "2026-12-20",
+  "season": "WINTER",
+  "season_year": 2027,
+  "count": 106,
+  "items": [
+    {
+      "id": 177704,
+      "title_romaji": "MASHLE: Sanma Taisou Shinkakusha Saishuu Shiken-hen",
+      "title_english": "MASHLE: MAGIC AND MUSCLES The Tri-Magicathlon Divine Visionary Final Exam Arc",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 50205,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 10
+      },
+      "studios": [
+        "A-1 Pictures"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 189323,
+      "title_romaji": "Shangri-La Frontier 3rd Season",
+      "title_english": "Shangri-La Frontier Season 3",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Sci-Fi"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 45405,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 10
+      },
+      "studios": [
+        "C2C"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 186822,
+      "title_romaji": "Ki ni Natteru Hito ga Otoko ja Nakatta",
+      "title_english": "The Guy She Was Interested In Wasn't a Guy At All",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": null,
+      "genres": [
+        "Music",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 44582,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 8
+      },
+      "studios": [
+        "CloverWorks"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 204363,
+      "title_romaji": "SAKAMOTO DAYS 2nd Season",
+      "title_english": "SAKAMOTO DAYS Season 2",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Comedy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 35327,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 19
+      },
+      "studios": [
+        "TMS Entertainment"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 171630,
+      "title_romaji": "THE ONE PIECE",
+      "title_english": "THE ONE PIECE",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "ONA",
+      "episodes": 7,
+      "duration_min": 43,
+      "genres": [
+        "Adventure"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 34852,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 2,
+        "day": 4
+      },
+      "studios": [
+        "WIT STUDIO"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 169579,
+      "title_romaji": "Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru 2nd Season",
+      "title_english": "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat Season 2",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Mystery",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 34399,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 13
+      },
+      "studios": [
+        "SILVER LINK."
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 197620,
+      "title_romaji": "SEKIRO: NO DEFEAT",
+      "title_english": "Sekiro: No Defeat",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": 8,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 25754,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": null
+      },
+      "studios": [
+        "Qzil.la"
+      ],
+      "source": "VIDEO_GAME",
+      "country": "JP"
+    },
+    {
+      "id": 204747,
+      "title_romaji": "One Punch Man 3 Part 2",
+      "title_english": "One Punch Man Season 3 Part 2",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Sci-Fi",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 21669,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 9
+      },
+      "studios": [
+        "J.C.STAFF"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 181951,
+      "title_romaji": "Ookami to Koushinryou: MERCHANT MEETS THE WISE WOLF 2nd Season",
+      "title_english": "Spice and Wolf: MERCHANT MEETS THE WISE WOLF Season 2",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Adventure",
+        "Fantasy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 19918,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 14
+      },
+      "studios": [
+        "Passione"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 202564,
+      "title_romaji": "Kakunaru Ue wa",
+      "title_english": "Now That We Draw",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Comedy",
+        "Ecchi",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 18552,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 9
+      },
+      "studios": [
+        "ROLL2"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 213752,
+      "title_romaji": "MARRIAGETOXIN 2nd Season",
+      "title_english": "MARRIAGETOXIN Season 2",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 18352,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 5
+      },
+      "studios": [
+        "bones film"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 204579,
+      "title_romaji": "Jirai nan desu ka? Chihara-san",
+      "title_english": "Are You a Jirai Girl, Chihara-san?",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 16253,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 8
+      },
+      "studios": [
+        "SynergySP"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 209980,
+      "title_romaji": "Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta 2nd Season",
+      "title_english": "I Got a Cheat Skill in Another World and Became Unrivaled in the Real World, Too 2nd Season",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 15492,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 13
+      },
+      "studios": [
+        "Millepensee"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 217070,
+      "title_romaji": "Futsutsuka na Akujo de wa Gozaimasu ga: Suuguu Chouso Torikae Den Part 2",
+      "title_english": "Though I Am an Inept Villainess Cour 2",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 13476,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 10
+      },
+      "studios": [
+        "Doga Kobo"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 216624,
+      "title_romaji": "Shishite Ikiru SSS-kyuu Hunter",
+      "title_english": "SSS-Class Revival Hunter",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 12590,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 7
+      },
+      "studios": [
+        "STUDIO fu"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 188892,
+      "title_romaji": "Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai 2nd Season",
+      "title_english": "Medaka Kuroiwa is Impervious to My Charms Season 2",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 11494,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 6
+      },
+      "studios": [
+        "SynergySP"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 196333,
+      "title_romaji": "Hirayasumi",
+      "title_english": "Hirayasumi",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 11078,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 9
+      },
+      "studios": [
+        "Production +h"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 186741,
+      "title_romaji": "Himekishi-sama no Himo",
+      "title_english": "The Kept Man of the Princess Knight",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 10879,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 3
+      },
+      "studios": [
+        "BLADE"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 190244,
+      "title_romaji": "Date A Live F Last Date",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Ecchi",
+        "Fantasy",
+        "Mecha",
+        "Romance",
+        "Sci-Fi"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 9889,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 3,
+        "day": 26
+      },
+      "studios": [
+        "Fugaku"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 206874,
+      "title_romaji": "Guimi Zhi Zhu: Wu Mian Ren Pian",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "ONA",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Mystery",
+        "Supernatural",
+        "Thriller"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 9833,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": null
+      },
+      "studios": [
+        "B.CMAY PICTURES"
+      ],
+      "source": "OTHER",
+      "country": "CN"
+    },
+    {
+      "id": 208766,
+      "title_romaji": "Bless",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 9575,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 8
+      },
+      "studios": [
+        "A-1 Pictures"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 194213,
+      "title_romaji": "ghost／yoru no hate",
+      "title_english": "ghost – end of night",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": null,
+      "genres": [
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 9536,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 2,
+        "day": 11
+      },
+      "studios": [
+        "MADHOUSE"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 213360,
+      "title_romaji": "Akane-banashi 2nd Season",
+      "title_english": "Akane-banashi Season 2",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Drama"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 8932,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 9
+      },
+      "studios": [
+        "ZEXCS"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 183960,
+      "title_romaji": "Isekai Munchkin: HP 1 no Mama de Saikyou Saisoku Dungeon Kouryaku",
+      "title_english": "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 8861,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 8
+      },
+      "studios": [
+        "Durandal"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 205130,
+      "title_romaji": "Historié",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Psychological"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 8443,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 9
+      },
+      "studios": [
+        "LIDENFILMS"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 197619,
+      "title_romaji": "Kekkaishi no Ichirinka",
+      "title_english": "Bride of the Barrier Master",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 8280,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 6
+      },
+      "studios": [
+        "TROYCA"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 219548,
+      "title_romaji": "Spirit Circle",
+      "title_english": "Spirit Circle",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": 18,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Romance",
+        "Sci-Fi",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 8004,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2026,
+        "month": 12,
+        "day": 27
+      },
+      "studios": [
+        "EOTA",
+        "NAGOMI"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 200578,
+      "title_romaji": "Isshiki-san wa Koi wo Shiritai.",
+      "title_english": "Isshiki-san Wants to Know Love",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Ecchi",
+        "Mystery",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 7275,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 7
+      },
+      "studios": [
+        "Sakura Create"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 207251,
+      "title_romaji": "Mairimashita! Iruma-kun: if Episode of Mafia",
+      "title_english": "Welcome to Demon School! Iruma-kun: IruMafia Edition",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Comedy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 7116,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 4
+      },
+      "studios": [
+        "Tatsunoko Production"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 206298,
+      "title_romaji": "Medalist Movie",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": null,
+      "genres": [
+        "Drama",
+        "Psychological",
+        "Sports"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 7064,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 2,
+        "day": 19
+      },
+      "studios": [
+        "ENGI"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 213877,
+      "title_romaji": "MURCIÉLAGO",
+      "title_english": "MURCIÉLAGO",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 6211,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 9
+      },
+      "studios": [
+        "Satelight",
+        "Staple Entertainment"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 210073,
+      "title_romaji": "Golden Kamuy: Saishuushou - Bousou Ressha-hen",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": null,
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 6123,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": null,
+        "month": null,
+        "day": null
+      },
+      "studios": [],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 209661,
+      "title_romaji": "Zatsuyou Fuyojutsu-shi ga Jibun no Saikyou ni Kizuku Made",
+      "title_english": "Magical Buffs: The Support Caster is Stronger Than He Realized!",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 6034,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 4
+      },
+      "studios": [
+        "J.C.STAFF"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 202503,
+      "title_romaji": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru",
+      "title_english": "The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "ONA",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 5670,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2026,
+        "month": 12,
+        "day": 31
+      },
+      "studios": [
+        "Studio Palette"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 189121,
+      "title_romaji": "BanG Dream! MyGO!!!!! // Ave Mujica",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Drama",
+        "Music"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 5639,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 9
+      },
+      "studios": [
+        "NICHICALINE"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 210199,
+      "title_romaji": "The Fable 2nd Season",
+      "title_english": "The Fable Season 2",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Romance",
+        "Thriller"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 5517,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 10
+      },
+      "studios": [
+        "Tezuka Productions"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 213052,
+      "title_romaji": "Dengeki Daisy",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 5220,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 9
+      },
+      "studios": [
+        "Studio DEEN"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 213497,
+      "title_romaji": "Sudachi no Maoujou",
+      "title_english": "The Fledgling Demon Lord's Starter Shop",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 4977,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 4
+      },
+      "studios": [
+        "project No.9"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 207782,
+      "title_romaji": "Odebu Akujo ni Tensei Shitara, Naze ka Last Boss Ouji-sama ni Shuuchaku Sareteimasu",
+      "title_english": "The Final-Boss Prince is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Fantasy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 4946,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 1
+      },
+      "studios": [
+        "Studio Lings"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 197095,
+      "title_romaji": "Kaketa Tsuki no Mercedes",
+      "title_english": "Mercedes and the Waning Moon",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 4555,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 10
+      },
+      "studios": [
+        "Teddy"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 187303,
+      "title_romaji": "Giant Ojou-sama",
+      "title_english": "Giant Ojosama",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Ecchi",
+        "Fantasy",
+        "Sci-Fi"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 4529,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 12
+      },
+      "studios": [
+        "Tatsunoko Production"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 174427,
+      "title_romaji": "Zombie no Afureta Sekai de Ore dake ga Osowarenai",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Ecchi",
+        "Supernatural",
+        "Thriller"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 4497,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 2
+      },
+      "studios": [
+        "Acca effe",
+        "FRONTIER ENGINE"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 194030,
+      "title_romaji": "Gacha wo Mawashite Nakama wo Fuyasu: Saikyou no Bishoujo Gundan wo Tsukuriagero",
+      "title_english": "Gacha Girl Corps",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Ecchi",
+        "Fantasy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 4337,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 7
+      },
+      "studios": [
+        "Zero-G",
+        "Saber Works"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 206798,
+      "title_romaji": "Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu",
+      "title_english": "My Sword Saint Master Is Too Cute to Live With!",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Comedy",
+        "Ecchi",
+        "Fantasy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 4161,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 4
+      },
+      "studios": [
+        "WolfsBane",
+        "LIGHTBOX"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 198728,
+      "title_romaji": "Kaze wo Tsugumono",
+      "title_english": "Inherit the Winds",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": 13,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 4122,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 10
+      },
+      "studios": [
+        "Live2D Creative Studio",
+        "Drive"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 202282,
+      "title_romaji": "Disney Twisted-Wonderland: THE ANIMATION - Season 2: EPISODE of SAVANACLAW",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "ONA",
+      "episodes": 8,
+      "duration_min": null,
+      "genres": [
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 3844,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2026,
+        "month": 12,
+        "day": 23
+      },
+      "studios": [
+        "Yumeta Company",
+        "Graphinica"
+      ],
+      "source": "VIDEO_GAME",
+      "country": "JP"
+    },
+    {
+      "id": 199590,
+      "title_romaji": "Matsurika Kanriden",
+      "title_english": "Tales of Matsurika: The Girl Who Never Forgets",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 3819,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 5
+      },
+      "studios": [
+        "Maho Film"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 209221,
+      "title_romaji": "Isekai Tensei Soudouki",
+      "title_english": "Multi-mind Mayhem",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 3500,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 6
+      },
+      "studios": [
+        "Studio DEEN"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 217011,
+      "title_romaji": "Neko to Ryuu 2nd Season",
+      "title_english": "The Cat and the Dragon Season 2",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "ONA",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 3415,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 9
+      },
+      "studios": [
+        "OLM"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 210309,
+      "title_romaji": "CHERRY AND VIRGIN",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 87,
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 3371,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 3,
+        "day": 19
+      },
+      "studios": [],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 205430,
+      "title_romaji": "Boukensha License wo Hakudatsu Sareta Ossan Dakedo, Manamusume ga Dekita no de Nonbiri Jinsei wo Ouka Suru",
+      "title_english": "I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 3024,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 8
+      },
+      "studios": [
+        "Studio Palette"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 199337,
+      "title_romaji": "Shin Samurai-den YAIBA 2",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 2898,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 9
+      },
+      "studios": [
+        "WIT STUDIO"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 211258,
+      "title_romaji": "Arafou Kenja no Isekai Seikatsu Nikki",
+      "title_english": "The Diary of a Middle-Aged Sage's Carefree Life in Another World",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 2659,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 4
+      },
+      "studios": [
+        "YANCHESTER"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 214049,
+      "title_romaji": "Kizuguchi to Houtai",
+      "title_english": "Wound & Bandage",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 2596,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 10
+      },
+      "studios": [
+        "J.C.STAFF"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 214055,
+      "title_romaji": "Toratsugumi: Tsugumi Project",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 2446,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 7
+      },
+      "studios": [
+        "Akatsuki"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 188546,
+      "title_romaji": "Ore to Yuu-nii!",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Romance",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 2381,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 10
+      },
+      "studios": [
+        "Studio Hibari"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 214461,
+      "title_romaji": "Shin no Seijo de aru Watashi wa Tsuihou Saremashita. Dakara Kono Kuni wa Mou Owari desu",
+      "title_english": "Because I, the True Saint, was Banished, that Country is Done For!",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Adventure",
+        "Fantasy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 2380,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 10
+      },
+      "studios": [
+        "Tsumugi Akita Anime Lab"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 211070,
+      "title_romaji": "Pen to Wappa to Jijitsukon",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Comedy",
+        "Mystery",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 2274,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 10
+      },
+      "studios": [
+        "EMT Squared"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 209224,
+      "title_romaji": "Game Sekai Tensei <Dankatsu>: Gamer wa [Dungeon Shuukatsu no Susume] wo <Hajime kara> Play Suru",
+      "title_english": "REINCARNATED IN A WORLD OF ROLEPLAYING GAME DAN-KATSU A GAMER STARTS A NEW GAME OF \"ADVICES TO PROGRESS THROUGH THE DUNGEONS\"",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 2236,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 10
+      },
+      "studios": [
+        "Studio Massket"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 207328,
+      "title_romaji": "Yuukyuu no Gusha Asley no, Kenja no Susume",
+      "title_english": "The Eternal Fool's Words of Wisdom: A Pawsitively Fantastic Adventure",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Romance",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 2234,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 9
+      },
+      "studios": [
+        "Studio elle"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 185697,
+      "title_romaji": "ARCANADEA",
+      "title_english": "ARCANADEA",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 2222,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 10
+      },
+      "studios": [
+        "Yokohama Animation Lab"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 214969,
+      "title_romaji": "Akazukin, Tabi no Tochuu de Shitai to Deau.",
+      "title_english": "Red Riding Hood: A Detective Story",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Fantasy",
+        "Mystery"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 2113,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 11
+      },
+      "studios": [
+        "BENTEN Film"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 219621,
+      "title_romaji": "Hagure Idol: Jigoku-hen",
+      "title_english": "Booty Royale: Never Go Down Without a Fight!",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Action"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 1887,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 4
+      },
+      "studios": [
+        "Raiose"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 217433,
+      "title_romaji": "Mera×Death: Shinigami to Boku no Ijou na Koi",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Romance",
+        "Sci-Fi"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 1632,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 5
+      },
+      "studios": [
+        "Qzil.la",
+        "studio keel"
+      ],
+      "source": null,
+      "country": "JP"
+    },
+    {
+      "id": 210157,
+      "title_romaji": "Love Live! Hasunosora Jogakuin School Idol Club",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": 7,
+      "duration_min": null,
+      "genres": [
+        "Music",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 1618,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 10
+      },
+      "studios": [
+        "Sublimation"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 183692,
+      "title_romaji": "Kidou Senshi Gundam SEED FREEDOM ZERO",
+      "title_english": "Mobile Suit Gundam SEED FREEDOM ZERO",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Drama",
+        "Mecha",
+        "Romance",
+        "Sci-Fi"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 1557,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 15
+      },
+      "studios": [
+        "Sunrise"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 186603,
+      "title_romaji": "Love Live! Nijigasaki Gakuen School Idol Doukoukai: Kanketsu-hen Saishuushou",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": null,
+      "genres": [
+        "Music",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 1447,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 2,
+        "day": 5
+      },
+      "studios": [
+        "Sunrise"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 203116,
+      "title_romaji": "Charisma",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Comedy",
+        "Music"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 1369,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 7
+      },
+      "studios": [
+        "PIERROT FILMS"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 219866,
+      "title_romaji": "Isekai Douraku ni Akitara",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 1335,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 8
+      },
+      "studios": [
+        "Imageworks Studio",
+        "Imagica Infos"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 219618,
+      "title_romaji": "Karada ni Ii Otoko",
+      "title_english": "He Does a Body Good",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": null,
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 1326,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 4
+      },
+      "studios": [
+        "Studio Houkiboshi"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 185699,
+      "title_romaji": "Ramen Aka Neko: Sono ni",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 1304,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 10
+      },
+      "studios": [
+        "E&H Production"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 213498,
+      "title_romaji": "Nabe ni Dangan wo Ukenagara",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 1097,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 6
+      },
+      "studios": [
+        "J.C.STAFF"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 220286,
+      "title_romaji": "FUNtasic Precure!",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Mahou Shoujo"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 1081,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": null,
+        "day": null
+      },
+      "studios": [
+        "Toei Animation"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 205907,
+      "title_romaji": "Huo Wang",
+      "title_english": "Huo Wang",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "ONA",
+      "episodes": 18,
+      "duration_min": null,
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Horror",
+        "Psychological",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 845,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 12,
+        "day": 5
+      },
+      "studios": [
+        "D.ROCK-ART"
+      ],
+      "source": "OTHER",
+      "country": "CN"
+    },
+    {
+      "id": 216404,
+      "title_romaji": "Aoharu Once More",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Drama",
+        "Romance",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 725,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": null
+      },
+      "studios": [
+        "Imageworks Studio",
+        "Imagica Infos"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 203141,
+      "title_romaji": "Everyday Host Season 2",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV_SHORT",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Comedy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 587,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 14
+      },
+      "studios": [
+        "Fanworks"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 212653,
+      "title_romaji": "Kidou Keisatsu Patlabor EZY File 3",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "OVA",
+      "episodes": 2,
+      "duration_min": null,
+      "genres": [
+        "Mecha"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 533,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 3,
+        "day": 12
+      },
+      "studios": [
+        "J.C.STAFF"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 217008,
+      "title_romaji": "Shin Oishinbo",
+      "title_english": "Shin Oishinbo",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Drama",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 521,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 5
+      },
+      "studios": [
+        "SynergySP",
+        "Vega Entertainment"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 213814,
+      "title_romaji": "Aikatsu Stars!: Hoshiboshi no Progress",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": null,
+      "genres": [
+        "Music"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 445,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 22
+      },
+      "studios": [
+        "Bandai Namco Pictures"
+      ],
+      "source": "VIDEO_GAME",
+      "country": "JP"
+    },
+    {
+      "id": 220346,
+      "title_romaji": "Otaku Tomodachi to no Sex wa Saikou ni Kimochi Ii THE ANIMATION",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "OVA",
+      "episodes": null,
+      "duration_min": 16,
+      "genres": [
+        "Hentai"
+      ],
+      "is_adult": true,
+      "average_score": null,
+      "popularity": 417,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 29
+      },
+      "studios": [
+        "T-REX"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 219063,
+      "title_romaji": "Girls und Panzer: Motto Love Love Sakusen desu! Mini Anime",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "OVA",
+      "episodes": 3,
+      "duration_min": 5,
+      "genres": [
+        "Comedy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 404,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 27
+      },
+      "studios": [
+        "Actas"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 202846,
+      "title_romaji": "Zhen Hun Jie 5",
+      "title_english": "RAKSHASA STREET 5",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "ONA",
+      "episodes": 30,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 347,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 12,
+        "day": 11
+      },
+      "studios": [
+        "L² Studio"
+      ],
+      "source": "MANGA",
+      "country": "CN"
+    },
+    {
+      "id": 220422,
+      "title_romaji": "Mob-gao Reijou: Otomege Sekai no Akuyaku Reijou ni Tensei Shita noni Doushite Kou Natta",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 342,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 7
+      },
+      "studios": [
+        "Imagica Infos",
+        "Imageworks Studio"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 214537,
+      "title_romaji": "Cardfight!! Vanguard Veil Lift",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 339,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 9
+      },
+      "studios": [
+        "Kinema Citrus",
+        "Gift-o’-Animation",
+        "Studio JEMI"
+      ],
+      "source": null,
+      "country": "JP"
+    },
+    {
+      "id": 219080,
+      "title_romaji": "Inaka no Hitozuma-tachi The Animation",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "OVA",
+      "episodes": null,
+      "duration_min": 20,
+      "genres": [
+        "Hentai"
+      ],
+      "is_adult": true,
+      "average_score": null,
+      "popularity": 333,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 29
+      },
+      "studios": [
+        "Shion"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 218798,
+      "title_romaji": "Kenja Time no Sukkiri Hitozuma Bouken-ki!",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "OVA",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Fantasy",
+        "Hentai"
+      ],
+      "is_adult": true,
+      "average_score": null,
+      "popularity": 312,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 29
+      },
+      "studios": [
+        "Majin petit"
+      ],
+      "source": "VIDEO_GAME",
+      "country": "JP"
+    },
+    {
+      "id": 173334,
+      "title_romaji": "Wanpaku! Touken Ranbu",
+      "title_english": "Wanpaku! Touken Ranbu",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV_SHORT",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Comedy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 306,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 6
+      },
+      "studios": [
+        "Fanworks"
+      ],
+      "source": "VIDEO_GAME",
+      "country": "JP"
+    },
+    {
+      "id": 215695,
+      "title_romaji": "Komadori Mofmof Parade",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Comedy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 263,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 10
+      },
+      "studios": [
+        "dwarf"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 212960,
+      "title_romaji": "Kounai de Ichiban Kawaikute Ichiban Oppai ga Dekakute Ichiban Okazu ni Sareteru Ichiban Sukebe na Etou-san",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "OVA",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Hentai"
+      ],
+      "is_adult": true,
+      "average_score": null,
+      "popularity": 254,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 2,
+        "day": 5
+      },
+      "studios": [
+        "NewGeneration"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 219237,
+      "title_romaji": "Pole Princess!!: Croix du Nord",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 60,
+      "genres": [
+        "Sports"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 210,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 29
+      },
+      "studios": [
+        "Tatsunoko Production"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 218771,
+      "title_romaji": "Mama Bokkui",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "OVA",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Hentai"
+      ],
+      "is_adult": true,
+      "average_score": null,
+      "popularity": 197,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 29
+      },
+      "studios": [],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 206283,
+      "title_romaji": "Diyi Xulie 2",
+      "title_english": "The First Order 2",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "ONA",
+      "episodes": 26,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Sci-Fi"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 192,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 12,
+        "day": 17
+      },
+      "studios": [],
+      "source": "OTHER",
+      "country": "CN"
+    },
+    {
+      "id": 122510,
+      "title_romaji": "Xue Zhong Han Dao Xíng",
+      "title_english": "Warriors Brisk in Snow",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "ONA",
+      "episodes": 30,
+      "duration_min": 29,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 156,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 12,
+        "day": 17
+      },
+      "studios": [
+        "Build Dream"
+      ],
+      "source": "OTHER",
+      "country": "CN"
+    },
+    {
+      "id": 168102,
+      "title_romaji": "Xing Men",
+      "title_english": "Star Gate",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "ONA",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 146,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2026,
+        "month": 12,
+        "day": 31
+      },
+      "studios": [
+        "Qiyuan Yinghua"
+      ],
+      "source": "OTHER",
+      "country": "CN"
+    },
+    {
+      "id": 220266,
+      "title_romaji": "Hitozuma OnaPet Yukino-san Chounaikai Onsen Ryokou Zenra Bus Guide!",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "OVA",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Hentai"
+      ],
+      "is_adult": true,
+      "average_score": null,
+      "popularity": 136,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 2,
+        "day": 26
+      },
+      "studios": [
+        "Collaboration Works petit"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 216858,
+      "title_romaji": "Haru to Gen: 70-sai, Hajimete Kosodate",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV_SHORT",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 135,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 4
+      },
+      "studios": [
+        "Imageworks Studio",
+        "Imagica Infos",
+        "Studio Nanahoshi"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 220267,
+      "title_romaji": "Nariiki Shimai",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "OVA",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Hentai"
+      ],
+      "is_adult": true,
+      "average_score": null,
+      "popularity": 129,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 2,
+        "day": 26
+      },
+      "studios": [
+        "Nur"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 220211,
+      "title_romaji": "San Ti Duan Pian Ji: Ping Xing Zhi Jing",
+      "title_english": "Three-Body Animated Anthology: Parallel Realms",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "ONA",
+      "episodes": 6,
+      "duration_min": null,
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 123,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2026,
+        "month": 12,
+        "day": 23
+      },
+      "studios": [
+        "Wonder Cat Animation"
+      ],
+      "source": "OTHER",
+      "country": "CN"
+    },
+    {
+      "id": 220969,
+      "title_romaji": "Hitozuma to Netorare Ryokou Ge: Hitozuma ga Ochiyuku Yoru",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "OVA",
+      "episodes": null,
+      "duration_min": 20,
+      "genres": [
+        "Hentai"
+      ],
+      "is_adult": true,
+      "average_score": null,
+      "popularity": 108,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 3,
+        "day": 12
+      },
+      "studios": [],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 220974,
+      "title_romaji": "Suieibu Kanojo wa Kashidashi-chuu.",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "OVA",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Hentai"
+      ],
+      "is_adult": true,
+      "average_score": null,
+      "popularity": 107,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 3,
+        "day": 26
+      },
+      "studios": [],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 220875,
+      "title_romaji": "Yami Shibai 18",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV_SHORT",
+      "episodes": null,
+      "duration_min": 3,
+      "genres": [],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 106,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 10
+      },
+      "studios": [
+        "ILCA"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 219505,
+      "title_romaji": "Pero Pero★Sparkles",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Comedy",
+        "Sci-Fi"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 101,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 10
+      },
+      "studios": [
+        "Usagi.Ou"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 214872,
+      "title_romaji": "Liangyao",
+      "title_english": "Wonder Drug",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "ONA",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Action"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 78,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 14
+      },
+      "studios": [],
+      "source": "ORIGINAL",
+      "country": "CN"
+    },
+    {
+      "id": 220004,
+      "title_romaji": "Josemaru",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV_SHORT",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 43,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 10
+      },
+      "studios": [
+        "Flow Entertainment"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 219924,
+      "title_romaji": "Atashinchi NEXT 3",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "ONA",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Comedy",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 33,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 1
+      },
+      "studios": [],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 217129,
+      "title_romaji": "Aware! Meisaku-kun (2027)",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": null,
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Comedy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 29,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": null
+      },
+      "studios": [],
+      "source": "OTHER",
+      "country": "JP"
+    }
+  ]
+}
