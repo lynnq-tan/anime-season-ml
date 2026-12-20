@@ -28,12 +28,15 @@ alter table public.perfis enable row level security;
 alter table public.favoritos enable row level security;
 alter table public.assistidos enable row level security;
 
+drop policy if exists "perfil proprio" on public.perfis;
 create policy "perfil proprio" on public.perfis
   for all using (auth.uid() = id) with check (auth.uid() = id);
 
+drop policy if exists "favoritos proprios" on public.favoritos;
 create policy "favoritos proprios" on public.favoritos
   for all using (auth.uid() = usuario_id) with check (auth.uid() = usuario_id);
 
+drop policy if exists "assistidos proprios" on public.assistidos;
 create policy "assistidos proprios" on public.assistidos
   for all using (auth.uid() = usuario_id) with check (auth.uid() = usuario_id);
 
