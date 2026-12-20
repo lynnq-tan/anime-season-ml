@@ -200,12 +200,35 @@ function PaginaAnalise({ historico }) {
 
 function PaginaRecomendacao({ items }) {
   const [favoritos, setFavoritos] = useState(() => new Set());
+  const [usuario, setUsuario] = useState(null);
+  const cfg = window.SUPABASE_CONFIG || {};
+  const cliente = cfg.url && cfg.anonKey && window.supabase
+    ? window.supabase.createClient(cfg.url, cfg.anonKey) : null;
+  useEffect(() => {
+    if (!cliente) return;
+    (async () => {
+      const { data } = await cliente.auth.getSession();
+      const user = data.session?.user || null;
+      setUsuario(user);
+      if (user) {
+        const { data: linhas } = await cliente.from('favoritos').select('anime_id');
+        if (linhas) setFavoritos(new Set(linhas.map(l => l.anime_id)));
+      }
+    })();
+  }, []);
   const populares = [...items].sort((a, b) => (b.popularity || 0) - (a.popularity || 0)).slice(0, 24);
-  const alternar = id => setFavoritos(prev => {
-    const novo = new Set(prev);
-    novo.has(id) ? novo.delete(id) : novo.add(id);
-    return novo;
-  });
+  const alternar = async id => {
+    const tinha = favoritos.has(id);
+    setFavoritos(prev => {
+      const novo = new Set(prev);
+      tinha ? novo.delete(id) : novo.add(id);
+      return novo;
+    });
+    if (cliente && usuario) {
+      if (tinha) await cliente.from('favoritos').delete().eq('anime_id', id);
+      else await cliente.from('favoritos').insert({ usuario_id: usuario.id, anime_id: id });
+    }
+  };
   const pesos = { genres: new Map(), studios: new Map(), format: new Map(), source: new Map() };
   for (const item of items.filter(i => favoritos.has(i.id))) {
     for (const campo of ['genres', 'studios'])
@@ -231,7 +254,7 @@ function PaginaRecomendacao({ items }) {
   return html`<div class="space-y-5">
     <section class="bg-white rounded-2xl border border-rosa/50 p-5 shadow-sm">
       <h2 class="font-bold text-lg mb-1">Marque seus favoritos da temporada</h2>
-      <p class="text-sm mb-4">O perfil de gosto aprende gênero, estúdio, formato e fonte dos favoritos e ranqueia o resto, com o porquê de cada recomendação.</p>
+      <p class="text-sm mb-4">${usuario ? 'Logado: seus favoritos ficam salvos na sua conta, separados dos outros usuários. ' : 'Sem login os favoritos vivem só nesta página; entre em Perfil para salvar na conta. '}O perfil de gosto aprende gênero, estúdio, formato e fonte dos favoritos e ranqueia o resto, com o porquê de cada recomendação.</p>
       <div class="flex flex-wrap gap-2">
         ${populares.map(i => html`
           <button onClick=${() => alternar(i.id)} title="${i.title_romaji}"
