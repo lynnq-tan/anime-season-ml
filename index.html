@@ -12,10 +12,15 @@ tailwind.config = { theme: { extend: { colors: {
 } } } }
 </script>
 <style>
-  body { background: #fff8fb; color: #1a1216; font-family: ui-sans-serif, system-ui, sans-serif; }
+  body { background: linear-gradient(180deg, #fff8fb, #fde7f0 240px, #fff8fb); color: #1a1216;
+         font-family: ui-sans-serif, system-ui, sans-serif; min-height: 100vh; }
   .barra { transition: width .4s ease; }
   .barra:hover { filter: brightness(1.12); }
   table { font-variant-numeric: tabular-nums; }
+  section, .cartao { transition: box-shadow .2s ease, transform .2s ease; }
+  section:hover, .cartao:hover { box-shadow: 0 8px 24px rgba(231,84,128,.16); }
+  nav a { transition: background .15s ease, color .15s ease; }
+  ::selection { background: #f7a8c4; }
 </style>
 </head>
 <body>
@@ -28,7 +33,8 @@ const html = htm.bind(h);
 
 const PAGINAS = [
   ['visao', 'Visão geral'], ['estudios', 'Estúdios'], ['generos', 'Gêneros'],
-  ['temporadas', 'Temporadas'], ['titulos', 'Títulos'], ['analise', 'Análise']
+  ['temporadas', 'Temporadas'], ['titulos', 'Títulos'], ['analise', 'Análise'],
+  ['recomendacao', 'Recomendação']
 ];
 
 function contar(items, chave) {
@@ -219,6 +225,64 @@ function PaginaAnalise({ historico }) {
   </div>`;
 }
 
+function PaginaRecomendacao({ items }) {
+  const [favoritos, setFavoritos] = useState(() => new Set());
+  const populares = [...items].sort((a, b) => (b.popularity || 0) - (a.popularity || 0)).slice(0, 24);
+  const alternar = id => setFavoritos(prev => {
+    const novo = new Set(prev);
+    novo.has(id) ? novo.delete(id) : novo.add(id);
+    return novo;
+  });
+  const pesos = { genres: new Map(), studios: new Map(), format: new Map(), source: new Map() };
+  for (const item of items.filter(i => favoritos.has(i.id))) {
+    for (const campo of ['genres', 'studios'])
+      for (const v of item[campo] || []) pesos[campo].set(v, (pesos[campo].get(v) || 0) + 2);
+    for (const campo of ['format', 'source'])
+      if (item[campo]) pesos[campo].set(item[campo], (pesos[campo].get(item[campo]) || 0) + 2);
+  }
+  const pontuar = c => {
+    let total = 0; const fatores = [];
+    for (const campo of ['genres', 'studios'])
+      for (const v of c[campo] || []) { const p = pesos[campo].get(v) || 0; if (p) { total += p; fatores.push([v, p]); } }
+    for (const campo of ['format', 'source']) {
+      const p = c[campo] ? pesos[campo].get(c[campo]) || 0 : 0;
+      if (p) { total += p; fatores.push([c[campo], p]); }
+    }
+    return [total, fatores.sort((a, b) => b[1] - a[1]).slice(0, 3)];
+  };
+  const recomendados = favoritos.size === 0
+    ? [...items].sort((a, b) => (b.average_score || 0) - (a.average_score || 0)).slice(0, 10)
+        .map(c => [c, null, [['popular bem avaliado', 0]]])
+    : items.filter(c => !favoritos.has(c.id)).map(c => [c, ...pontuar(c)])
+        .sort((a, b) => b[1] - a[1]).slice(0, 10);
+  return html`<div class="space-y-5">
+    <section class="bg-white rounded-2xl border border-rosa/50 p-5 shadow-sm">
+      <h2 class="font-bold text-lg mb-1">Marque seus favoritos da temporada</h2>
+      <p class="text-sm mb-4">O perfil de gosto aprende gênero, estúdio, formato e fonte dos favoritos e ranqueia o resto, com o porquê de cada recomendação.</p>
+      <div class="flex flex-wrap gap-2">
+        ${populares.map(i => html`
+          <button onClick=${() => alternar(i.id)} title="${i.title_romaji}"
+            class="px-3 py-1.5 rounded-full border text-sm ${favoritos.has(i.id) ? 'bg-rosaforte text-white border-rosaforte' : 'bg-white border-rosa/60'}">
+            ${favoritos.has(i.id) ? '♥ ' : ''}${i.title_romaji}</button>`)}
+      </div>
+    </section>
+    <section class="bg-white rounded-2xl border border-rosa/50 p-5 shadow-sm">
+      <h2 class="font-bold text-lg mb-4">${favoritos.size ? 'Recomendados para você' : 'Para começar, os bem avaliados'}</h2>
+      <ol class="space-y-3">
+        ${recomendados.map(([c, pontos, fatores], idx) => html`
+          <li class="flex items-baseline gap-3" title="${c.title_romaji}: ${pontos == null ? 'cold start' : pontos + ' pontos'}">
+            <span class="font-black text-rosaforte w-6">${idx + 1}</span>
+            <span class="flex-1"><span class="font-semibold">${c.title_romaji}</span>
+              <span class="block text-sm">${(c.studios || []).join(', ')} · ${(c.genres || []).join(', ')}</span>
+              <span class="block text-sm text-rosaforte">${fatores.map(([f, p]) => p ? `${f} +${p}` : f).join(' · ')}</span>
+            </span>
+            <span class="font-mono text-sm">${pontos == null ? (c.average_score ?? '-') : pontos}</span>
+          </li>`)}
+      </ol>
+    </section>
+  </div>`;
+}
+
 function App() {
   const [historico, setHistorico] = useState(null);
   const [erro, setErro] = useState(null);
@@ -229,7 +293,7 @@ function App() {
     (async () => {
       try {
         const lista = await (await fetch('https://api.github.com/repos/lynnq-tan/anime-season-ml/contents/data')).json();
-        const jsons = lista.filter(f => f.name.endsWith('.json') && !/^\d{4}-/.test(f.name))
+        const jsons = lista.filter(f => /^(winter|spring|summer|fall)-\d{4}\.json$/.test(f.name))
           .sort((a, b) => a.name.localeCompare(b.name));
         const snaps = await Promise.all(jsons.map(async f => await (await fetch(f.download_url)).json()));
         const ordem = { WINTER: 0, SPRING: 1, SUMMER: 2, FALL: 3 };
@@ -261,7 +325,12 @@ function App() {
     ${pagina === 'temporadas' && html`<${PaginaTemporadas} historico=${historico} />`}
     ${pagina === 'titulos' && html`<${PaginaTitulos} items=${items} />`}
     ${pagina === 'analise' && html`<${PaginaAnalise} historico=${historico} />`}
-    <footer class="mt-8 text-sm">Lynnq-tan com Mateus, doki doki. Dados da AniList, coleta semanal via CI.</footer>`;
+    ${pagina === 'recomendacao' && html`<${PaginaRecomendacao} items=${items} />`}
+    <footer class="mt-10 pt-5 border-t border-rosa/50 text-sm flex flex-wrap gap-2 justify-between">
+      <span>Lynnq-tan com Mateus, doki doki.</span>
+      <span>Dados da AniList · coleta e análise semanais via CI · motor em Rust</span>
+      <a class="text-rosaforte font-semibold" href="https://github.com/lynnq-tan/anime-season-ml">Código no GitHub</a>
+    </footer>`;
 }
 render(html`<${App} />`, document.getElementById('app'));
 </script>
