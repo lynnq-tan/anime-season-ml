@@ -24,7 +24,7 @@ jobs:
       - name: Rodar testes
         run: python -m pytest tests/ -q
       - name: Compilar coletor
-        run: python -m py_compile src/collect.py
+        run: python -m py_compile src/collect.py src/analyze.py
 
   collect:
     # So na coleta semanal ou manual, depois dos testes passarem
@@ -37,7 +37,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Coletar temporada atual da AniList
-        run: python src/collect.py --backfill 7
+        run: python src/collect.py --backfill 7 && python src/analyze.py
       - name: Commitar snapshot semanal
         run: |
           git config user.name "lynnq-tan"
