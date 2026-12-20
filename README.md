@@ -25,5 +25,6 @@ python -m pytest tests/ -q
 1. Série histórica de temporadas para treinar o motor.
 2. Motor de inferência em Rust: distribuição por estúdio, gênero e faixa etária, tamanho médio por formato e previsão da próxima temporada.
 3. Interface com gráficos e tooltip em todos os pontos, como manda a regra da casa.
+4. Recomendação por usuário (ideia do Mateus, anotada em 2026-12-19): analisar favoritos e assistidos para decidir com ML e DL quais animes a pessoa preferiria. Começar por filtragem de conteúdo com pesos aprendidos das notas sobre estúdio, gênero, formato, duração, temporada e fonte, ranqueando os lançamentos da temporada com explicação do porquê. DL com embeddings de anime e usuário só quando houver volume de listas para treinar. Cold start com o popular bem avaliado até os primeiros favoritos.
 
 Kira kira (♡ω♡)
