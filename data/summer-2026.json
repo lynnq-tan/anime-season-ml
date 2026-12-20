@@ -1,0 +1,4525 @@
+{
+  "collected_at": "2026-12-20",
+  "season": "SUMMER",
+  "season_year": 2026,
+  "count": 159,
+  "items": [
+    {
+      "id": 178789,
+      "title_romaji": "Mushoku Tensei III: Isekai Ittara Honki Dasu",
+      "title_english": "Mushoku Tensei: Jobless Reincarnation Season 3",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 14,
+      "duration_min": 24,
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Ecchi",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 86,
+      "popularity": 183700,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 4
+      },
+      "studios": [
+        "Studio Bind"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 196187,
+      "title_romaji": "Super no Ura de Yani Suu Futari",
+      "title_english": "Smoking Behind the Supermarket with You",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 81,
+      "popularity": 143924,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 10
+      },
+      "studios": [
+        "Asahi Production"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 185874,
+      "title_romaji": "BLEACH: Sennen Kessen-hen - Kashin-tan",
+      "title_english": "BLEACH: Thousand-Year Blood War - The Calamity",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 10,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": 88,
+      "popularity": 105503,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 25
+      },
+      "studios": [
+        "PIERROT FILMS"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 135865,
+      "title_romaji": "Youjo Senki II",
+      "title_english": "Saga of Tanya the Evil Season 2",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 80,
+      "popularity": 103294,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 8
+      },
+      "studios": [
+        "NUT"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 207141,
+      "title_romaji": "Yani Neko",
+      "title_english": "Chainsmoker Cat",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Comedy",
+        "Ecchi",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 71,
+      "popularity": 88348,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 3
+      },
+      "studios": [
+        "Bibury Animation Studios"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 180136,
+      "title_romaji": "Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru",
+      "title_english": "The Exiled Heavy Knight Knows How to Game the System",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 26,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 68,
+      "popularity": 83262,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 3
+      },
+      "studios": [
+        "GoHands"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 187538,
+      "title_romaji": "BLACK TORCH",
+      "title_english": "BLACK TORCH",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Sci-Fi",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": 68,
+      "popularity": 80545,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 4
+      },
+      "studios": [
+        "100studio"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 210031,
+      "title_romaji": "Seihantai na Kimi to Boku 2nd Season",
+      "title_english": "You and I Are Polar Opposites Season 2",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 13,
+      "duration_min": 24,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 84,
+      "popularity": 75712,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 5
+      },
+      "studios": [
+        "Lapin Track"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 103303,
+      "title_romaji": "Nijusseiki Denki Mokuroku: Eureka Evrika",
+      "title_english": "Sparks of Tomorrow",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 13,
+      "duration_min": 25,
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": 74,
+      "popularity": 66468,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 5
+      },
+      "studios": [
+        "Kyoto Animation"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 159309,
+      "title_romaji": "Otomege Sekai wa Mob ni Kibishii Sekai desu 2",
+      "title_english": "Trapped in a Dating Sim: The World of Otome Games is Tough for Mobs Season 2",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Mecha",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": 70,
+      "popularity": 62951,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 8
+      },
+      "studios": [
+        "ENGI"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 187260,
+      "title_romaji": "Kimi ga Shinu made Koi wo Shitai",
+      "title_english": "I Want to Love You Till Your Dying Day",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 13,
+      "duration_min": 24,
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": 75,
+      "popularity": 61740,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 7
+      },
+      "studios": [
+        "ROLL2"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 202269,
+      "title_romaji": "Toumei na Yoru ni Kakeru Kimi to, Me ni Mienai Koi wo Shita.",
+      "title_english": "Love Unseen Beneath the Clear Night Sky",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": 84,
+      "popularity": 60901,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 6
+      },
+      "studios": [
+        "Makaria"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 208044,
+      "title_romaji": "Rakudai Kenja no Gakuin Musou: Nidome no Tensei, S-Rank Cheat Majutsushi Bouken-roku",
+      "title_english": "From Overshadowed to Overpowered: Second Reincarnation of a Talentless Sage",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 62,
+      "popularity": 59392,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 6,
+        "day": 26
+      },
+      "studios": [
+        "EMT Squared"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 177699,
+      "title_romaji": "Koukaku Kidoutai: THE GHOST IN THE SHELL",
+      "title_english": "THE GHOST IN THE SHELL",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 10,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Ecchi",
+        "Psychological",
+        "Sci-Fi"
+      ],
+      "is_adult": false,
+      "average_score": 77,
+      "popularity": 58905,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 7
+      },
+      "studios": [
+        "Science SARU"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 188139,
+      "title_romaji": "Futsutsuka na Akujo de wa Gozaimasu ga: Suuguu Chouso Torikae Den",
+      "title_english": "Though I Am an Inept Villainess",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 11,
+      "duration_min": 24,
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": 81,
+      "popularity": 57127,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 12
+      },
+      "studios": [
+        "Doga Kobo"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 185542,
+      "title_romaji": "Gaikotsu Kishi-sama, Tadaima Isekai e Odekakechuu II",
+      "title_english": "Skeleton Knight in Another World Season 2",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 66,
+      "popularity": 55659,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 4
+      },
+      "studios": [
+        "Aura Studio"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 198946,
+      "title_romaji": "Clevatess II: Majuu no Ou to Itsuwari no Yuusha Denshou",
+      "title_english": "Clevatess Season 2",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 13,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 78,
+      "popularity": 53590,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 8
+      },
+      "studios": [
+        "Lay-duce"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 133007,
+      "title_romaji": "Mahou Shoujo Madoka☆Magica: Walpurgis no Kaiten",
+      "title_english": "Puella Magi Madoka Magica the Movie -Walpurgisnacht: Rising-",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 120,
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Mahou Shoujo",
+        "Mystery",
+        "Psychological",
+        "Thriller"
+      ],
+      "is_adult": false,
+      "average_score": 82,
+      "popularity": 52741,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 8,
+        "day": 28
+      },
+      "studios": [
+        "Shaft"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 194829,
+      "title_romaji": "Katainaka no Ossan, Kensei ni Naru II",
+      "title_english": "From Old Country Bumpkin to Master Swordsman II",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 23,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 72,
+      "popularity": 51483,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 8
+      },
+      "studios": [
+        "Hayabusa Film",
+        "Passione"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 190569,
+      "title_romaji": "Tenmaku no Jaadugar",
+      "title_english": "Jaadugar: A Witch in Mongolia",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 23,
+      "genres": [
+        "Adventure",
+        "Drama"
+      ],
+      "is_adult": false,
+      "average_score": 83,
+      "popularity": 50692,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 4
+      },
+      "studios": [
+        "Science SARU"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 209983,
+      "title_romaji": "Hell Mode: Yarikomi-zuki no Gamer wa Haisettei no Isekai de Musou Suru 2nd Season",
+      "title_english": "HELL MODE: The Hardcore Gamer Dominates in Another World with Garbage Balancing Season 2",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 13,
+      "duration_min": 25,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 72,
+      "popularity": 49710,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 4
+      },
+      "studios": [
+        "Yokohama Animation Lab"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 201514,
+      "title_romaji": "Saijo no Osewa: Takane no Hanadarake na Meimonkou de, Gakuin Ichi no Ojou-sama (Seikatsu Nouryoku Kaimu) wo Kagenagara Osewa suru Koto ni Narimashita",
+      "title_english": "Rich Girl Caretaker: I'm Secretly the Caregiver of the Most Popular Girl in This Rich Kid School",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": 69,
+      "popularity": 49620,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 5
+      },
+      "studios": [
+        "Brain's Base"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 199111,
+      "title_romaji": "Grand Blue Season 3",
+      "title_english": "Grand Blue Dreaming Season 3",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Comedy",
+        "Slice of Life",
+        "Sports"
+      ],
+      "is_adult": false,
+      "average_score": 82,
+      "popularity": 47371,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 7
+      },
+      "studios": [
+        "Zero-G",
+        "Saber Works"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 169583,
+      "title_romaji": "Tenkousaki no Seiso Karen na Bishoujo ga, Mukashi Danshi to Omotte Issho ni Asonda Osananajimi datta Ken",
+      "title_english": "Oh Boy, Was I Wrong About Her",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": 68,
+      "popularity": 47271,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 6
+      },
+      "studios": [
+        "project No.9"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 200637,
+      "title_romaji": "Kimi no Koto ga Dai Dai Dai Dai Daisuki na 100-nin no Kanojo 3rd Season",
+      "title_english": "The 100 Girlfriends Who Really, Really, Really, Really, REALLY Love You Season 3",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Comedy",
+        "Ecchi",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": 80,
+      "popularity": 46641,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 5
+      },
+      "studios": [
+        "Bibury Animation Studios"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 204466,
+      "title_romaji": "Otome Kaijuu Caraméliser",
+      "title_english": "KAIJU GIRL CARAMELISE",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": 75,
+      "popularity": 46361,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 3
+      },
+      "studios": [
+        "LIDENFILMS"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 199748,
+      "title_romaji": "Koko wa Ore ni Makasete Saki ni Ike to Ittekara 10-nen ga Tattara Densetsu ni Natteita.",
+      "title_english": "I Became a Legend After My 10 Year-Long Last Stand",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 12,
+      "duration_min": 23,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 62,
+      "popularity": 46164,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 3
+      },
+      "studios": [
+        "Gekkou"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 184356,
+      "title_romaji": "Dogul Wang",
+      "title_english": "Tomb Raider King",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 23,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 68,
+      "popularity": 45705,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 9
+      },
+      "studios": [
+        "STUDIO EEK"
+      ],
+      "source": "MANGA",
+      "country": "KR"
+    },
+    {
+      "id": 197715,
+      "title_romaji": "LV999 no Murabito",
+      "title_english": "The Villager of Level 999",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 61,
+      "popularity": 42538,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 2
+      },
+      "studios": [
+        "Brain's Base"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 177637,
+      "title_romaji": "Sayonara Lara",
+      "title_english": "Goodbye, Lara",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": 76,
+      "popularity": 38499,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 6
+      },
+      "studios": [
+        "Kinema Citrus"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 196218,
+      "title_romaji": "Ryoumin 0-Nin Start no Henkyou Ryoushu-sama",
+      "title_english": "The Frontier Lord Begins with Zero Subjects",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 12,
+      "duration_min": 25,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Fantasy",
+        "Romance",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 68,
+      "popularity": 37408,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 3
+      },
+      "studios": [
+        "animation studio42"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 198409,
+      "title_romaji": "Sekai Saikyou no Kouei: Meikyuukoku no Shinjin Tansakusha",
+      "title_english": "The World's Strongest Rearguard",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 57,
+      "popularity": 32328,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 5
+      },
+      "studios": [
+        "Maho Film"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 128757,
+      "title_romaji": "Tai-Ari deshita.: Ojou-sama wa Kakutou Game nante Shinai",
+      "title_english": "Young Ladies Don't Play Fighting Games",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Drama"
+      ],
+      "is_adult": false,
+      "average_score": 75,
+      "popularity": 31806,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 7
+      },
+      "studios": [
+        "diomedéa"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 199066,
+      "title_romaji": "Hanaori-san wa Tensei Shite mo Kenka ga Shitai",
+      "title_english": "Hanaori-san Still Wants to Fight in the Next Life",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": 73,
+      "popularity": 31683,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 12
+      },
+      "studios": [
+        "LIDENFILMS"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 182616,
+      "title_romaji": "Nige Jouzu no Wakagimi 2nd Season",
+      "title_english": "The Elusive Samurai Season 2",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "is_adult": false,
+      "average_score": 76,
+      "popularity": 31408,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 17
+      },
+      "studios": [
+        "CloverWorks"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 169582,
+      "title_romaji": "Saikyou Degarashi Ouji no Anyaku Teii Arasoi: Munou wo Enjiru SS Rank Ouji wa Koui Keishou-sen wo Kage kara Shihai suru",
+      "title_english": "The Insipid Prince's Furtive Grab for the Throne",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Fantasy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": 64,
+      "popularity": 29814,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 6
+      },
+      "studios": [
+        "Maho Film"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 199408,
+      "title_romaji": "Buchigire Reijou wa Houfuku wo Chikaimashita.: Madousho no Chikara de Sokoku wo Tataki Tsubushimasu",
+      "title_english": "A Livid Lady’s Guide to Getting Even: How I Crushed My Homeland with My Mighty Grimoires",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Drama",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 69,
+      "popularity": 29231,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 6
+      },
+      "studios": [
+        "Studio Comet"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 186863,
+      "title_romaji": "Neko to Ryuu",
+      "title_english": "The Cat and the Dragon",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 78,
+      "popularity": 28136,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 6,
+        "day": 27
+      },
+      "studios": [
+        "OLM"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 194219,
+      "title_romaji": "Oni no Hanayome",
+      "title_english": "The Ogre's Bride",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": 69,
+      "popularity": 27471,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 5
+      },
+      "studios": [
+        "Colored Pencil Animation Japan"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 192800,
+      "title_romaji": "Heroine? Seijo? Iie, All Works Maid desu (Ko)!",
+      "title_english": "Heroine? Saint? No, I’m an All-Works Maid (And Proud of It)!",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Comedy",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 70,
+      "popularity": 25269,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 6,
+        "day": 24
+      },
+      "studios": [
+        "EMT Squared"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 206521,
+      "title_romaji": "World Is Dancing",
+      "title_english": "The World Is Dancing",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 13,
+      "duration_min": 24,
+      "genres": [
+        "Drama"
+      ],
+      "is_adult": false,
+      "average_score": 71,
+      "popularity": 24050,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 6,
+        "day": 29
+      },
+      "studios": [
+        "Cypic"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 207674,
+      "title_romaji": "Ushiro no Shoumen Kamui-san",
+      "title_english": "KAMUI ---He's behind you",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV_SHORT",
+      "episodes": 12,
+      "duration_min": 12,
+      "genres": [
+        "Comedy",
+        "Ecchi",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": 59,
+      "popularity": 23812,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 4
+      },
+      "studios": [
+        "Zero-G",
+        "ZG-R"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 141953,
+      "title_romaji": "Jiyi Guanli Ju (2026)",
+      "title_english": "False Memory (2026)",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 7,
+      "duration_min": 29,
+      "genres": [
+        "Action",
+        "Drama",
+        "Mystery",
+        "Psychological",
+        "Sci-Fi"
+      ],
+      "is_adult": false,
+      "average_score": 87,
+      "popularity": 23700,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 8,
+        "day": 2
+      },
+      "studios": [
+        "Studio Tumble",
+        "Flint Sugar"
+      ],
+      "source": "ORIGINAL",
+      "country": "CN"
+    },
+    {
+      "id": 196219,
+      "title_romaji": "Mujikaku Seijo wa Kyou mo Muishiki ni Chikara wo Tare Nagasu",
+      "title_english": "The Oblivious Saint Can't Contain Her Power",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": 63,
+      "popularity": 23693,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 6,
+        "day": 30
+      },
+      "studios": [
+        "Magic Bus",
+        "Picante Circus"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 191832,
+      "title_romaji": "Shiguang Dailiren III Part One",
+      "title_english": "Link Click Season 3",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 12,
+      "duration_min": 21,
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Supernatural",
+        "Thriller"
+      ],
+      "is_adult": false,
+      "average_score": 85,
+      "popularity": 21890,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 8,
+        "day": 14
+      },
+      "studios": [
+        "CMC Media"
+      ],
+      "source": "ORIGINAL",
+      "country": "CN"
+    },
+    {
+      "id": 211711,
+      "title_romaji": "Boku no Hero Academia: I am a hero too",
+      "title_english": "My Hero Academia: I am a hero too",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "SPECIAL",
+      "episodes": 1,
+      "duration_min": 6,
+      "genres": [
+        "Fantasy",
+        "Music",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 76,
+      "popularity": 20341,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 8,
+        "day": 3
+      },
+      "studios": [],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 198709,
+      "title_romaji": "Tefuda ga Oome no Victoria",
+      "title_english": "Victoria of Many Faces",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 9,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": 74,
+      "popularity": 18063,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 8
+      },
+      "studios": [
+        "Studio DEEN"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 209504,
+      "title_romaji": "Suterare Seijo no Isekai Gohantabi: Kakure Skill de Camping Car wo Shoukan Shimashita",
+      "title_english": "The Forsaken Saintess and Her Foodie Roadtrip in Another World",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 64,
+      "popularity": 17886,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 6
+      },
+      "studios": [
+        "EMT Squared"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 211308,
+      "title_romaji": "THE RIBBON HERO",
+      "title_english": "THE RIBBON HERO",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 109,
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Mahou Shoujo"
+      ],
+      "is_adult": false,
+      "average_score": 65,
+      "popularity": 17716,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 8,
+        "day": 8
+      },
+      "studios": [
+        "OUTLINE"
+      ],
+      "source": null,
+      "country": "JP"
+    },
+    {
+      "id": 197178,
+      "title_romaji": "ONE PIECE HEROINES",
+      "title_english": "ONE PIECE HEROINES",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "SPECIAL",
+      "episodes": 1,
+      "duration_min": 23,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 77,
+      "popularity": 17497,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 5
+      },
+      "studios": [
+        "Toei Animation"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 203880,
+      "title_romaji": "Reiwa no Dara-san",
+      "title_english": "Dara-san of the Reiwa Era",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 13,
+      "duration_min": 24,
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": 73,
+      "popularity": 17443,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 2
+      },
+      "studios": [
+        "Asahi Production"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 203490,
+      "title_romaji": "Uchi no Otouto-domo ga Sumimasen",
+      "title_english": "Please Excuse My Younger Brothers",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 24,
+      "duration_min": 24,
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 71,
+      "popularity": 15061,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 4
+      },
+      "studios": [
+        "Lay-duce"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 208225,
+      "title_romaji": "\"Kimi wo Aisuru Ki wa nai\" to Itta Jiki Koushaku-sama ga Naze ka Dekiai Shitekimasu",
+      "title_english": "The Duke’s Son Claims He Won’t Love Me Yet Showers Me with Adoration",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 23,
+      "genres": [
+        "Fantasy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": 67,
+      "popularity": 14788,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 5
+      },
+      "studios": [
+        "Zero-G",
+        "Grass"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 188525,
+      "title_romaji": "Kore Kaite Shine",
+      "title_english": "Draw This, Then Die!",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 23,
+      "genres": [
+        "Comedy",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 81,
+      "popularity": 14751,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 3
+      },
+      "studios": [
+        "Shin-Ei Animation"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 196356,
+      "title_romaji": "Ibitte Konai Gibo to Gishi",
+      "title_english": "My Stepmother and Stepsisters Aren’t Wicked",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Comedy",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 70,
+      "popularity": 14331,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 8
+      },
+      "studios": [
+        "NEWON"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 204060,
+      "title_romaji": "Tetsunabe no Jan!",
+      "title_english": "Iron Wok Jan!",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 23,
+      "genres": [
+        "Action",
+        "Psychological"
+      ],
+      "is_adult": false,
+      "average_score": 75,
+      "popularity": 13193,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 5
+      },
+      "studios": [
+        "TROYCA"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 209961,
+      "title_romaji": "Shibou Yuugi de Meshi wo Kuu. 44: CLOUDY BEACH",
+      "title_english": "SHIBOYUGI: Playing Death Games to Put Food on the Table 44: CLOUDY BEACH",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 90,
+      "genres": [
+        "Action",
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "is_adult": false,
+      "average_score": 70,
+      "popularity": 13089,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 10
+      },
+      "studios": [
+        "Studio DEEN"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 207809,
+      "title_romaji": "Sora wa Akai Kawa no Hotori",
+      "title_english": "Red River",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 24,
+      "duration_min": 23,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": 61,
+      "popularity": 12705,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 8
+      },
+      "studios": [
+        "Tatsunoko Production"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 196017,
+      "title_romaji": "Grow Up Show: Himawari no Circus-dan",
+      "title_english": "Grow Up Show",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 13,
+      "duration_min": 24,
+      "genres": [
+        "Adventure",
+        "Slice of Life",
+        "Sports"
+      ],
+      "is_adult": false,
+      "average_score": 73,
+      "popularity": 11325,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 5
+      },
+      "studios": [
+        "A-1 Pictures",
+        "Psyde Kick Studio"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 185875,
+      "title_romaji": "Mahou Shoujo Lyrical Nanoha EXCEEDS Gun Blaze Vengeance",
+      "title_english": "Magical Girl Lyrical Nanoha EXCEEDS Gun Blaze Vengeance",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Mahou Shoujo",
+        "Sci-Fi"
+      ],
+      "is_adult": false,
+      "average_score": 64,
+      "popularity": 10945,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 5
+      },
+      "studios": [
+        "Seven Arcs"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 214031,
+      "title_romaji": "Mob Psycho 100: 10 Shuunen Kinen Tokubetsu Eizou",
+      "title_english": "Mob Psycho 100 10th Anniversary Special Movie",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "SPECIAL",
+      "episodes": 1,
+      "duration_min": 2,
+      "genres": [
+        "Comedy",
+        "Slice of Life",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": 76,
+      "popularity": 9556,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 12
+      },
+      "studios": [
+        "bones film"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 208754,
+      "title_romaji": "Unanswered//butterfly: Sword Art Online",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 110,
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "is_adult": false,
+      "average_score": 59,
+      "popularity": 9421,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 10
+      },
+      "studios": [
+        "POLYGON PICTURES"
+      ],
+      "source": "VIDEO_GAME",
+      "country": "JP"
+    },
+    {
+      "id": 198376,
+      "title_romaji": "BanG Dream! Yume∞Mita",
+      "title_english": "BanG Dream! YUME∞MITA",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 13,
+      "duration_min": 24,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Music",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 75,
+      "popularity": 8975,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 2
+      },
+      "studios": [
+        "NICHICALINE"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 209669,
+      "title_romaji": "Hanazakari no Kimitachi e 2nd Season",
+      "title_english": "Hana-Kimi Season 2",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 13,
+      "duration_min": 24,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 72,
+      "popularity": 8465,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 2
+      },
+      "studios": [
+        "Signal.MD"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 108992,
+      "title_romaji": "Mebius Dust",
+      "title_english": "Mebius Dust",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": 49,
+      "popularity": 8258,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 9
+      },
+      "studios": [
+        "Doga Kobo"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 185692,
+      "title_romaji": "Kabushiki Gaisha Magi Lumiere 2nd Season",
+      "title_english": "Magilumiere Magical Girls Inc. Season 2",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Fantasy",
+        "Mahou Shoujo"
+      ],
+      "is_adult": false,
+      "average_score": 68,
+      "popularity": 7957,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 5
+      },
+      "studios": [
+        "J.C.STAFF"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 204431,
+      "title_romaji": "Kaijuu 8-gou: Narumi no Heijitsu",
+      "title_english": "Narumi's Week at Work",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "SPECIAL",
+      "episodes": 4,
+      "duration_min": null,
+      "genres": [
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 66,
+      "popularity": 7479,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 9,
+        "day": 5
+      },
+      "studios": [
+        "Production I.G"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 206819,
+      "title_romaji": "Kimi to Hanabi to Yakusoku to",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": null,
+      "genres": [
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": 63,
+      "popularity": 7402,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 17
+      },
+      "studios": [
+        "SynergySP",
+        "The Answer Studio"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 206249,
+      "title_romaji": "Iwamoto-senpai no Suisen",
+      "title_english": "Recommendations from Iwamoto-Senpai",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": 55,
+      "popularity": 7082,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 4
+      },
+      "studios": [
+        "Studio DEEN"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 200230,
+      "title_romaji": "Let's Go Kaikigumi",
+      "title_english": "Let's go KAIKIGUMI",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": 64,
+      "popularity": 6732,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 5
+      },
+      "studios": [
+        "C-Station"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 201667,
+      "title_romaji": "Bungou Stray Dogs Wan! 2",
+      "title_english": "Bungo Stray Dogs WAN! 2",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV_SHORT",
+      "episodes": 12,
+      "duration_min": 12,
+      "genres": [
+        "Comedy",
+        "Slice of Life",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": 73,
+      "popularity": 5376,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 2
+      },
+      "studios": [
+        "bones",
+        "Nomad"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 213484,
+      "title_romaji": "Bai Ri Cheng Wang",
+      "title_english": "Crowned in a Hundred Days",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 25,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 68,
+      "popularity": 5204,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 3
+      },
+      "studios": [
+        "Studio LAN"
+      ],
+      "source": "ORIGINAL",
+      "country": "CN"
+    },
+    {
+      "id": 213847,
+      "title_romaji": "Star Wars: Visions - Kyuuninme no Jedi",
+      "title_english": "Star Wars: Visions Presents - The Ninth Jedi",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 8,
+      "duration_min": 28,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "is_adult": false,
+      "average_score": 70,
+      "popularity": 5092,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 8,
+        "day": 5
+      },
+      "studios": [
+        "Production I.G"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 205068,
+      "title_romaji": "Wollum Jogyonim",
+      "title_english": "One-Room TA",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 7,
+      "duration_min": 10,
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 77,
+      "popularity": 4911,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 8,
+        "day": 28
+      },
+      "studios": [],
+      "source": "MANGA",
+      "country": "KR"
+    },
+    {
+      "id": 169080,
+      "title_romaji": "Azur Lane: Bisoku Zenshin! Ni!!",
+      "title_english": "Anime AzurLane: Slow Ahead! Season 2",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV_SHORT",
+      "episodes": 12,
+      "duration_min": 9,
+      "genres": [
+        "Ecchi",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 66,
+      "popularity": 4423,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 6
+      },
+      "studios": [
+        "studio CANDY BOX"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 202429,
+      "title_romaji": "Wareware wa Uchuujin",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 118,
+      "genres": [
+        "Drama"
+      ],
+      "is_adult": false,
+      "average_score": 73,
+      "popularity": 4045,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 9,
+        "day": 25
+      },
+      "studios": [
+        "NOTHING NEW",
+        "Miyu Productions"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 194116,
+      "title_romaji": "Saishuu Gakushou Hibike! Euphonium - Kouhen",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 127,
+      "genres": [
+        "Drama",
+        "Music",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 75,
+      "popularity": 3683,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 9,
+        "day": 11
+      },
+      "studios": [
+        "Kyoto Animation"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 202717,
+      "title_romaji": "Chiikawa: Ningyo no Shima no Himitsu",
+      "title_english": "CHIIKAWA THE MOVIE: THE SECRET OF THE MERMAID ISLAND",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 99,
+      "genres": [
+        "Comedy",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 81,
+      "popularity": 3683,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 24
+      },
+      "studios": [
+        "Cypic"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 213665,
+      "title_romaji": "Migawari Reijou wo Sukutta no wa Reikoku Mujihi na Koori no Ouji no Ai deshita",
+      "title_english": "Saved By the Ice Cold Prince's Embrace",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV_SHORT",
+      "episodes": 12,
+      "duration_min": 5,
+      "genres": [
+        "Fantasy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": 56,
+      "popularity": 3509,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 7
+      },
+      "studios": [
+        "Imageworks Studio",
+        "Imagica Infos"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 213666,
+      "title_romaji": "Perfect Addiction",
+      "title_english": "Perfect Addiction",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 12,
+      "duration_min": 5,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": 59,
+      "popularity": 3396,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 8
+      },
+      "studios": [
+        "Imagica Infos",
+        "Imageworks Studio"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 211220,
+      "title_romaji": "Li Xiongmao",
+      "title_english": "Raised by Demons: Panda Li",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 18,
+      "duration_min": null,
+      "genres": [
+        "Adventure"
+      ],
+      "is_adult": false,
+      "average_score": 67,
+      "popularity": 2477,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 29
+      },
+      "studios": [
+        "GARDEN"
+      ],
+      "source": "OTHER",
+      "country": "CN"
+    },
+    {
+      "id": 199418,
+      "title_romaji": "Wan Ren Zhi Shang",
+      "title_english": "Above Myriads",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 14,
+      "duration_min": 20,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 66,
+      "popularity": 2400,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 6,
+        "day": 9
+      },
+      "studios": [
+        "BeiJing BoYiChuangWei Digital Media"
+      ],
+      "source": "OTHER",
+      "country": "CN"
+    },
+    {
+      "id": 207254,
+      "title_romaji": "Thunder 3",
+      "title_english": "Thunder 3",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "is_adult": false,
+      "average_score": 53,
+      "popularity": 2335,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 9
+      },
+      "studios": [
+        "UNEND"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 195833,
+      "title_romaji": "Honoo no Toukyuujyo Dodge Danko",
+      "title_english": "Flaming Dodgeball Girl Danko",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Comedy",
+        "Sports"
+      ],
+      "is_adult": false,
+      "average_score": 65,
+      "popularity": 2320,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 6
+      },
+      "studios": [
+        "CUE"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 214703,
+      "title_romaji": "Ghost Meets Gal!",
+      "title_english": "Ghost Meets Gal!",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV_SHORT",
+      "episodes": null,
+      "duration_min": 2,
+      "genres": [
+        "Comedy",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 56,
+      "popularity": 2089,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 9,
+        "day": 5
+      },
+      "studios": [
+        "AtoriE"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 208685,
+      "title_romaji": "Onaji Zemi no Someya-san ga Sexy Joyuu Datta Hanashi.",
+      "title_english": "My Classmate’s a Sexy Actress, and Now We Live Together?!",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 8,
+      "duration_min": 7,
+      "genres": [
+        "Hentai"
+      ],
+      "is_adult": true,
+      "average_score": 61,
+      "popularity": 1934,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 6
+      },
+      "studios": [
+        "Studio Houkiboshi"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 209800,
+      "title_romaji": "Yoroi Shinden Samurai Troopers Part 2",
+      "title_english": "Yoroi-Shinden Samurai Troopers Cour 2",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "is_adult": false,
+      "average_score": 58,
+      "popularity": 1895,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 7
+      },
+      "studios": [
+        "Sunrise"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 176373,
+      "title_romaji": "Shiranuhi",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 36,
+      "genres": [
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 1793,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 8,
+        "day": 21
+      },
+      "studios": [
+        "CoMix Wave"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 206194,
+      "title_romaji": "Zhan Shen: Fanchen Shen Yu 2",
+      "title_english": "Slay The Gods 2",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 15,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 77,
+      "popularity": 1421,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 6,
+        "day": 25
+      },
+      "studios": [
+        "Shenman Entertainment"
+      ],
+      "source": "OTHER",
+      "country": "CN"
+    },
+    {
+      "id": 213831,
+      "title_romaji": "Snack HAZAMA",
+      "title_english": "Snack Hazama",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV_SHORT",
+      "episodes": 12,
+      "duration_min": 12,
+      "genres": [
+        "Comedy",
+        "Ecchi",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": 53,
+      "popularity": 1413,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 4
+      },
+      "studios": [
+        "Front Wing"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 166444,
+      "title_romaji": "Cheng Ye Xiao He",
+      "title_english": "To Be Winner",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 16,
+      "duration_min": 21,
+      "genres": [
+        "Action",
+        "Romance",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 64,
+      "popularity": 1148,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 8,
+        "day": 3
+      },
+      "studios": [],
+      "source": "MANGA",
+      "country": "CN"
+    },
+    {
+      "id": 213961,
+      "title_romaji": "Youjo Shenki 2",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 12,
+      "duration_min": 2,
+      "genres": [
+        "Comedy",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 61,
+      "popularity": 1132,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 9
+      },
+      "studios": [
+        "Studio PuYUKAI"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 196223,
+      "title_romaji": "Cyborg 009: Nemesis",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 3,
+      "duration_min": 30,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 1002,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 19
+      },
+      "studios": [
+        "Arect"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 212617,
+      "title_romaji": "Inaka ni wa Kore Kurai Shika Goraku ga nai",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "OVA",
+      "episodes": null,
+      "duration_min": 16,
+      "genres": [
+        "Hentai"
+      ],
+      "is_adult": true,
+      "average_score": 70,
+      "popularity": 1002,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 31
+      },
+      "studios": [
+        "T-REX"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 217126,
+      "title_romaji": "Meitantei Conan: Sanjuugou Satsujin Jiken",
+      "title_english": "Detective Conan: The Counterfeit Case of Ultra 30",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "SPECIAL",
+      "episodes": 1,
+      "duration_min": 120,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Mystery"
+      ],
+      "is_adult": false,
+      "average_score": 69,
+      "popularity": 978,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 9,
+        "day": 25
+      },
+      "studios": [
+        "TMS Entertainment"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 212272,
+      "title_romaji": "Deco x Deco THE ANIMATION",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "OVA",
+      "episodes": 2,
+      "duration_min": 20,
+      "genres": [
+        "Comedy",
+        "Hentai",
+        "Romance"
+      ],
+      "is_adult": true,
+      "average_score": 68,
+      "popularity": 969,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 31
+      },
+      "studios": [
+        "Seven"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 198654,
+      "title_romaji": "Meitantei Precure! Fushigi na Niwa to Futari no Himitsu",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 71,
+      "genres": [
+        "Mahou Shoujo"
+      ],
+      "is_adult": false,
+      "average_score": 64,
+      "popularity": 927,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 9,
+        "day": 18
+      },
+      "studios": [
+        "Toei Animation"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 211232,
+      "title_romaji": "Majo no Tani no Yoru",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 14,
+      "genres": [
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 905,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 8
+      },
+      "studios": [
+        "Studio Ghibli"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 199409,
+      "title_romaji": "Yi Nian Yongheng 4",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 46,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 71,
+      "popularity": 858,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 22
+      },
+      "studios": [
+        "B.CMAY PICTURES"
+      ],
+      "source": "OTHER",
+      "country": "CN"
+    },
+    {
+      "id": 212652,
+      "title_romaji": "Kidou Keisatsu Patlabor EZY File 2",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "OVA",
+      "episodes": 3,
+      "duration_min": 24,
+      "genres": [
+        "Mecha"
+      ],
+      "is_adult": false,
+      "average_score": 59,
+      "popularity": 853,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 8,
+        "day": 21
+      },
+      "studios": [
+        "J.C.STAFF"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 213733,
+      "title_romaji": "Kanojo Saimin",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "OVA",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Hentai"
+      ],
+      "is_adult": true,
+      "average_score": 65,
+      "popularity": 853,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 8,
+        "day": 28
+      },
+      "studios": [
+        "T-REX"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 213066,
+      "title_romaji": "Muramata-san no Aijou",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "OVA",
+      "episodes": 3,
+      "duration_min": 20,
+      "genres": [
+        "Hentai"
+      ],
+      "is_adult": true,
+      "average_score": 65,
+      "popularity": 801,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 9,
+        "day": 11
+      },
+      "studios": [],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 213732,
+      "title_romaji": "Mujikaku na Osananajimi to Kyoumi Honi de Yatte Mitara THE ANIMATION",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "OVA",
+      "episodes": null,
+      "duration_min": 20,
+      "genres": [
+        "Hentai"
+      ],
+      "is_adult": true,
+      "average_score": 70,
+      "popularity": 768,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 9,
+        "day": 25
+      },
+      "studios": [
+        "Seven"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 211338,
+      "title_romaji": "Harem-tou e Youkoso!",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "OVA",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Hentai"
+      ],
+      "is_adult": true,
+      "average_score": 56,
+      "popularity": 745,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 31
+      },
+      "studios": [
+        "Collaboration Works petit"
+      ],
+      "source": "VISUAL_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 202896,
+      "title_romaji": "Cheat Item Kanrikyoku no Oshigoto EX Sanzan Yarareta Ato Dashi Douse Zenbu Wasureru kara Higaisha Tsumamigui Shitemo Ii yo ne",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 1,
+      "duration_min": 20,
+      "genres": [
+        "Hentai"
+      ],
+      "is_adult": true,
+      "average_score": 57,
+      "popularity": 736,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 3
+      },
+      "studios": [
+        "Studio SUNHAN"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 212574,
+      "title_romaji": "Pure x Holic: Junketsu Otome to Kon’in Kankei!? The Animation",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "OVA",
+      "episodes": 2,
+      "duration_min": 20,
+      "genres": [
+        "Fantasy",
+        "Hentai"
+      ],
+      "is_adult": true,
+      "average_score": 64,
+      "popularity": 728,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 8,
+        "day": 28
+      },
+      "studios": [
+        "Seven"
+      ],
+      "source": "VISUAL_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 213356,
+      "title_romaji": "Guangyin Zhi Wai 2",
+      "title_english": "Beyond Time's Gaze 2",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 52,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 76,
+      "popularity": 690,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 6,
+        "day": 21
+      },
+      "studios": [
+        "Yien Animation"
+      ],
+      "source": "OTHER",
+      "country": "CN"
+    },
+    {
+      "id": 202851,
+      "title_romaji": "Fanren Xiu Xian Zhuan Di Wu Ji",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 52,
+      "duration_min": 20,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 76,
+      "popularity": 658,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 6,
+        "day": 13
+      },
+      "studios": [
+        "Original Force",
+        "Wonder Cat Animation"
+      ],
+      "source": "OTHER",
+      "country": "CN"
+    },
+    {
+      "id": 168134,
+      "title_romaji": "Hua Xianzi: Mofa Xiang Dui Lun",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 26,
+      "duration_min": null,
+      "genres": [
+        "Mahou Shoujo"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 645,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 4
+      },
+      "studios": [
+        "Wawayu Animation"
+      ],
+      "source": "ORIGINAL",
+      "country": "CN"
+    },
+    {
+      "id": 213750,
+      "title_romaji": "Bananya: At-Home Party",
+      "title_english": "Bananya 10th Anniversary Special",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "SPECIAL",
+      "episodes": 1,
+      "duration_min": 8,
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 63,
+      "popularity": 630,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 10
+      },
+      "studios": [
+        "Lesprit",
+        "TMS Entertainment"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 214260,
+      "title_romaji": "Zeri Feisheng",
+      "title_english": "A Good Day to Ascend",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 30,
+      "duration_min": 20,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 65,
+      "popularity": 604,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 18
+      },
+      "studios": [
+        "CG Year"
+      ],
+      "source": "OTHER",
+      "country": "CN"
+    },
+    {
+      "id": 213067,
+      "title_romaji": "Netorareta Bakunyuu Tsuma-tachi 2",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "OVA",
+      "episodes": 2,
+      "duration_min": 20,
+      "genres": [
+        "Hentai"
+      ],
+      "is_adult": true,
+      "average_score": 62,
+      "popularity": 596,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 9,
+        "day": 18
+      },
+      "studios": [],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 208829,
+      "title_romaji": "Crayon Shin-chan: Kikikaikai! Ora no Youkai Vacation",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "MOVIE",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 575,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 31
+      },
+      "studios": [
+        "Shin-Ei Animation"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 213359,
+      "title_romaji": "Yami Shibai 17",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV_SHORT",
+      "episodes": 13,
+      "duration_min": 3,
+      "genres": [
+        "Horror",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": 50,
+      "popularity": 571,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 13
+      },
+      "studios": [
+        "ILCA"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 154122,
+      "title_romaji": "Nano List",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Romance",
+        "Sci-Fi"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 567,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 8,
+        "day": 17
+      },
+      "studios": [
+        "Gale"
+      ],
+      "source": "MANGA",
+      "country": "KR"
+    },
+    {
+      "id": 215761,
+      "title_romaji": "POKÉTOON (2026)",
+      "title_english": "POKÉTOON (2026)",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 2,
+      "duration_min": 10,
+      "genres": [
+        "Adventure",
+        "Fantasy",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 63,
+      "popularity": 522,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 8,
+        "day": 12
+      },
+      "studios": [
+        "Studio Chromato",
+        "Studio Colorido",
+        "Shirogumi"
+      ],
+      "source": "VIDEO_GAME",
+      "country": "JP"
+    },
+    {
+      "id": 206273,
+      "title_romaji": "Yi Zhan Cangqiong",
+      "title_english": "GuAn",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 26,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 67,
+      "popularity": 507,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 28
+      },
+      "studios": [
+        "Shenman Entertainment"
+      ],
+      "source": "ORIGINAL",
+      "country": "CN"
+    },
+    {
+      "id": 213686,
+      "title_romaji": "NTR Kishi",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "OVA",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Hentai"
+      ],
+      "is_adult": true,
+      "average_score": 52,
+      "popularity": 506,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 9,
+        "day": 25
+      },
+      "studios": [
+        "Majin petit"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 214070,
+      "title_romaji": "Sazin no Nakade",
+      "title_english": "Dust of the Simulacrum",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 21,
+      "genres": [
+        "Action",
+        "Sci-Fi"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 498,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 19
+      },
+      "studios": [],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 214551,
+      "title_romaji": "Oushun Jogakuen no Danyuu",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Hentai"
+      ],
+      "is_adult": true,
+      "average_score": 57,
+      "popularity": 462,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 9,
+        "day": 25
+      },
+      "studios": [
+        "Uinna Love"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 212575,
+      "title_romaji": "Sare Tsuma wa Ubawaretai",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "OVA",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Hentai"
+      ],
+      "is_adult": true,
+      "average_score": 58,
+      "popularity": 440,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 8,
+        "day": 28
+      },
+      "studios": [
+        "Nur"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 198044,
+      "title_romaji": "Juurin Oukoku: Elf Oukoku wa Kyodai Naedoko ni",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "OVA",
+      "episodes": 2,
+      "duration_min": 30,
+      "genres": [
+        "Fantasy",
+        "Hentai"
+      ],
+      "is_adult": true,
+      "average_score": 50,
+      "popularity": 421,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 3
+      },
+      "studios": [
+        "Anime Antenna Iinkai"
+      ],
+      "source": "VISUAL_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 208824,
+      "title_romaji": "Plannosaurus Gachi Koseibutsu-bu",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV_SHORT",
+      "episodes": 12,
+      "duration_min": 5,
+      "genres": [],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 403,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 12
+      },
+      "studios": [
+        "Shogakukan Music & Digital Entertainment"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 212969,
+      "title_romaji": "Dongda Gao Wu Xueyuan",
+      "title_english": "Oriental Martial Academy",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 398,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 16
+      },
+      "studios": [
+        "Qingxiang"
+      ],
+      "source": "ORIGINAL",
+      "country": "CN"
+    },
+    {
+      "id": 215639,
+      "title_romaji": "Baxian!",
+      "title_english": "All Wishes Come True!",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 144,
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 72,
+      "popularity": 397,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 18
+      },
+      "studios": [],
+      "source": "ORIGINAL",
+      "country": "CN"
+    },
+    {
+      "id": 206282,
+      "title_romaji": "Wangu Zhizun: Li Yunxiao Zhuan",
+      "title_english": "The Eternal Supreme, Li Yunxiao",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 34,
+      "duration_min": 11,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 392,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 20
+      },
+      "studios": [
+        "Dancing CG Studio"
+      ],
+      "source": "OTHER",
+      "country": "CN"
+    },
+    {
+      "id": 217026,
+      "title_romaji": "Ra-On-ui Namja",
+      "title_english": "Seeing Double",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "OVA",
+      "episodes": 4,
+      "duration_min": 10,
+      "genres": [
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": 53,
+      "popularity": 389,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": null
+      },
+      "studios": [],
+      "source": "MANGA",
+      "country": "KR"
+    },
+    {
+      "id": 213506,
+      "title_romaji": "Hokuto no Ken: Kenou-gun Zako-tachi no Banka Part 2",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV_SHORT",
+      "episodes": 12,
+      "duration_min": 4,
+      "genres": [
+        "Comedy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 381,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 6
+      },
+      "studios": [
+        "Doraku"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 214068,
+      "title_romaji": "Moshi, Korekara Umarerunonara",
+      "title_english": "Echo",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 20,
+      "genres": [
+        "Drama",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 379,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 19
+      },
+      "studios": [
+        "KIKO"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 216645,
+      "title_romaji": "Hetalia World★Stars (2026)",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 4,
+      "duration_min": 5,
+      "genres": [
+        "Comedy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 325,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 9,
+        "day": 5
+      },
+      "studios": [
+        "Studio DEEN"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 213908,
+      "title_romaji": "Rusuban",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 13,
+      "genres": [
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 321,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 8,
+        "day": 1
+      },
+      "studios": [
+        "ROCK'N ROLL MOUNTAIN"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 187594,
+      "title_romaji": "Wanmei Shijie Movie: Jiu Jie Fen Tian",
+      "title_english": "Perfect World Movie: Ninefold The Burning Sky",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 1,
+      "duration_min": 99,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 301,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 8,
+        "day": 8
+      },
+      "studios": [
+        "Foch"
+      ],
+      "source": "OTHER",
+      "country": "CN"
+    },
+    {
+      "id": 212308,
+      "title_romaji": "Pan no Akachan (TV)",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV_SHORT",
+      "episodes": null,
+      "duration_min": 2,
+      "genres": [
+        "Comedy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 276,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 4
+      },
+      "studios": [
+        "CHOCOLATE"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 214855,
+      "title_romaji": "Fate/Grand Order: Fujimaru Ritsuka wa Wakaranai Season 4",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": null,
+      "duration_min": 2,
+      "genres": [
+        "Comedy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 275,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 8,
+        "day": 7
+      },
+      "studios": [
+        "DLE"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 213486,
+      "title_romaji": "You Shou Yan 6",
+      "title_english": "Fabulous Beasts 6",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 12,
+      "duration_min": 6,
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 63,
+      "popularity": 264,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 8,
+        "day": 5
+      },
+      "studios": [
+        "FENZ"
+      ],
+      "source": "MANGA",
+      "country": "CN"
+    },
+    {
+      "id": 215522,
+      "title_romaji": "Caishen Dou Zhanlong",
+      "title_english": "Golden Curse",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 16,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Horror"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 247,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 8,
+        "day": 16
+      },
+      "studios": [
+        "CG Year"
+      ],
+      "source": "OTHER",
+      "country": "CN"
+    },
+    {
+      "id": 216625,
+      "title_romaji": "PokéOki SEASON 2",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 4,
+      "duration_min": 1,
+      "genres": [
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 226,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 9,
+        "day": 7
+      },
+      "studios": [],
+      "source": "VIDEO_GAME",
+      "country": "JP"
+    },
+    {
+      "id": 214259,
+      "title_romaji": "Yao Shen Ji 10",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 56,
+      "duration_min": 8,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 209,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 18
+      },
+      "studios": [
+        "Ruo Hong Culture"
+      ],
+      "source": "OTHER",
+      "country": "CN"
+    },
+    {
+      "id": 198708,
+      "title_romaji": "Huyao Xiao Hongniang: Huang Feng Ling",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 16,
+      "duration_min": null,
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 180,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 9,
+        "day": 11
+      },
+      "studios": [],
+      "source": "MANGA",
+      "country": "CN"
+    },
+    {
+      "id": 213861,
+      "title_romaji": "Let's Roll, Cinnamoroll! 2",
+      "title_english": "Let's Roll, Cinnamoroll! 2",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 12,
+      "duration_min": 4,
+      "genres": [
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 159,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 2
+      },
+      "studios": [
+        "qmotri"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 213188,
+      "title_romaji": "Jueshi Zhan Hun 2",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 100,
+      "duration_min": 10,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 151,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 6,
+        "day": 9
+      },
+      "studios": [],
+      "source": "ORIGINAL",
+      "country": "CN"
+    },
+    {
+      "id": 215526,
+      "title_romaji": "Taigu Shen Zun",
+      "title_english": "Primeval Overlord",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 40,
+      "duration_min": 10,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 137,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 30
+      },
+      "studios": [
+        "Soyep"
+      ],
+      "source": "OTHER",
+      "country": "CN"
+    },
+    {
+      "id": 217391,
+      "title_romaji": "1999! Shenmi Xue Duice Bu",
+      "title_english": "1999! Occult Countermeasures Department",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 8,
+      "duration_min": 6,
+      "genres": [
+        "Comedy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 117,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 8,
+        "day": 2
+      },
+      "studios": [
+        "Maple Toon"
+      ],
+      "source": "VIDEO_GAME",
+      "country": "CN"
+    },
+    {
+      "id": 206682,
+      "title_romaji": "Soreike! Anpanman: Pantan to Yakusoku no Hoshi",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": null,
+      "genres": [
+        "Comedy",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 113,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 6,
+        "day": 26
+      },
+      "studios": [],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 215521,
+      "title_romaji": "Zhangmen Didiao Dian",
+      "title_english": "Stay Low Profile, Sect Chief",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 40,
+      "duration_min": 10,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 109,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 6,
+        "day": 2
+      },
+      "studios": [],
+      "source": "OTHER",
+      "country": "CN"
+    },
+    {
+      "id": 205116,
+      "title_romaji": "Aware! Meisaku-kun (2026)",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV_SHORT",
+      "episodes": 12,
+      "duration_min": 3,
+      "genres": [
+        "Comedy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 108,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 5
+      },
+      "studios": [
+        "Pie in the sky"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 213703,
+      "title_romaji": "Jiaonang Jihua: Qiji",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 8,
+      "duration_min": null,
+      "genres": [
+        "Fantasy",
+        "Sci-Fi"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 104,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 8
+      },
+      "studios": [],
+      "source": "ORIGINAL",
+      "country": "CN"
+    },
+    {
+      "id": 213958,
+      "title_romaji": "Sarangui Heartsping: Goraeboseok-ui Jeonseol",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 105,
+      "genres": [
+        "Adventure",
+        "Fantasy",
+        "Mahou Shoujo"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 90,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 8,
+        "day": 5
+      },
+      "studios": [
+        "SAMG Animation"
+      ],
+      "source": "ORIGINAL",
+      "country": "KR"
+    },
+    {
+      "id": 216176,
+      "title_romaji": "Lian Qi Shi Wan Nian Special: Yangji Tianxia",
+      "title_english": "One Hundred Thousand Years of Qi Training: Yang Ascendant",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 1,
+      "duration_min": 65,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 84,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 18
+      },
+      "studios": [],
+      "source": "OTHER",
+      "country": "CN"
+    },
+    {
+      "id": 213427,
+      "title_romaji": "Pie no Mi: Oshi no Mori e Youkoso!",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 8,
+      "duration_min": 2,
+      "genres": [
+        "Comedy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 82,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 6,
+        "day": 22
+      },
+      "studios": [
+        "TOHO animation STUDIO"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 213426,
+      "title_romaji": "Chikyuu Daisuki! Kikkun",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV_SHORT",
+      "episodes": 52,
+      "duration_min": 2,
+      "genres": [
+        "Sci-Fi"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 76,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 1
+      },
+      "studios": [
+        "Kachidoki Studio"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 219969,
+      "title_romaji": "Wollum Jogyonim Special Episode",
+      "title_english": "One-Room TA Special Episode",
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 1,
+      "duration_min": 8,
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 75,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 9,
+        "day": null
+      },
+      "studios": [],
+      "source": "MANGA",
+      "country": "KR"
+    },
+    {
+      "id": 213097,
+      "title_romaji": "TOMICA & TOM Season 2",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV_SHORT",
+      "episodes": 13,
+      "duration_min": 3,
+      "genres": [
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 74,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 5
+      },
+      "studios": [
+        "Tsumupapa"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 220079,
+      "title_romaji": "Shixiong A Shixiong Final",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 26,
+      "duration_min": 21,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 66,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 6,
+        "day": 4
+      },
+      "studios": [
+        "Sparkly Key Animation"
+      ],
+      "source": "OTHER",
+      "country": "CN"
+    },
+    {
+      "id": 214829,
+      "title_romaji": "Di Ling Ai: Shui Xin Chan",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 20,
+      "duration_min": 14,
+      "genres": [
+        "Fantasy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 41,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 8,
+        "day": 7
+      },
+      "studios": [
+        "Motion Magic"
+      ],
+      "source": "ORIGINAL",
+      "country": "CN"
+    },
+    {
+      "id": 216643,
+      "title_romaji": "Matsuken Anime: Kore Seibaishite mo Ii desu ka?",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": null,
+      "duration_min": 2,
+      "genres": [
+        "Music"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 41,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 8,
+        "day": 29
+      },
+      "studios": [],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 213638,
+      "title_romaji": "Xi Yangyang Yu Hui Tailang: Po Jie Shanhai Jue",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 60,
+      "duration_min": 15,
+      "genres": [
+        "Action",
+        "Comedy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 34,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 10
+      },
+      "studios": [
+        "Creative Power Entertaining"
+      ],
+      "source": "ORIGINAL",
+      "country": "CN"
+    },
+    {
+      "id": 217246,
+      "title_romaji": "Shi Wang Zhe A? 6",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 14,
+      "duration_min": 9,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 27,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 7,
+        "day": 23
+      },
+      "studios": [
+        "Lingsanwu Animation"
+      ],
+      "source": "VIDEO_GAME",
+      "country": "CN"
+    },
+    {
+      "id": 221333,
+      "title_romaji": "Qu Ni de Dao",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2026,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 119,
+      "genres": [
+        "Adventure",
+        "Fantasy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 0,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 8,
+        "day": 7
+      },
+      "studios": [
+        "Enlight Animation"
+      ],
+      "source": "OTHER",
+      "country": "CN"
+    }
+  ]
+}

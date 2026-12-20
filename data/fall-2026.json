@@ -1,0 +1,3853 @@
+{
+  "collected_at": "2026-12-20",
+  "season": "FALL",
+  "season_year": 2026,
+  "count": 135,
+  "items": [
+    {
+      "id": 195539,
+      "title_romaji": "Cyberpunk: Edgerunners 2",
+      "title_english": "Cyberpunk: Edgerunners 2",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 10,
+      "duration_min": 28,
+      "genres": [
+        "Action",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "is_adult": false,
+      "average_score": 82,
+      "popularity": 136840,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 20
+      },
+      "studios": [
+        "TRIGGER"
+      ],
+      "source": "VIDEO_GAME",
+      "country": "JP"
+    },
+    {
+      "id": 195516,
+      "title_romaji": "Kusuriya no Hitorigoto 3rd Season",
+      "title_english": "The Apothecary Diaries Season 3",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Drama",
+        "Mystery"
+      ],
+      "is_adult": false,
+      "average_score": 84,
+      "popularity": 125443,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 2
+      },
+      "studios": [
+        "OLM"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 195604,
+      "title_romaji": "Black Clover 2nd Season",
+      "title_english": "Black Clover Season 2",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 13,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 88,
+      "popularity": 121598,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 3
+      },
+      "studios": [
+        "Studio Pierrot"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 212888,
+      "title_romaji": "Tempal: Item no Chikara",
+      "title_english": "Overgeared",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 80,
+      "popularity": 93726,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 9,
+        "day": 27
+      },
+      "studios": [
+        "J.C.STAFF"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 205909,
+      "title_romaji": "Hotaru no Yomeiri",
+      "title_english": "Firefly Wedding",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 23,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": 77,
+      "popularity": 70167,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 9
+      },
+      "studios": [
+        "david production"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 191656,
+      "title_romaji": "Seitokai ni mo Ana wa Aru!",
+      "title_english": "Even the Student Council Has Its Holes!",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Comedy",
+        "Ecchi",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 75,
+      "popularity": 66246,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 4
+      },
+      "studios": [
+        "Passione"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 207329,
+      "title_romaji": "Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",
+      "title_english": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 73,
+      "popularity": 63867,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 7
+      },
+      "studios": [
+        "P.A.WORKS"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 213457,
+      "title_romaji": "Fool Night",
+      "title_english": "Fool Night",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 12,
+      "duration_min": 26,
+      "genres": [
+        "Drama",
+        "Psychological",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "is_adult": false,
+      "average_score": 82,
+      "popularity": 61223,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 11,
+        "day": 26
+      },
+      "studios": [
+        "Shaft",
+        "Sunrise"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 159042,
+      "title_romaji": "Tensei Shitara Ken Deshita 2nd Season",
+      "title_english": "Reincarnated as a Sword Season 2",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 12,
+      "duration_min": 23,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 75,
+      "popularity": 61100,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 1
+      },
+      "studios": [
+        "C2C"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 189123,
+      "title_romaji": "Ao no Hako Season 2",
+      "title_english": "Blue Box Season 2",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Romance",
+        "Slice of Life",
+        "Sports"
+      ],
+      "is_adult": false,
+      "average_score": 83,
+      "popularity": 58631,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 4
+      },
+      "studios": [
+        "Electric Circus"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 210482,
+      "title_romaji": "JoJo no Kimyou na Bouken: Steel Ball Run - 2nd & 3rd STAGE",
+      "title_english": "STEEL BALL RUN JoJo's Bizarre Adventure 2nd - 3rd STAGE",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 11,
+      "duration_min": 23,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Mystery",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": 86,
+      "popularity": 58153,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 9,
+        "day": 25
+      },
+      "studios": [
+        "david production"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 160275,
+      "title_romaji": "Made in Abyss: Mezameru Shinpi",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 71,
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Horror",
+        "Mystery",
+        "Sci-Fi"
+      ],
+      "is_adult": false,
+      "average_score": 80,
+      "popularity": 47559,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 23
+      },
+      "studios": [
+        "Kinema Citrus"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 213805,
+      "title_romaji": "Koori no Jouheki 2nd Season",
+      "title_english": "The Ramparts of Ice Season 2",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 13,
+      "duration_min": 25,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 84,
+      "popularity": 47435,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 2
+      },
+      "studios": [
+        "Studio KAI"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 143103,
+      "title_romaji": "Mahoutsukai no Yoru",
+      "title_english": "Witch on the Holy Night",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 129,
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 78,
+      "popularity": 46220,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 11,
+        "day": 20
+      },
+      "studios": [
+        "ufotable"
+      ],
+      "source": "VISUAL_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 178083,
+      "title_romaji": "Tokyo Revengers: Santen Sensou-hen",
+      "title_english": "Tokyo Revengers: War of the Three Titans Arc",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 13,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Drama",
+        "Romance",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": 78,
+      "popularity": 44040,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 3
+      },
+      "studios": [
+        "LIDENFILMS"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 207191,
+      "title_romaji": "Doumo, Suki na Hito ni Horegusuri wo Irai Sareta Majo desu.",
+      "title_english": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Fantasy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": 77,
+      "popularity": 41368,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 5
+      },
+      "studios": [
+        "diomedéa"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 172192,
+      "title_romaji": "Kikansha no Mahou wa Tokubetsu desu 2nd Season",
+      "title_english": "A Returner's Magic Should be Special Season 2",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 69,
+      "popularity": 40185,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 8
+      },
+      "studios": [
+        "Arvo Animation"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 206949,
+      "title_romaji": "Kyouran Reijou Nia Liston",
+      "title_english": "Nia Liston: The Merciless Maiden",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 25,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 73,
+      "popularity": 38074,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 6
+      },
+      "studios": [
+        "KONAMI animation"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 199340,
+      "title_romaji": "Seishun Buta Yarou wa Dear Friend no Yume wo Minai",
+      "title_english": "Rascal Does Not Dream of a Dear Friend",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 118,
+      "genres": [
+        "Drama",
+        "Psychological",
+        "Romance",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": 85,
+      "popularity": 37821,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 16
+      },
+      "studios": [
+        "CloverWorks"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 186541,
+      "title_romaji": "Mezametara Saikyou Soubi to Uchuusen-mochi datta node, Ikkodate Mezashite Youhei to shite Jiyuu ni Ikitai",
+      "title_english": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 13,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Mecha",
+        "Romance",
+        "Sci-Fi"
+      ],
+      "is_adult": false,
+      "average_score": 68,
+      "popularity": 36703,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 4
+      },
+      "studios": [
+        "studio A-CAT"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 208025,
+      "title_romaji": "Dark Summoner to Dekiteiru",
+      "title_english": "I'm Dating a Dark Summoner",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV_SHORT",
+      "episodes": 12,
+      "duration_min": 12,
+      "genres": [
+        "Comedy",
+        "Ecchi",
+        "Fantasy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": 66,
+      "popularity": 36213,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 5
+      },
+      "studios": [
+        "AtoriE",
+        "Nyan Pollution-ω-"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 200929,
+      "title_romaji": "Kusuriya no Hitorigoto: Bouhi no Hihou",
+      "title_english": "The Apothecary Diaries: The Late Lady’s Treasure",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 119,
+      "genres": [
+        "Drama",
+        "Mystery"
+      ],
+      "is_adult": false,
+      "average_score": 77,
+      "popularity": 36085,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 12,
+        "day": 11
+      },
+      "studios": [
+        "TOHO animation STUDIO"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 206814,
+      "title_romaji": "Dragon Ball Super: Beerus",
+      "title_english": "Dragon Ball Super: Beerus",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": 23,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "is_adult": false,
+      "average_score": 80,
+      "popularity": 35341,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 11
+      },
+      "studios": [
+        "Toei Animation"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 185756,
+      "title_romaji": "Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season",
+      "title_english": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 3",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 71,
+      "popularity": 35220,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 9,
+        "day": 28
+      },
+      "studios": [
+        "GeyeG Pictures"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 202250,
+      "title_romaji": "Kashita Maryoku wa [Revo Barai] de Kyousei Choushuu",
+      "title_english": "Magic Repo Man: Dumped by My Party, I’ll Cash In With a Cute Support Fairy to Become the Strongest!",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 23,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 62,
+      "popularity": 32694,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 4
+      },
+      "studios": [
+        "SynergySP"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 169581,
+      "title_romaji": "Magical★Explorer: Eroge no Yuujin Chara ni Tensei Shitakedo, Game Chishiki Tsukatte Jiyuu ni Ikiru",
+      "title_english": "Magical Explorer",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 13,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Ecchi",
+        "Fantasy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": 69,
+      "popularity": 31954,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 9,
+        "day": 27
+      },
+      "studios": [
+        "WHITE FOX"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 191788,
+      "title_romaji": "Aoashi 2nd Season",
+      "title_english": "Aoashi Season 2",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Sports"
+      ],
+      "is_adult": false,
+      "average_score": 82,
+      "popularity": 31332,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 4
+      },
+      "studios": [
+        "TMS Entertainment"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 205896,
+      "title_romaji": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
+      "title_english": "Full Clearing Another World under a Goddess with Zero Believers",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 65,
+      "popularity": 30908,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 11
+      },
+      "studios": [
+        "HORNETS"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 204389,
+      "title_romaji": "Yasei no Last Boss ga Arawareta! 2nd Season",
+      "title_english": "A Wild Last Boss Appeared! Season 2",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 76,
+      "popularity": 29204,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 9,
+        "day": 26
+      },
+      "studios": [
+        "WAO World"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 152677,
+      "title_romaji": "Tantei wa Mou, Shindeiru. Season 2",
+      "title_english": "The Detective Is Already Dead Season 2",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 13,
+      "duration_min": 24,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Mystery",
+        "Romance",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": 69,
+      "popularity": 28889,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 7
+      },
+      "studios": [
+        "ENGI"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 211778,
+      "title_romaji": "Sekai Saikyou no Majo, Hajimemashita",
+      "title_english": "The World's Strongest Witch",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 71,
+      "popularity": 27895,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 7
+      },
+      "studios": [
+        "Bridge",
+        "Aisle"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 209219,
+      "title_romaji": "Tensei Goblin Dakedo Shitsumon Aru?",
+      "title_english": "So What's Wrong with Getting Reborn as a Goblin?",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Drama",
+        "Fantasy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": 64,
+      "popularity": 27873,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 5
+      },
+      "studios": [
+        "BAKKKA"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 209502,
+      "title_romaji": "Shiotaiou no Satou-san ga Ore ni dake Amai",
+      "title_english": "The Cold Sato-san is Only Sweet to Me",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": 65,
+      "popularity": 27619,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 6
+      },
+      "studios": [
+        "Tezuka Productions"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 204011,
+      "title_romaji": "PSYЯEN",
+      "title_english": "PSYREN",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "is_adult": false,
+      "average_score": 69,
+      "popularity": 27411,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 5
+      },
+      "studios": [
+        "Satelight"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 212503,
+      "title_romaji": "Hyouken no Majutsushi ga Sekai wo Suberu II",
+      "title_english": "The Iceblade Sorcerer Shall Rule the World II",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 66,
+      "popularity": 27141,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 9
+      },
+      "studios": [
+        "Zero-G"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 204650,
+      "title_romaji": "Tougen Anki: Nikko・Kegon no Taki-hen",
+      "title_english": "TOUGEN ANKI: Nikko Kegon Falls Arc",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Mystery",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": 72,
+      "popularity": 25497,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 2
+      },
+      "studios": [
+        "Studio Hibari"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 180894,
+      "title_romaji": "Romelia Senki: Maou wo Taoshita nochi mo Jinrui Yabasou dakara Guntai Soshiki Shita",
+      "title_english": "Romelia War Chronicle",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 74,
+      "popularity": 24743,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 3
+      },
+      "studios": [
+        "Atra"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 187402,
+      "title_romaji": "Tensei shita Dai Seijo wa, Seijo de Aru Koto wo Hita Kakusu",
+      "title_english": "A Tale of the Secret Saint",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 13,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 69,
+      "popularity": 23237,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 3
+      },
+      "studios": [
+        "Felix Film"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 206401,
+      "title_romaji": "FX Senshi Kurumi-chan",
+      "title_english": "FX Fighter Kurumi-chan",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Drama",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 68,
+      "popularity": 22328,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 1
+      },
+      "studios": [
+        "Passione"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 195571,
+      "title_romaji": "Shuiro no Kamen",
+      "title_english": "The Vermilion Mask",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Drama",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": 67,
+      "popularity": 21216,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 10
+      },
+      "studios": [
+        "100studio"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 209872,
+      "title_romaji": "Ranma 1/2 (2024) 3rd Season",
+      "title_english": "Ranma1/2 (2024) Season 3",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": 79,
+      "popularity": 20478,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 4
+      },
+      "studios": [
+        "MAPPA"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 186742,
+      "title_romaji": "Toaru Anbu no ITEM",
+      "title_english": "A Certain Dark Item",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 11,
+      "duration_min": 23,
+      "genres": [
+        "Action",
+        "Sci-Fi"
+      ],
+      "is_adult": false,
+      "average_score": 66,
+      "popularity": 20055,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 9
+      },
+      "studios": [
+        "J.C.STAFF"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 198727,
+      "title_romaji": "Chitose-kun wa Ramune Bin no Naka Part 2",
+      "title_english": "Chitose Is in the Ramune Bottle 2nd Cour",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 11,
+      "duration_min": 24,
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": 78,
+      "popularity": 19180,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 13
+      },
+      "studios": [
+        "feel."
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 178972,
+      "title_romaji": "GROTESQQQUE",
+      "title_english": "GROTESQQQUE",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "MOVIE",
+      "episodes": 3,
+      "duration_min": 35,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Sci-Fi",
+        "Slice of Life",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": 68,
+      "popularity": 18431,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 11,
+        "day": 6
+      },
+      "studios": [
+        "CloverWorks"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 176314,
+      "title_romaji": "Sasaki to Pii-chan Season 2",
+      "title_english": "Sasaki and Peeps Season 2",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Mahou Shoujo"
+      ],
+      "is_adult": false,
+      "average_score": 70,
+      "popularity": 18080,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 7
+      },
+      "studios": [
+        "SILVER LINK."
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 200455,
+      "title_romaji": "Yowaki MAX Reijou Nano ni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta",
+      "title_english": "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiancé",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": 66,
+      "popularity": 16980,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 4
+      },
+      "studios": [
+        "Jumondou"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 211877,
+      "title_romaji": "Kanojo no Tomodachi",
+      "title_english": "My Girlfriend's Friend",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV_SHORT",
+      "episodes": 12,
+      "duration_min": 12,
+      "genres": [
+        "Drama",
+        "Ecchi",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": 48,
+      "popularity": 16368,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 5
+      },
+      "studios": [
+        "Quad"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 203275,
+      "title_romaji": "Demons' Crest",
+      "title_english": "Devils' Crest",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 52,
+      "popularity": 15543,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 11,
+        "day": 6
+      },
+      "studios": [
+        "Production I.G"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 207327,
+      "title_romaji": "Doko yori mo Tooi Basho ni Iru Kimi e",
+      "title_english": "To You in the Beyond",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 116,
+      "genres": [
+        "Mystery",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": 70,
+      "popularity": 14416,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 9
+      },
+      "studios": [
+        "TMS Entertainment"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 199007,
+      "title_romaji": "#Zombie Sagashitemasu",
+      "title_english": "#I'm Looking For a Zombie",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 23,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Horror",
+        "Mystery",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": 58,
+      "popularity": 13684,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 3
+      },
+      "studios": [
+        "Studio Comet"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 178868,
+      "title_romaji": "Magic Knight Rayearth (2026)",
+      "title_english": "Magic Knight Rayearth (2026)",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": 23,
+      "genres": [
+        "Adventure",
+        "Fantasy",
+        "Mahou Shoujo",
+        "Mecha"
+      ],
+      "is_adult": false,
+      "average_score": 69,
+      "popularity": 13584,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 7
+      },
+      "studios": [
+        "E&H Production"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 190054,
+      "title_romaji": "Watashi no Shiawase na Kekkon Tokubetsu-hen",
+      "title_english": "My Happy Marriage Special Episodes",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "SPECIAL",
+      "episodes": 3,
+      "duration_min": 24,
+      "genres": [
+        "Drama",
+        "Romance",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": 75,
+      "popularity": 13373,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 25
+      },
+      "studios": [
+        "Kinema Citrus"
+      ],
+      "source": null,
+      "country": "JP"
+    },
+    {
+      "id": 213657,
+      "title_romaji": "Yozakura-san Chi no Daisakusen 2nd Season Part 2",
+      "title_english": "Mission: Yozakura Family Season 2 Part 2",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": 74,
+      "popularity": 12236,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 11
+      },
+      "studios": [
+        "SILVER LINK."
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 195448,
+      "title_romaji": "MONOGATARI Series: OFF & MONSTER Season Wazamonogatari: Karen Ogre",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2026,
+      "format": null,
+      "episodes": 1,
+      "duration_min": null,
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 11474,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2026,
+        "month": 12,
+        "day": 31
+      },
+      "studios": [
+        "Shaft"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 209499,
+      "title_romaji": "TANK CHAIR: Sensha Isu",
+      "title_english": "TANK CHAIR",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 25,
+      "genres": [
+        "Action",
+        "Sci-Fi"
+      ],
+      "is_adult": false,
+      "average_score": 61,
+      "popularity": 11003,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 4
+      },
+      "studios": [
+        "POLYGON PICTURES"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 206774,
+      "title_romaji": "Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onnanoko wo Ippai Click Shimasu",
+      "title_english": "Now That I Can Control Reality With A Mouse Cursor, I'm Gonna Click Away On The Girls!",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV_SHORT",
+      "episodes": 8,
+      "duration_min": 7,
+      "genres": [
+        "Ecchi",
+        "Romance",
+        "Supernatural"
+      ],
+      "is_adult": true,
+      "average_score": 53,
+      "popularity": 9083,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 5
+      },
+      "studios": [
+        "Studio Houkiboshi"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 218039,
+      "title_romaji": "DemVAMPS",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": null,
+      "duration_min": 1,
+      "genres": [
+        "Action",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": 66,
+      "popularity": 8868,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 12,
+        "day": 11
+      },
+      "studios": [
+        "HEVN STAGE"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 212799,
+      "title_romaji": "Marronnier Oukoku no Shichinin no Kishi",
+      "title_english": "The Seven Knights of the Marronnier Kingdom",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 20,
+      "duration_min": 25,
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": 71,
+      "popularity": 8746,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 3
+      },
+      "studios": [
+        "J.C.STAFF"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 187316,
+      "title_romaji": "Gensou Suikoden",
+      "title_english": "Suikoden",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 23,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 57,
+      "popularity": 8693,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 3
+      },
+      "studios": [
+        "KONAMI animation"
+      ],
+      "source": "VIDEO_GAME",
+      "country": "JP"
+    },
+    {
+      "id": 200294,
+      "title_romaji": "Choujun! Choujou Senpai",
+      "title_english": "Super Psychic Policeman Chojo",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Comedy",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 65,
+      "popularity": 8675,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 6
+      },
+      "studios": [
+        "Arvo Animation"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 160803,
+      "title_romaji": "Mahou Shoujo Ikusei Keikaku: restart",
+      "title_english": "MAGICAL GIRL RAISING PROJECT restart",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Mahou Shoujo",
+        "Thriller"
+      ],
+      "is_adult": false,
+      "average_score": 63,
+      "popularity": 8410,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 6
+      },
+      "studios": [
+        "SynergySP"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 203473,
+      "title_romaji": "Kyoufu Collector",
+      "title_english": "HORROR COLLECTOR",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 25,
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": 51,
+      "popularity": 8293,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 10
+      },
+      "studios": [
+        "Studio Palette"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 212667,
+      "title_romaji": "Hitozukiai ga Nigate na Miboujin no Yukionna-san to Noroi no Yubiwa",
+      "title_english": "The Lonely Snow Widow and the Cursed Ring",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 8,
+      "duration_min": 7,
+      "genres": [
+        "Hentai",
+        "Supernatural"
+      ],
+      "is_adult": true,
+      "average_score": 66,
+      "popularity": 7781,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 5
+      },
+      "studios": [
+        "Studio Houkiboshi"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 202079,
+      "title_romaji": "Oji-san wa Kawaii Mono ga Osuki.",
+      "title_english": "Uncle's Obsession with Cute Things",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Comedy",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 63,
+      "popularity": 7182,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 4
+      },
+      "studios": [
+        "LIDENFILMS"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 209463,
+      "title_romaji": "Kanata Kara",
+      "title_english": "From Far Away",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Adventure",
+        "Fantasy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": 70,
+      "popularity": 7105,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 5
+      },
+      "studios": [
+        "Studio DEEN"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 212539,
+      "title_romaji": "Takopii no Genzai: Arigatou, Mata Ashita",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": null,
+      "genres": [
+        "Drama",
+        "Psychological",
+        "Sci-Fi"
+      ],
+      "is_adult": false,
+      "average_score": 74,
+      "popularity": 6854,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 11,
+        "day": 27
+      },
+      "studios": [
+        "ENISHIYA"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 216895,
+      "title_romaji": "Aoki Denshou: Welsh & Shedar",
+      "title_english": "Welsh & Shedar",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 23,
+      "genres": [
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 58,
+      "popularity": 6306,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 2
+      },
+      "studios": [
+        "Studio Massket"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 209562,
+      "title_romaji": "Vertex Force",
+      "title_english": "VERTEX FORCE",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Mecha"
+      ],
+      "is_adult": false,
+      "average_score": 54,
+      "popularity": 5576,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 3
+      },
+      "studios": [
+        "Shogakukan Music & Digital Entertainment"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 213658,
+      "title_romaji": "Diamond no Ace act II: Second Season Part 2",
+      "title_english": "Ace of the Diamond act II -Second Season-",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": 23,
+      "genres": [
+        "Sports"
+      ],
+      "is_adult": false,
+      "average_score": 83,
+      "popularity": 5491,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 11
+      },
+      "studios": [
+        "OLM"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 199594,
+      "title_romaji": "Tetsuryou! meet with Tetsudou Musume",
+      "title_english": "TETSURYO! Meet With Tetsudou Musume",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": null,
+      "genres": [
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 61,
+      "popularity": 4894,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 9
+      },
+      "studios": [
+        "East Fish Studio"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 157330,
+      "title_romaji": "Rakuen Tsuihou: Kokoro no Resonance",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Mecha",
+        "Sci-Fi"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 4653,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 11,
+        "day": 13
+      },
+      "studios": [
+        "Toei Animation"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 199353,
+      "title_romaji": "Dawang Raoming 3",
+      "title_english": "Master's Mercy 3",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 16,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 78,
+      "popularity": 4525,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 3
+      },
+      "studios": [
+        "Big Firebird Cultural Media"
+      ],
+      "source": "OTHER",
+      "country": "CN"
+    },
+    {
+      "id": 188034,
+      "title_romaji": "Girls und Panzer: Motto Love Love Sakusen desu!",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Comedy"
+      ],
+      "is_adult": false,
+      "average_score": 75,
+      "popularity": 4407,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 8
+      },
+      "studios": [
+        "P.A.WORKS",
+        "Actas"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 202390,
+      "title_romaji": "Girls und Panzer: Saishuushou 5",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Sports"
+      ],
+      "is_adult": false,
+      "average_score": 73,
+      "popularity": 4386,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 9
+      },
+      "studios": [
+        "Actas"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 199426,
+      "title_romaji": "Hotel Inhumans 2nd Season",
+      "title_english": "HOTEL INHUMANS Season 2",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 13,
+      "duration_min": 23,
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "is_adult": false,
+      "average_score": 61,
+      "popularity": 4294,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 4
+      },
+      "studios": [
+        "Bridge"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 197543,
+      "title_romaji": "BanG Dream! Ave Mujica: prima aurora",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 56,
+      "genres": [
+        "Drama",
+        "Music"
+      ],
+      "is_adult": false,
+      "average_score": 72,
+      "popularity": 4229,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 16
+      },
+      "studios": [
+        "NICHICALINE"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 213068,
+      "title_romaji": "Juuou Mujin Dandivine",
+      "title_english": "Dandivine",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Mecha"
+      ],
+      "is_adult": false,
+      "average_score": 49,
+      "popularity": 4077,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 8
+      },
+      "studios": [
+        "LIDENFILMS",
+        "Kayac Animation"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 206163,
+      "title_romaji": "Soukou Kihei Votoms: Haiiro no Hexe",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 100,
+      "genres": [
+        "Mecha",
+        "Sci-Fi"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 4022,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 11,
+        "day": 20
+      },
+      "studios": [
+        "Production I.G",
+        "Sunrise"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 179876,
+      "title_romaji": "DARK MACHINE: The Animation",
+      "title_english": "DARK MACHINE THE ANIMATION",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 11,
+      "duration_min": null,
+      "genres": [
+        "Mecha",
+        "Sci-Fi"
+      ],
+      "is_adult": false,
+      "average_score": 52,
+      "popularity": 3953,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 14
+      },
+      "studios": [
+        "Production +h"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 215835,
+      "title_romaji": "Umayuru: Full Gate!",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 26,
+      "duration_min": 3,
+      "genres": [
+        "Comedy",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 71,
+      "popularity": 3400,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 9,
+        "day": 27
+      },
+      "studios": [
+        "AtoriE"
+      ],
+      "source": "VIDEO_GAME",
+      "country": "JP"
+    },
+    {
+      "id": 212144,
+      "title_romaji": "Kizu darake Seijo yori Houfuku wo Komete Season2",
+      "title_english": "With Vengeance, Sincerely, Your Broken Saintess Season 2",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV_SHORT",
+      "episodes": 12,
+      "duration_min": 13,
+      "genres": [
+        "Fantasy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": 64,
+      "popularity": 2812,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 2
+      },
+      "studios": [
+        "Imageworks Studio",
+        "Imagica Infos"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 187990,
+      "title_romaji": "Battle Spirits [Re] Zekkai no Kuu",
+      "title_english": "Battle Spirits [Re] Zekkai No Ku",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 52,
+      "popularity": 2217,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 6
+      },
+      "studios": [
+        "Bandai Namco Pictures"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 216557,
+      "title_romaji": "Keroro Gunsou☆",
+      "title_english": "KERORO☆",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": 24,
+      "genres": [
+        "Comedy",
+        "Sci-Fi"
+      ],
+      "is_adult": false,
+      "average_score": 59,
+      "popularity": 2152,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 3
+      },
+      "studios": [
+        "Bandai Namco Pictures"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 199068,
+      "title_romaji": "Shin Tennis no Ouji-sama: U-17 WORLD CUP Kesshou Member Ketteisen",
+      "title_english": "The Prince of Tennis II U-17 WORLD CUP: Final Member Selection Match",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 13,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Sports"
+      ],
+      "is_adult": false,
+      "average_score": 59,
+      "popularity": 1758,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 1
+      },
+      "studios": [
+        "M.S.C"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 209032,
+      "title_romaji": "Mahou no Shimai LuluttoLilly Part 2",
+      "title_english": "Magical Sisters LuluttoLilly Part 2",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 23,
+      "genres": [
+        "Mahou Shoujo",
+        "Music"
+      ],
+      "is_adult": false,
+      "average_score": 64,
+      "popularity": 1628,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 4
+      },
+      "studios": [
+        "Studio Pierrot"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 177636,
+      "title_romaji": "NINJA SKOOLER Pilot Film",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 1,
+      "duration_min": 9,
+      "genres": [
+        "Action",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 63,
+      "popularity": 1347,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 11,
+        "day": 6
+      },
+      "studios": [
+        "breccia",
+        "Kinema Citrus"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 218532,
+      "title_romaji": "Maomao no Hitorigoto 3rd Season",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": null,
+      "duration_min": 2,
+      "genres": [
+        "Comedy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 772,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 5
+      },
+      "studios": [],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 209642,
+      "title_romaji": "Maebashi Witches: Majo Minarai no Emoemories",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 117,
+      "genres": [
+        "Drama",
+        "Mahou Shoujo",
+        "Music",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 705,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 23
+      },
+      "studios": [
+        "Sunrise"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 194207,
+      "title_romaji": "Pan Dorobou",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV_SHORT",
+      "episodes": 26,
+      "duration_min": 9,
+      "genres": [
+        "Comedy"
+      ],
+      "is_adult": false,
+      "average_score": 52,
+      "popularity": 645,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 2
+      },
+      "studios": [
+        "Shin-Ei Animation"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 214536,
+      "title_romaji": "Cardfight!! Vanguard Divinez Unmei Seisen-hen",
+      "title_english": "CARDFIGHT!! VANGUARD Divinez: Parallactic Fate",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 3,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 62,
+      "popularity": 624,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 11,
+        "day": 7
+      },
+      "studios": [
+        "Kinema Citrus",
+        "Gift-o’-Animation",
+        "Studio JEMI"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 218217,
+      "title_romaji": "JK Dark Summoner to Deki......Dei Nai!?",
+      "title_english": "I’m Dating a Dark Summoner Omake Shorts",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV_SHORT",
+      "episodes": 12,
+      "duration_min": 10,
+      "genres": [
+        "Comedy",
+        "Ecchi",
+        "Fantasy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 565,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 5
+      },
+      "studios": [
+        "Frontier Works"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 216171,
+      "title_romaji": "Majime na Kimi ni Hamaru Karada THE ANIMATION",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "OVA",
+      "episodes": null,
+      "duration_min": 26,
+      "genres": [
+        "Hentai"
+      ],
+      "is_adult": true,
+      "average_score": 64,
+      "popularity": 554,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 11,
+        "day": 27
+      },
+      "studios": [
+        "Studio 1st"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 218938,
+      "title_romaji": "Hotaru no Yomeiri: Choitashi",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": null,
+      "duration_min": 1,
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 496,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 12
+      },
+      "studios": [
+        "NOKID"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 216926,
+      "title_romaji": "Otonari no Nie",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "OVA",
+      "episodes": null,
+      "duration_min": 16,
+      "genres": [
+        "Hentai"
+      ],
+      "is_adult": true,
+      "average_score": 61,
+      "popularity": 488,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 11,
+        "day": 27
+      },
+      "studios": [
+        "T-REX"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 217782,
+      "title_romaji": "Kanojo no Tomodachi Mini Anime Gekijou",
+      "title_english": "My Girlfriend's Friend Mini Anime",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV_SHORT",
+      "episodes": 12,
+      "duration_min": 12,
+      "genres": [
+        "Drama",
+        "Ecchi",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": 41,
+      "popularity": 445,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 5
+      },
+      "studios": [],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 218493,
+      "title_romaji": "Wan Sheng Jie Specials: Gubao de Mimi",
+      "title_english": "All Saints Street Special: The Secret of the Old Castle",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "SPECIAL",
+      "episodes": 3,
+      "duration_min": 7,
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 430,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 31
+      },
+      "studios": [
+        "FENZ"
+      ],
+      "source": "ORIGINAL",
+      "country": "CN"
+    },
+    {
+      "id": 217627,
+      "title_romaji": "Xian Ni Movie: Shi Xian Zhi Zhan",
+      "title_english": "Renegade Immortal: Slaying the Blood Progenitor",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 1,
+      "duration_min": 92,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 75,
+      "popularity": 413,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 1
+      },
+      "studios": [
+        "Build Dream"
+      ],
+      "source": "OTHER",
+      "country": "CN"
+    },
+    {
+      "id": 217009,
+      "title_romaji": "Gals Fiction THE ANIMATION",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "OVA",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Hentai"
+      ],
+      "is_adult": true,
+      "average_score": null,
+      "popularity": 387,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 12,
+        "day": 18
+      },
+      "studios": [
+        "Seven"
+      ],
+      "source": "VISUAL_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 208367,
+      "title_romaji": "Duel Masters LOST: Danzai no Shounen",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 4,
+      "duration_min": 24,
+      "genres": [
+        "Adventure",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 382,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 9
+      },
+      "studios": [
+        "J.C.STAFF",
+        "Shogakukan Music & Digital Entertainment"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 209709,
+      "title_romaji": "Sirotan",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 382,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 3
+      },
+      "studios": [
+        "Lesprit"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 206189,
+      "title_romaji": "Zhu Xian Final",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 26,
+      "duration_min": 20,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 369,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 8,
+        "day": 21
+      },
+      "studios": [
+        "Cloud Art"
+      ],
+      "source": "OTHER",
+      "country": "CN"
+    },
+    {
+      "id": 206215,
+      "title_romaji": "Wu Dong Qiankun 7",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 24,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 367,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 11,
+        "day": 29
+      },
+      "studios": [
+        "Motion Magic"
+      ],
+      "source": "OTHER",
+      "country": "CN"
+    },
+    {
+      "id": 203368,
+      "title_romaji": "Onegai☆Teacher OVA",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "OVA",
+      "episodes": 1,
+      "duration_min": 29,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance",
+        "Sci-Fi"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 362,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 11,
+        "day": 12
+      },
+      "studios": [
+        "Studio M2"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 215989,
+      "title_romaji": "Ochiru Part Tsuma - Toshishita Otoko to no Jouji ni Oboreta Hate ni...",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "OVA",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Hentai"
+      ],
+      "is_adult": true,
+      "average_score": null,
+      "popularity": 356,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 11,
+        "day": 27
+      },
+      "studios": [
+        "Suzuki Mirano petit"
+      ],
+      "source": "VISUAL_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 214974,
+      "title_romaji": "Da Xia Shou Mu Ren",
+      "title_english": "The Guardian of Daxia",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 59,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 355,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 9,
+        "day": 30
+      },
+      "studios": [
+        "Soyep"
+      ],
+      "source": "OTHER",
+      "country": "CN"
+    },
+    {
+      "id": 214443,
+      "title_romaji": "Hitori Tsuma",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "OVA",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Hentai"
+      ],
+      "is_adult": true,
+      "average_score": null,
+      "popularity": 352,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 30
+      },
+      "studios": [
+        "Nur"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 219986,
+      "title_romaji": "Doupo Cangqiong Movie: Shuang Di Zhi Zhan",
+      "title_english": "Battle Through The Heavens: Battle Of The Two Emperors",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 1,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 72,
+      "popularity": 331,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 11,
+        "day": 22
+      },
+      "studios": [
+        "Motion Magic"
+      ],
+      "source": "OTHER",
+      "country": "CN"
+    },
+    {
+      "id": 215527,
+      "title_romaji": "Kajitsu The Animation",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "OVA",
+      "episodes": null,
+      "duration_min": 20,
+      "genres": [
+        "Hentai"
+      ],
+      "is_adult": true,
+      "average_score": null,
+      "popularity": 326,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2026,
+        "month": 12,
+        "day": 25
+      },
+      "studios": [],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 168085,
+      "title_romaji": "Dali Si Rizhi 3",
+      "title_english": "White Cat Legend 3",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 16,
+      "duration_min": 21,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 312,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 15
+      },
+      "studios": [
+        "Nice Boat Animation"
+      ],
+      "source": "MANGA",
+      "country": "CN"
+    },
+    {
+      "id": 206244,
+      "title_romaji": "Luo Xiaohei Zhan Ji: Xue Qian Pian",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 6,
+      "duration_min": 12,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 283,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 30
+      },
+      "studios": [
+        "HMCH"
+      ],
+      "source": "ORIGINAL",
+      "country": "CN"
+    },
+    {
+      "id": 216617,
+      "title_romaji": "Futanari Jinja wa Otome Ochinpo Soudansho",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "OVA",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Hentai"
+      ],
+      "is_adult": true,
+      "average_score": null,
+      "popularity": 271,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 12,
+        "day": 4
+      },
+      "studios": [],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 216620,
+      "title_romaji": "Lingjing Xingzhe",
+      "title_english": "Spiritual Realm Walker",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 24,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 254,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 9,
+        "day": 3
+      },
+      "studios": [
+        "Motion Magic"
+      ],
+      "source": "OTHER",
+      "country": "CN"
+    },
+    {
+      "id": 217941,
+      "title_romaji": "Hitozuma to Netorare Ryokou Jou: Hajimete no Netorare",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "OVA",
+      "episodes": 2,
+      "duration_min": 20,
+      "genres": [
+        "Hentai"
+      ],
+      "is_adult": true,
+      "average_score": null,
+      "popularity": 228,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 12,
+        "day": 11
+      },
+      "studios": [],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 217459,
+      "title_romaji": "Anemone",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "OVA",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Hentai"
+      ],
+      "is_adult": true,
+      "average_score": null,
+      "popularity": 220,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2026,
+        "month": 12,
+        "day": 25
+      },
+      "studios": [
+        "Nur"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 213298,
+      "title_romaji": "Yuruyuru Zukan",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV_SHORT",
+      "episodes": null,
+      "duration_min": 2,
+      "genres": [],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 205,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 4
+      },
+      "studios": [
+        "Imagica Infos",
+        "Imageworks Studio"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 205289,
+      "title_romaji": "Norman the Snowman: Kodomo-tachi no Hitotsuboshi",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": null,
+      "genres": [
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 204,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2026,
+        "month": 12,
+        "day": null
+      },
+      "studios": [
+        "TECARAT"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 217458,
+      "title_romaji": "Akuryou Taisan! Onegai! Shikigami-sama",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "OVA",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Fantasy",
+        "Hentai"
+      ],
+      "is_adult": true,
+      "average_score": null,
+      "popularity": 203,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2026,
+        "month": 12,
+        "day": 25
+      },
+      "studios": [
+        "Majin petit"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 218931,
+      "title_romaji": "Sakura Saku Chiru Hanabira",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "OVA",
+      "episodes": 2,
+      "duration_min": 16,
+      "genres": [
+        "Hentai"
+      ],
+      "is_adult": true,
+      "average_score": null,
+      "popularity": 198,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2026,
+        "month": 12,
+        "day": 25
+      },
+      "studios": [
+        "T-REX"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 207217,
+      "title_romaji": "Koneko no Haitatsuin Uunyan (2026)",
+      "title_english": "Delivery Kitten Unyan (2026)",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 3,
+      "duration_min": 3,
+      "genres": [
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 196,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 9,
+        "day": 27
+      },
+      "studios": [
+        "Studio Nanahoshi"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 214593,
+      "title_romaji": "Yuusanchi! from Yuuhachi",
+      "title_english": "YU-SANCHi! from YU-HACHi",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV_SHORT",
+      "episodes": null,
+      "duration_min": 1,
+      "genres": [
+        "Comedy",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 184,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 5
+      },
+      "studios": [
+        "Fanworks"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 220171,
+      "title_romaji": "Mu Shen Ji 5",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 26,
+      "duration_min": 21,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 174,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 18
+      },
+      "studios": [
+        "Sparkly Key Animation"
+      ],
+      "source": "OTHER",
+      "country": "CN"
+    },
+    {
+      "id": 217624,
+      "title_romaji": "PetitCure: Precure Fairies Season 4",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": null,
+      "duration_min": 1,
+      "genres": [
+        "Fantasy",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 157,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 1
+      },
+      "studios": [
+        "IKIF+"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 218011,
+      "title_romaji": "Tanuki to Kitsune (TV)",
+      "title_english": "Raccoon Dog & Fox",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV_SHORT",
+      "episodes": null,
+      "duration_min": 2,
+      "genres": [
+        "Comedy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 148,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 4
+      },
+      "studios": [
+        "Akatsuki Media Studio"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 217628,
+      "title_romaji": "Wanmei Shijie 7",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 52,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 135,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 9,
+        "day": 18
+      },
+      "studios": [
+        "Foch"
+      ],
+      "source": "OTHER",
+      "country": "CN"
+    },
+    {
+      "id": 220663,
+      "title_romaji": "Oshaberi Jewelry to Kaitou no Mure (Pilot)",
+      "title_english": "The Chatty Jewel and the Phantom Thieves (PILOT)",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 1,
+      "duration_min": 6,
+      "genres": [
+        "Action",
+        "Mystery"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 120,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 12,
+        "day": 3
+      },
+      "studios": [],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 215298,
+      "title_romaji": "Aofeng",
+      "title_english": "Allure of the Warring Goddess",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 106,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 11,
+        "day": 27
+      },
+      "studios": [],
+      "source": "OTHER",
+      "country": "CN"
+    },
+    {
+      "id": 214968,
+      "title_romaji": "Nezumi-kun no Chokki (TV) 2nd Season",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV_SHORT",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 77,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 3
+      },
+      "studios": [
+        "Creadom8"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 216860,
+      "title_romaji": "Punirunes Puni 4",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV_SHORT",
+      "episodes": null,
+      "duration_min": 12,
+      "genres": [
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 74,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 4
+      },
+      "studios": [
+        "OLM"
+      ],
+      "source": "VIDEO_GAME",
+      "country": "JP"
+    },
+    {
+      "id": 217787,
+      "title_romaji": "Pop Pap Polters",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV_SHORT",
+      "episodes": null,
+      "duration_min": 3,
+      "genres": [
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 70,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 4
+      },
+      "studios": [
+        "MOZU STUDIOS"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 217577,
+      "title_romaji": "Mazenchu",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV_SHORT",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 64,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 2
+      },
+      "studios": [
+        "Studio Nanahoshi"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 217282,
+      "title_romaji": "GelPiyo 2",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV_SHORT",
+      "episodes": null,
+      "duration_min": 5,
+      "genres": [
+        "Comedy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 57,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 21
+      },
+      "studios": [],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 219034,
+      "title_romaji": "Kuang Wang 2",
+      "title_english": "Asura S2",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 14,
+      "duration_min": 20,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 50,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 8
+      },
+      "studios": [
+        "BYMENT"
+      ],
+      "source": "MANGA",
+      "country": "CN"
+    },
+    {
+      "id": 219507,
+      "title_romaji": "Ocha-ken: Chobitto Monogatari",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 12,
+      "duration_min": 2,
+      "genres": [
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 31,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 19
+      },
+      "studios": [
+        "ProTribe"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 218679,
+      "title_romaji": "Jewel Star Catch! Tiniping",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV_SHORT",
+      "episodes": 20,
+      "duration_min": 11,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Fantasy",
+        "Mahou Shoujo"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 30,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 11,
+        "day": 18
+      },
+      "studios": [
+        "SAMG Animation"
+      ],
+      "source": "ORIGINAL",
+      "country": "KR"
+    },
+    {
+      "id": 218942,
+      "title_romaji": "Sylvanian Families: Freya no Colorful Everyday",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "TV_SHORT",
+      "episodes": 12,
+      "duration_min": 12,
+      "genres": [
+        "Fantasy",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 30,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 10,
+        "day": 1
+      },
+      "studios": [
+        "LandQ studios"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    }
+  ]
+}

@@ -1,0 +1,4661 @@
+{
+  "collected_at": "2026-12-20",
+  "season": "FALL",
+  "season_year": 2025,
+  "count": 164,
+  "items": [
+    {
+      "id": 153800,
+      "title_romaji": "One Punch Man 3",
+      "title_english": "One-Punch Man Season 3",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Sci-Fi",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": 50,
+      "popularity": 159768,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 12
+      },
+      "studios": [
+        "J.C.STAFF"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 182896,
+      "title_romaji": "Boku no Hero Academia FINAL SEASON",
+      "title_english": "My Hero Academia FINAL SEASON",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "TV",
+      "episodes": 11,
+      "duration_min": 23,
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "is_adult": false,
+      "average_score": 87,
+      "popularity": 144876,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 4
+      },
+      "studios": [
+        "bones film"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 177937,
+      "title_romaji": "SPY×FAMILY Season 3",
+      "title_english": "SPY x FAMILY Season 3",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "TV",
+      "episodes": 13,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Slice of Life",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": 82,
+      "popularity": 142364,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 4
+      },
+      "studios": [
+        "WIT STUDIO",
+        "CloverWorks"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 186794,
+      "title_romaji": "Ansatsusha de Aru Ore no Status ga Yuusha yori mo Akiraka ni Tsuyoi no da ga",
+      "title_english": "My Status as an Assassin Obviously Exceeds the Hero’s",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 66,
+      "popularity": 89846,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 7
+      },
+      "studios": [
+        "Sunrise"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 181447,
+      "title_romaji": "Saigo ni Hitotsu dake Onegai Shite mo Yoroshii Deshou ka",
+      "title_english": "May I Ask for One Final Thing?",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "ONA",
+      "episodes": 13,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Fantasy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": 73,
+      "popularity": 80055,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 4
+      },
+      "studios": [
+        "LIDENFILMS"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 184322,
+      "title_romaji": "Shinjiteita Nakamatachi ni Dungeon Okuchi de Korosarekaketa ga Gift \"Mugen Gacha\" de Level 9999 no Nakamatachi wo Te ni Irete Moto Party Member to Sekai ni Fukushuu & \"Zamaa!\" Shimasu!",
+      "title_english": "My Gift Lvl 9999 Unlimited Gacha: Backstabbed in a Backwater Dungeon, I'm Out for Revenge!",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 70,
+      "popularity": 68867,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 3
+      },
+      "studios": [
+        "J.C.STAFF"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 170577,
+      "title_romaji": "Tondemo Skill de Isekai Hourou Meshi 2",
+      "title_english": "Campfire Cooking in Another World with my Absurd Skill Season 2",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 77,
+      "popularity": 63844,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 8
+      },
+      "studios": [
+        "MAPPA"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 162669,
+      "title_romaji": "Fumetsu no Anata e Season 3",
+      "title_english": "To Your Eternity Season 3",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "TV",
+      "episodes": 22,
+      "duration_min": 25,
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Psychological",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": 74,
+      "popularity": 58777,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 4
+      },
+      "studios": [
+        "Drive",
+        "Studio Massket"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 180523,
+      "title_romaji": "Yasei no Last Boss ga Arawareta!",
+      "title_english": "A Wild Last Boss Appeared!",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "ONA",
+      "episodes": 12,
+      "duration_min": 23,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 74,
+      "popularity": 57396,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 9,
+        "day": 27
+      },
+      "studios": [
+        "WAO World"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 194884,
+      "title_romaji": "Kaguya-sama wa Kokurasetai: Otona e no Kaidan",
+      "title_english": "Kaguya-sama: Love Is War -Stairway to Adulthood-",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "SPECIAL",
+      "episodes": 2,
+      "duration_min": 26,
+      "genres": [
+        "Comedy",
+        "Psychological",
+        "Romance",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 84,
+      "popularity": 56436,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 12,
+        "day": 31
+      },
+      "studios": [
+        "A-1 Pictures"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 180082,
+      "title_romaji": "Chitose-kun wa Ramune Bin no Naka",
+      "title_english": "Chitose Is in the Ramune Bottle",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "TV",
+      "episodes": 13,
+      "duration_min": 24,
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": 73,
+      "popularity": 54739,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 7
+      },
+      "studios": [
+        "feel."
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 129195,
+      "title_romaji": "Tomodachi no Imouto ga Ore ni dake Uzai",
+      "title_english": "My Friend's Little Sister Has It In for Me!",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 23,
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 65,
+      "popularity": 53631,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 5
+      },
+      "studios": [
+        "BLADE"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 198188,
+      "title_romaji": "Fujimoto Tatsuki 17-26",
+      "title_english": "Tatsuki Fujimoto 17-26",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "MOVIE",
+      "episodes": 8,
+      "duration_min": 18,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Romance",
+        "Sci-Fi",
+        "Slice of Life",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": 79,
+      "popularity": 53407,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 17
+      },
+      "studios": [
+        "ZEXCS",
+        "Lapin Track",
+        "100studio",
+        "Studio Kafka",
+        "P.A.WORKS",
+        "GRAPH77"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 179302,
+      "title_romaji": "SANDA",
+      "title_english": "SANDA",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Drama",
+        "Mystery"
+      ],
+      "is_adult": false,
+      "average_score": 74,
+      "popularity": 51944,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 4
+      },
+      "studios": [
+        "Science SARU"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 169969,
+      "title_romaji": "Mushoku no Eiyuu: Betsu ni Skill nanka Ira Nakattan Daga",
+      "title_english": "Hero Without a Class: Who Even Needs Skills?!",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "ONA",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 62,
+      "popularity": 51072,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 9,
+        "day": 24
+      },
+      "studios": [
+        "studio A-CAT"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 183385,
+      "title_romaji": "Watashi wo Tabetai, Hitodenashi",
+      "title_english": "This Monster Wants to Eat Me",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "TV",
+      "episodes": 13,
+      "duration_min": 24,
+      "genres": [
+        "Drama",
+        "Horror",
+        "Psychological",
+        "Romance",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": 74,
+      "popularity": 45914,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 2
+      },
+      "studios": [
+        "Studio Lings"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 188487,
+      "title_romaji": "Mikata ga Yowasugite Hojo Mahou ni Tesshiteita Kyuutei Mahoushi, Tsuihou Sarete Saikyou wo Mezasu",
+      "title_english": "The Banished Court Magician Aims to Become the Strongest",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 23,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 63,
+      "popularity": 41330,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 4
+      },
+      "studios": [
+        "Gekkou"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 195153,
+      "title_romaji": "Towa no Yuugure",
+      "title_english": "Dusk Beyond the End of the World",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "TV",
+      "episodes": 13,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Drama",
+        "Romance",
+        "Sci-Fi"
+      ],
+      "is_adult": false,
+      "average_score": 64,
+      "popularity": 41299,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 9,
+        "day": 26
+      },
+      "studios": [
+        "P.A.WORKS"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 187663,
+      "title_romaji": "Sozai Saishuka no Isekai Ryokouki",
+      "title_english": "A Gatherer's Adventure in Isekai",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "ONA",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 60,
+      "popularity": 39166,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 9,
+        "day": 30
+      },
+      "studios": [
+        "Tatsunoko Production",
+        "SynergySP"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 185801,
+      "title_romaji": "Nageki no Bourei wa Intai Shitai 2",
+      "title_english": "Let This Grieving Soul Retire Cour 2",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "ONA",
+      "episodes": 11,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 74,
+      "popularity": 36799,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 4
+      },
+      "studios": [
+        "Zero-G"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 185575,
+      "title_romaji": "Bukiyou na Senpai.",
+      "title_english": "My Awkward Senpai",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": 69,
+      "popularity": 35462,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 2
+      },
+      "studios": [
+        "Studio elle"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 185731,
+      "title_romaji": "Ranma 1/2 (2024) 2nd Season",
+      "title_english": "Ranma1/2 (2024) Season 2",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 23,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": 77,
+      "popularity": 35307,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 5
+      },
+      "studios": [
+        "MAPPA"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 183965,
+      "title_romaji": "Yano-kun no Futsuu no Hibi",
+      "title_english": "Yano-kun's Ordinary Days",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 22,
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 72,
+      "popularity": 32780,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 1
+      },
+      "studios": [
+        "Ajiado"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 195240,
+      "title_romaji": "Uma Musume: Cinderella Gray Part 2",
+      "title_english": "Umamusume: Cinderella Gray 2nd Cour",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "TV",
+      "episodes": 10,
+      "duration_min": 24,
+      "genres": [
+        "Drama",
+        "Sports"
+      ],
+      "is_adult": false,
+      "average_score": 86,
+      "popularity": 31983,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 5
+      },
+      "studios": [
+        "CygamesPictures"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 173692,
+      "title_romaji": "Chichi wa Eiyuu, Haha wa Seirei, Musume no Watashi wa Tenseisha.",
+      "title_english": "Dad is a Hero, Mom is a Spirit, I'm a Reincarnator",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Fantasy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": 66,
+      "popularity": 30977,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 5
+      },
+      "studios": [
+        "J.C.STAFF"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 183291,
+      "title_romaji": "Akujiki Reijou to Kyouketsu Koushaku: Sono Mamono, Watashi ga Oishiku Itadakimasu!",
+      "title_english": "Pass the Monster Meat, Milady!",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Fantasy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": 70,
+      "popularity": 30487,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 3
+      },
+      "studios": [
+        "Asahi Production"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 187921,
+      "title_romaji": "Shuumatsu no Valkyrie III",
+      "title_english": "Record of Ragnarok III",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "ONA",
+      "episodes": 15,
+      "duration_min": 25,
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": 77,
+      "popularity": 30430,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 12,
+        "day": 10
+      },
+      "studios": [
+        "Yumeta Company",
+        "MARU animation"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 165530,
+      "title_romaji": "Mofa Gongzhu De Xiao Fannao",
+      "title_english": "The Fated Magical Princess: Who Made Me a Princess",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "ONA",
+      "episodes": 16,
+      "duration_min": 21,
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": 77,
+      "popularity": 29918,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 9,
+        "day": 28
+      },
+      "studios": [
+        "Colored Pencil Animation"
+      ],
+      "source": "OTHER",
+      "country": "CN"
+    },
+    {
+      "id": 185116,
+      "title_romaji": "Gnosia",
+      "title_english": "GNOSIA",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "TV",
+      "episodes": 21,
+      "duration_min": 25,
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "is_adult": false,
+      "average_score": 77,
+      "popularity": 28621,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 12
+      },
+      "studios": [
+        "domerica"
+      ],
+      "source": "VIDEO_GAME",
+      "country": "JP"
+    },
+    {
+      "id": 187464,
+      "title_romaji": "Toujima Tanzaburou wa Kamen Rider ni Naritai",
+      "title_english": "Tojima Wants to Be a Kamen Rider",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "TV",
+      "episodes": 24,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Ecchi"
+      ],
+      "is_adult": false,
+      "average_score": 75,
+      "popularity": 27937,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 5
+      },
+      "studios": [
+        "LIDENFILMS"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 187940,
+      "title_romaji": "Kao ni Denai Kashiwada-san to Kao ni Deru Oota-kun",
+      "title_english": "Inexpressive Kashiwada and Expressive Oota",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 69,
+      "popularity": 26092,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 4
+      },
+      "studios": [
+        "STUDIO POLON"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 180436,
+      "title_romaji": "WanDance",
+      "title_english": "Wandance",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 23,
+      "genres": [
+        "Drama",
+        "Sports"
+      ],
+      "is_adult": false,
+      "average_score": 66,
+      "popularity": 24999,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 8
+      },
+      "studios": [
+        "MADHOUSE",
+        "Cyclone Graphics"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 140291,
+      "title_romaji": "Disney Twisted-Wonderland: THE ANIMATION - Season 1: EPISODE of HEARTSLABYUL",
+      "title_english": "Disney Twisted-Wonderland: The Animation",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "ONA",
+      "episodes": 8,
+      "duration_min": 27,
+      "genres": [
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 68,
+      "popularity": 24800,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 29
+      },
+      "studios": [
+        "Yumeta Company",
+        "Graphinica"
+      ],
+      "source": "VIDEO_GAME",
+      "country": "JP"
+    },
+    {
+      "id": 204066,
+      "title_romaji": "Jujutsu Kaisen: Shibuya Jihen Tokubetsu Henshuu-ban × Shimetsu Kaiyuu Senkou Jouei",
+      "title_english": "JUJUTSU KAISEN: Execution -Shibuya Incident x The Culling Game Begins-",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 88,
+      "genres": [
+        "Action",
+        "Drama",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": 77,
+      "popularity": 23881,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 11,
+        "day": 7
+      },
+      "studios": [
+        "MAPPA"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 174914,
+      "title_romaji": "Tensei Akujo no Kuro Rekishi",
+      "title_english": "The Dark History of the Reincarnated Villainess",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": 67,
+      "popularity": 22790,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 9
+      },
+      "studios": [
+        "Studio DEEN"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 176298,
+      "title_romaji": "Kekkon Yubiwa Monogatari II",
+      "title_english": "Tales of Wedding Rings Season 2",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "TV",
+      "episodes": 13,
+      "duration_min": 24,
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Ecchi",
+        "Fantasy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": 64,
+      "popularity": 22765,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 4
+      },
+      "studios": [
+        "Staple Entertainment"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 179992,
+      "title_romaji": "Kikaijikake no Marie",
+      "title_english": "Mechanical Marie",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Romance",
+        "Sci-Fi"
+      ],
+      "is_adult": false,
+      "average_score": 67,
+      "popularity": 22111,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 5
+      },
+      "studios": [
+        "Zero-G",
+        "Liber"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 187331,
+      "title_romaji": "Sawaranaide Kotesashi-kun",
+      "title_english": "Hands off: Sawaranaide Kotesashi-kun!",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "TV_SHORT",
+      "episodes": 12,
+      "duration_min": 12,
+      "genres": [
+        "Comedy",
+        "Ecchi",
+        "Romance",
+        "Sports"
+      ],
+      "is_adult": false,
+      "average_score": 58,
+      "popularity": 21292,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 6
+      },
+      "studios": [
+        "Quad"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 186621,
+      "title_romaji": "Taiyou yori mo Mabushii Hoshi",
+      "title_english": "A Star Brighter Than the Sun",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": 72,
+      "popularity": 21106,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 2
+      },
+      "studios": [
+        "Studio KAI"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 179930,
+      "title_romaji": "Undead Unluck: Winter-hen",
+      "title_english": "Undead Unluck: Winter Arc",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "SPECIAL",
+      "episodes": 1,
+      "duration_min": 48,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Sci-Fi",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": 76,
+      "popularity": 20945,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 12,
+        "day": 26
+      },
+      "studios": [
+        "E&H Production"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 186524,
+      "title_romaji": "Chanto Suenai Kyuuketsuki-chan",
+      "title_english": "Li'l Miss Vampire Can't Suck Right",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Comedy",
+        "Slice of Life",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": 68,
+      "popularity": 20830,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 12
+      },
+      "studios": [
+        "feel."
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 140337,
+      "title_romaji": "Zombie Land Saga: Yume Ginga Paradise",
+      "title_english": "Zombie Land Saga: Yumeginga Paradise",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 122,
+      "genres": [
+        "Comedy",
+        "Music",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": 82,
+      "popularity": 19661,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 24
+      },
+      "studios": [
+        "MAPPA"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 194447,
+      "title_romaji": "Isekai Quartet 3",
+      "title_english": "Isekai Quartet 3",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "TV_SHORT",
+      "episodes": 11,
+      "duration_min": 12,
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 74,
+      "popularity": 17762,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 13
+      },
+      "studios": [
+        "Studio PuYUKAI"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 186161,
+      "title_romaji": "Kimi to Koete Koi ni Naru",
+      "title_english": "With You, Our Love Will Make It Through",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": 69,
+      "popularity": 16633,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 14
+      },
+      "studios": [
+        "Millepensee"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 193968,
+      "title_romaji": "Let’s Play: Quest Darake no My Life",
+      "title_english": "Let’s Play",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 23,
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 65,
+      "popularity": 16203,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 2
+      },
+      "studios": [
+        "OLM"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 188388,
+      "title_romaji": "DIGIMON BEATBREAK",
+      "title_english": "DIGIMON BEATBREAK",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "TV",
+      "episodes": 49,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Sci-Fi"
+      ],
+      "is_adult": false,
+      "average_score": 71,
+      "popularity": 15667,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 5
+      },
+      "studios": [
+        "Toei Animation"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 162890,
+      "title_romaji": "3-nen Z-gumi Ginpachi-sensei",
+      "title_english": "GINTAMA - Mr. Ginpachi's Zany Class",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Comedy"
+      ],
+      "is_adult": false,
+      "average_score": 75,
+      "popularity": 15508,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 7
+      },
+      "studios": [
+        "Bandai Namco Pictures"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 186190,
+      "title_romaji": "Alma-chan wa Kazoku ni Naritai",
+      "title_english": "Alma-chan Wants to Be a Family!",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "TV",
+      "episodes": 11,
+      "duration_min": 24,
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Sci-Fi",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 69,
+      "popularity": 15053,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 5
+      },
+      "studios": [
+        "Studio Flad"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 173523,
+      "title_romaji": "Egao no Taenai Shokuba desu.",
+      "title_english": "A Mangaka's Weirdly Wonderful Workplace",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "TV",
+      "episodes": 13,
+      "duration_min": 24,
+      "genres": [
+        "Comedy",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 73,
+      "popularity": 14789,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 6
+      },
+      "studios": [
+        "Voil"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 186920,
+      "title_romaji": "Shuumatsu Touring",
+      "title_english": "Touring After the Apocalypse",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Adventure",
+        "Sci-Fi",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 66,
+      "popularity": 12581,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 4
+      },
+      "studios": [
+        "Nexus"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 185773,
+      "title_romaji": "Hateshinaki Scarlet",
+      "title_english": "Scarlet",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 113,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Psychological"
+      ],
+      "is_adult": false,
+      "average_score": 61,
+      "popularity": 12475,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 11,
+        "day": 21
+      },
+      "studios": [
+        "Studio Chizu"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 190840,
+      "title_romaji": "Kingdom 6th Season",
+      "title_english": "Kingdom Season 6",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "TV",
+      "episodes": 13,
+      "duration_min": 25,
+      "genres": [
+        "Action"
+      ],
+      "is_adult": false,
+      "average_score": 85,
+      "popularity": 11378,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 5
+      },
+      "studios": [
+        "Studio Pierrot",
+        "Studio Signpost"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 177271,
+      "title_romaji": "Kakuriyo no Yadomeshi 2nd Season",
+      "title_english": "Kakuriyo -Bed & Breakfast for Spirits- 2",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Drama",
+        "Romance",
+        "Slice of Life",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": 68,
+      "popularity": 11301,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 2
+      },
+      "studios": [
+        "GONZO",
+        "Makaria"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 198561,
+      "title_romaji": "Potion, Wagami wo Tasukeru",
+      "title_english": "I Saved Myself with a Potion!: Life in Another World",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "TV_SHORT",
+      "episodes": 12,
+      "duration_min": 13,
+      "genres": [
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 58,
+      "popularity": 7961,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 3
+      },
+      "studios": [
+        "Imagica Infos",
+        "Imageworks Studio"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 186914,
+      "title_romaji": "Ninja to Gokudou",
+      "title_english": "Ninja Vs. Gokudo",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 23,
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "is_adult": false,
+      "average_score": 61,
+      "popularity": 7638,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 8
+      },
+      "studios": [
+        "Studio DEEN"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 170018,
+      "title_romaji": "Ao no Orchestra Season 2",
+      "title_english": "Blue Orchestra Season 2",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "TV",
+      "episodes": 21,
+      "duration_min": 25,
+      "genres": [
+        "Drama",
+        "Music"
+      ],
+      "is_adult": false,
+      "average_score": 74,
+      "popularity": 6975,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 5
+      },
+      "studios": [
+        "Nippon Animation"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 184718,
+      "title_romaji": "Cat's♥Eye (2025)",
+      "title_english": "Cat's Eye (2025)",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "ONA",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Mystery",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": 64,
+      "popularity": 6906,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 9,
+        "day": 26
+      },
+      "studios": [
+        "LIDENFILMS"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 170936,
+      "title_romaji": "Debu to Love to Ayamachi to!",
+      "title_english": "Plus-sized Misadventures in Love!",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 25,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": 62,
+      "popularity": 6776,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 6
+      },
+      "studios": [
+        "Marvy Jack"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 184642,
+      "title_romaji": "Star Wars: Visions Volume 3",
+      "title_english": "Star Wars: Visions Volume 3",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "ONA",
+      "episodes": 9,
+      "duration_min": 19,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "is_adult": false,
+      "average_score": 69,
+      "popularity": 6438,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 29
+      },
+      "studios": [
+        "david production",
+        "Kamikaze Douga",
+        "Studio Anima",
+        "Kinema Citrus",
+        "POLYGON PICTURES",
+        "Production I.G",
+        "Project Studio Q",
+        "TRIGGER",
+        "WIT STUDIO"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 184997,
+      "title_romaji": "Shabake",
+      "title_english": "Shabake",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "TV",
+      "episodes": 13,
+      "duration_min": 23,
+      "genres": [
+        "Fantasy",
+        "Mystery"
+      ],
+      "is_adult": false,
+      "average_score": 60,
+      "popularity": 6137,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 3
+      },
+      "studios": [
+        "Bandai Namco Pictures"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 196553,
+      "title_romaji": "SI-VIS: The Sound of Heroes",
+      "title_english": "SI-VIS: The Sound of Heroes",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "TV",
+      "episodes": 24,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Drama",
+        "Music",
+        "Romance",
+        "Sci-Fi"
+      ],
+      "is_adult": false,
+      "average_score": 59,
+      "popularity": 5463,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 5
+      },
+      "studios": [
+        "Studio VOLN"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 204080,
+      "title_romaji": "IRIS OUT",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "ONA",
+      "episodes": 1,
+      "duration_min": 1,
+      "genres": [],
+      "is_adult": false,
+      "average_score": 83,
+      "popularity": 5238,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 12,
+        "day": 12
+      },
+      "studios": [
+        "MAPPA"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 186714,
+      "title_romaji": "GIRLS BAND CRY: Seishun Kyousoukyoku",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 110,
+      "genres": [
+        "Drama",
+        "Music",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 77,
+      "popularity": 5086,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 3
+      },
+      "studios": [
+        "Toei Animation"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 194712,
+      "title_romaji": "Nukitashi THE ANIMATION OVA",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "OVA",
+      "episodes": 4,
+      "duration_min": 5,
+      "genres": [
+        "Ecchi"
+      ],
+      "is_adult": true,
+      "average_score": 64,
+      "popularity": 4722,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 11,
+        "day": 26
+      },
+      "studios": [
+        "Passione"
+      ],
+      "source": "VISUAL_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 198312,
+      "title_romaji": "Heika Watashi wo Wasurete Kudasai",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "TV_SHORT",
+      "episodes": 12,
+      "duration_min": 5,
+      "genres": [
+        "Fantasy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": 52,
+      "popularity": 4268,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 7
+      },
+      "studios": [
+        "Imagica Infos",
+        "Imageworks Studio"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 198117,
+      "title_romaji": "GANGLION",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "TV_SHORT",
+      "episodes": 24,
+      "duration_min": 3,
+      "genres": [
+        "Action",
+        "Comedy"
+      ],
+      "is_adult": false,
+      "average_score": 61,
+      "popularity": 4082,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 3
+      },
+      "studios": [
+        "studio maf"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 163788,
+      "title_romaji": "Yeonui Pyeonji",
+      "title_english": "Your Letter",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 97,
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Mystery"
+      ],
+      "is_adult": false,
+      "average_score": 76,
+      "popularity": 3868,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 1
+      },
+      "studios": [
+        "LICO",
+        "Studio N"
+      ],
+      "source": "MANGA",
+      "country": "KR"
+    },
+    {
+      "id": 194872,
+      "title_romaji": "Golden Kamuy: Inazuma Goutou to Mamushi no Ogin/Shimaenaga",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "OVA",
+      "episodes": 1,
+      "duration_min": 29,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "is_adult": false,
+      "average_score": 68,
+      "popularity": 3790,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 17
+      },
+      "studios": [
+        "Brain's Base"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 177686,
+      "title_romaji": "Housenka",
+      "title_english": "The Last Blossom",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 90,
+      "genres": [
+        "Drama"
+      ],
+      "is_adult": false,
+      "average_score": 73,
+      "popularity": 3459,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 10
+      },
+      "studios": [
+        "CLAP"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 213353,
+      "title_romaji": "Given: 10th Mix",
+      "title_english": "Given: Moments in Life",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "OVA",
+      "episodes": 1,
+      "duration_min": 18,
+      "genres": [
+        "Drama",
+        "Music",
+        "Romance",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 75,
+      "popularity": 3077,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 1
+      },
+      "studios": [
+        "Lerche"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 183384,
+      "title_romaji": "Love Live! Nijigasaki Gakuen School Idol Doukoukai: Kanketsu-hen 2",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 75,
+      "genres": [
+        "Music",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 78,
+      "popularity": 2934,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 11,
+        "day": 7
+      },
+      "studios": [
+        "Sunrise"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 199154,
+      "title_romaji": "GIRLS BAND CRY: Naa, Mirai.",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 110,
+      "genres": [
+        "Drama",
+        "Music",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 75,
+      "popularity": 2755,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 11,
+        "day": 14
+      },
+      "studios": [
+        "Toei Animation"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 193923,
+      "title_romaji": "Kono Hon wo Nusumu Mono wa",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 85,
+      "genres": [
+        "Adventure",
+        "Fantasy",
+        "Mystery"
+      ],
+      "is_adult": false,
+      "average_score": 59,
+      "popularity": 2754,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 12,
+        "day": 26
+      },
+      "studios": [
+        "Kagome Company"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 187166,
+      "title_romaji": "Ganso! Bandori-chan",
+      "title_english": "GANSO! BanG Dream Chan",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "ONA",
+      "episodes": 52,
+      "duration_min": 1,
+      "genres": [
+        "Comedy",
+        "Music"
+      ],
+      "is_adult": false,
+      "average_score": 70,
+      "popularity": 2696,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 2
+      },
+      "studios": [
+        "AtoriE"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 196230,
+      "title_romaji": "Monster Strike: Deadverse Reloaded",
+      "title_english": "Strike World: Deadverse Reloaded the Anime",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "TV",
+      "episodes": 10,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 53,
+      "popularity": 2378,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 21
+      },
+      "studios": [
+        "Yumeta Company"
+      ],
+      "source": "VIDEO_GAME",
+      "country": "JP"
+    },
+    {
+      "id": 196750,
+      "title_romaji": "Sister Breeder",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "OVA",
+      "episodes": null,
+      "duration_min": 20,
+      "genres": [
+        "Hentai"
+      ],
+      "is_adult": true,
+      "average_score": 72,
+      "popularity": 2346,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2025,
+        "month": 9,
+        "day": 26
+      },
+      "studios": [
+        "T-REX"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 132776,
+      "title_romaji": "Peleliu: Rakuen no Guernica",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "MOVIE",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Drama"
+      ],
+      "is_adult": false,
+      "average_score": 60,
+      "popularity": 2308,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 12,
+        "day": 5
+      },
+      "studios": [
+        "Fugaku",
+        "Shin-Ei Animation"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 182531,
+      "title_romaji": "Guilty Hole",
+      "title_english": "Guilty Hole ～ Room of Guilty Pleasure",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "ONA",
+      "episodes": 8,
+      "duration_min": 7,
+      "genres": [
+        "Hentai"
+      ],
+      "is_adult": true,
+      "average_score": 63,
+      "popularity": 2239,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 6
+      },
+      "studios": [
+        "Studio Houkiboshi"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 213094,
+      "title_romaji": "Yonghansonyeo",
+      "title_english": "Dragon Girl Problem",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "ONA",
+      "episodes": 10,
+      "duration_min": 14,
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": 66,
+      "popularity": 2028,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 3
+      },
+      "studios": [],
+      "source": "MANGA",
+      "country": "KR"
+    },
+    {
+      "id": 203710,
+      "title_romaji": "Wei Miao Rensheng",
+      "title_english": "Reborn as a Cat",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "ONA",
+      "episodes": 36,
+      "duration_min": 10,
+      "genres": [
+        "Romance",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": 65,
+      "popularity": 2014,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 11,
+        "day": 11
+      },
+      "studios": [
+        "Paper Plane Animation Studio"
+      ],
+      "source": "MANGA",
+      "country": "CN"
+    },
+    {
+      "id": 196722,
+      "title_romaji": "Reika wa Karei na Boku no Joou THE ANIMATION",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "OVA",
+      "episodes": null,
+      "duration_min": 20,
+      "genres": [
+        "Hentai"
+      ],
+      "is_adult": true,
+      "average_score": 73,
+      "popularity": 1832,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 24
+      },
+      "studios": [
+        "Seven"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 187860,
+      "title_romaji": "Nohara Hiroshi: Hiru Meshi no Ryuugi",
+      "title_english": "Style of Hiroshi Nohara's Lunch",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Comedy",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 63,
+      "popularity": 1822,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 3
+      },
+      "studios": [
+        "DLE"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 168087,
+      "title_romaji": "Gu Wei Nan Ting",
+      "title_english": "The Chosen One",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "ONA",
+      "episodes": 16,
+      "duration_min": 20,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Mystery",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": 66,
+      "popularity": 1539,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 9,
+        "day": 30
+      },
+      "studios": [
+        "2:10 Animation"
+      ],
+      "source": "MANGA",
+      "country": "CN"
+    },
+    {
+      "id": 194353,
+      "title_romaji": "Choro Mesu Days",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "OVA",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Hentai"
+      ],
+      "is_adult": true,
+      "average_score": 68,
+      "popularity": 1507,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 17
+      },
+      "studios": [
+        "NewGeneration"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 200228,
+      "title_romaji": "Oshikake! Bakunyuu Gal Harem Seikatsu",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "OVA",
+      "episodes": null,
+      "duration_min": 16,
+      "genres": [
+        "Hentai"
+      ],
+      "is_adult": true,
+      "average_score": 71,
+      "popularity": 1457,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2025,
+        "month": 11,
+        "day": 28
+      },
+      "studios": [
+        "T-REX"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 184351,
+      "title_romaji": "Shi Wai",
+      "title_english": "ANOTHER WORLD",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 111,
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 73,
+      "popularity": 1437,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 29
+      },
+      "studios": [
+        "Point Five Creations"
+      ],
+      "source": "OTHER",
+      "country": "CN"
+    },
+    {
+      "id": 201151,
+      "title_romaji": "THE LENTICULARS",
+      "title_english": "THE LENTICULARS",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "ONA",
+      "episodes": 8,
+      "duration_min": 6,
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 61,
+      "popularity": 1317,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 31
+      },
+      "studios": [
+        "TRIGGER"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 188928,
+      "title_romaji": "Natsu to Hako",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "OVA",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Hentai"
+      ],
+      "is_adult": true,
+      "average_score": 69,
+      "popularity": 1288,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2025,
+        "month": 12,
+        "day": 5
+      },
+      "studios": [
+        "NewGeneration"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 198048,
+      "title_romaji": "Natsuzuma",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "OVA",
+      "episodes": null,
+      "duration_min": 16,
+      "genres": [
+        "Hentai"
+      ],
+      "is_adult": true,
+      "average_score": 69,
+      "popularity": 1161,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 31
+      },
+      "studios": [
+        "T-REX"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 199009,
+      "title_romaji": "2200-nen Neko no Kuni Nippon",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "TV_SHORT",
+      "episodes": 12,
+      "duration_min": 3,
+      "genres": [
+        "Comedy",
+        "Sci-Fi",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 51,
+      "popularity": 1132,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 7
+      },
+      "studios": [
+        "Imageworks Studio",
+        "Imagica Infos"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 191403,
+      "title_romaji": "Aikatsu! × PriPara THE MOVIE -Deai no Kiseki-",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 75,
+      "genres": [
+        "Music"
+      ],
+      "is_adult": false,
+      "average_score": 76,
+      "popularity": 1102,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 10
+      },
+      "studios": [
+        "Bandai Namco Pictures"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 199430,
+      "title_romaji": "Cengjing You Yongshi",
+      "title_english": "So You're Raising a Warrior",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "ONA",
+      "episodes": 12,
+      "duration_min": 19,
+      "genres": [
+        "Comedy",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 62,
+      "popularity": 979,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 31
+      },
+      "studios": [
+        "Pb Animation"
+      ],
+      "source": "MANGA",
+      "country": "CN"
+    },
+    {
+      "id": 201975,
+      "title_romaji": "Kegareboshi Aka",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "OVA",
+      "episodes": 1,
+      "duration_min": 16,
+      "genres": [
+        "Hentai"
+      ],
+      "is_adult": true,
+      "average_score": 64,
+      "popularity": 959,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 12,
+        "day": 26
+      },
+      "studios": [
+        "T-REX"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 196116,
+      "title_romaji": "Nagachichi Nagai-san THE ANIMATION",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "OVA",
+      "episodes": null,
+      "duration_min": 20,
+      "genres": [
+        "Hentai"
+      ],
+      "is_adult": true,
+      "average_score": 59,
+      "popularity": 939,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2025,
+        "month": 11,
+        "day": 28
+      },
+      "studios": [
+        "Seven"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 193294,
+      "title_romaji": "Toritsukare Otoko",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 97,
+      "genres": [
+        "Music"
+      ],
+      "is_adult": false,
+      "average_score": 61,
+      "popularity": 930,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 11,
+        "day": 7
+      },
+      "studios": [
+        "Shin-Ei Animation"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 196547,
+      "title_romaji": "H na Gishi Series The Animation",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "OVA",
+      "episodes": 2,
+      "duration_min": 20,
+      "genres": [
+        "Hentai"
+      ],
+      "is_adult": true,
+      "average_score": 63,
+      "popularity": 914,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 31
+      },
+      "studios": [],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 201974,
+      "title_romaji": "Kegareboshi Ao",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "OVA",
+      "episodes": 1,
+      "duration_min": 16,
+      "genres": [
+        "Hentai"
+      ],
+      "is_adult": true,
+      "average_score": 64,
+      "popularity": 882,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 12,
+        "day": 26
+      },
+      "studios": [
+        "T-REX"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 208055,
+      "title_romaji": "LOCA!",
+      "title_english": "LOCA!",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 21,
+      "genres": [
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 66,
+      "popularity": 763,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 12,
+        "day": 19
+      },
+      "studios": [],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 195360,
+      "title_romaji": "Honey Blonde 2",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "OVA",
+      "episodes": null,
+      "duration_min": 20,
+      "genres": [
+        "Hentai"
+      ],
+      "is_adult": true,
+      "average_score": 64,
+      "popularity": 755,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 24
+      },
+      "studios": [],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 196540,
+      "title_romaji": "Seikon no Aria",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "OVA",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Hentai"
+      ],
+      "is_adult": true,
+      "average_score": 60,
+      "popularity": 737,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 31
+      },
+      "studios": [
+        "Majin petit"
+      ],
+      "source": "VIDEO_GAME",
+      "country": "JP"
+    },
+    {
+      "id": 185694,
+      "title_romaji": "Hyakushou Kizoku 3rd Season",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "TV_SHORT",
+      "episodes": 12,
+      "duration_min": 4,
+      "genres": [
+        "Comedy",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 64,
+      "popularity": 729,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 3
+      },
+      "studios": [
+        "Pie in the sky"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 199794,
+      "title_romaji": "Anila to Cocora",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "TV_SHORT",
+      "episodes": 13,
+      "duration_min": 2,
+      "genres": [
+        "Comedy",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 48,
+      "popularity": 724,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 3
+      },
+      "studios": [
+        "Kachidoki Studio"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 203953,
+      "title_romaji": "Mu Shen Ji 3",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "ONA",
+      "episodes": 26,
+      "duration_min": 20,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 78,
+      "popularity": 652,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 19
+      },
+      "studios": [
+        "Sparkly Key Animation"
+      ],
+      "source": "OTHER",
+      "country": "CN"
+    },
+    {
+      "id": 188529,
+      "title_romaji": "Ugoku! Neko Mukashi Banashi",
+      "title_english": "Cat Tales",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "ONA",
+      "episodes": 50,
+      "duration_min": 3,
+      "genres": [
+        "Comedy"
+      ],
+      "is_adult": false,
+      "average_score": 59,
+      "popularity": 646,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 15
+      },
+      "studios": [
+        "Studio Comet"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 199162,
+      "title_romaji": "Cool de M",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "OVA",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Hentai"
+      ],
+      "is_adult": true,
+      "average_score": 59,
+      "popularity": 626,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2025,
+        "month": 12,
+        "day": 26
+      },
+      "studios": [
+        "Nur"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 194389,
+      "title_romaji": "Koala Enikki",
+      "title_english": "Koala's Diary",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "ONA",
+      "episodes": 49,
+      "duration_min": 2,
+      "genres": [
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 57,
+      "popularity": 606,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 2
+      },
+      "studios": [
+        "studio MOTHER"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 198046,
+      "title_romaji": "Do S na Pet",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "OVA",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Hentai"
+      ],
+      "is_adult": true,
+      "average_score": 57,
+      "popularity": 603,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2025,
+        "month": 11,
+        "day": 28
+      },
+      "studios": [
+        "Nur"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 198344,
+      "title_romaji": "Mesu wo Karu Mura",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "OVA",
+      "episodes": 2,
+      "duration_min": 20,
+      "genres": [
+        "Hentai"
+      ],
+      "is_adult": true,
+      "average_score": 54,
+      "popularity": 595,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 11,
+        "day": 14
+      },
+      "studios": [],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 120406,
+      "title_romaji": "Gu Xiong",
+      "title_english": "Lonely Hero",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "ONA",
+      "episodes": 9,
+      "duration_min": 19,
+      "genres": [
+        "Action"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 592,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 11,
+        "day": 2
+      },
+      "studios": [
+        "Aisi Animation Studio",
+        "Nice Boat Animation"
+      ],
+      "source": "ORIGINAL",
+      "country": "CN"
+    },
+    {
+      "id": 168195,
+      "title_romaji": "Kaiju Jiu You Wang Zhe Zhanghao",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "ONA",
+      "episodes": 12,
+      "duration_min": 12,
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 57,
+      "popularity": 567,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 12,
+        "day": 21
+      },
+      "studios": [
+        "Liliyabi"
+      ],
+      "source": "MANGA",
+      "country": "CN"
+    },
+    {
+      "id": 202660,
+      "title_romaji": "Wu Dong Qiankun 6",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "ONA",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 72,
+      "popularity": 567,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 11,
+        "day": 20
+      },
+      "studios": [
+        "Motion Magic"
+      ],
+      "source": "OTHER",
+      "country": "CN"
+    },
+    {
+      "id": 200642,
+      "title_romaji": "Wadachi wo Koete Yuke",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 30,
+      "genres": [
+        "Drama",
+        "Sci-Fi"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 563,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 10
+      },
+      "studios": [
+        "studioDOT"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 153458,
+      "title_romaji": "San Xian Lun Hui",
+      "title_english": "Secrets of the Rivers",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "ONA",
+      "episodes": 18,
+      "duration_min": 18,
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 529,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 12,
+        "day": 5
+      },
+      "studios": [
+        "ASK Animation Studio"
+      ],
+      "source": "OTHER",
+      "country": "CN"
+    },
+    {
+      "id": 199164,
+      "title_romaji": "Seihou Shouka Saint Lime VN: VeasTube Eroero Haishin Edition♪",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "OVA",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Hentai"
+      ],
+      "is_adult": true,
+      "average_score": 52,
+      "popularity": 503,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2025,
+        "month": 12,
+        "day": 26
+      },
+      "studios": [
+        "Majin petit"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 199414,
+      "title_romaji": "Xuan Jie Zhi Men",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "ONA",
+      "episodes": 26,
+      "duration_min": 20,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 63,
+      "popularity": 480,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 11,
+        "day": 26
+      },
+      "studios": [
+        "BYMENT"
+      ],
+      "source": "OTHER",
+      "country": "CN"
+    },
+    {
+      "id": 166421,
+      "title_romaji": "Jiu Yang Wushen",
+      "title_english": "Ascendants of the Nine Suns",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "ONA",
+      "episodes": 20,
+      "duration_min": 18,
+      "genres": [
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 61,
+      "popularity": 474,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 11,
+        "day": 22
+      },
+      "studios": [
+        "Xing Yi Kai Chen"
+      ],
+      "source": "OTHER",
+      "country": "CN"
+    },
+    {
+      "id": 199812,
+      "title_romaji": "Sawaranaide Kotesashi-kun Mini Anime Gekijou",
+      "title_english": "Hands off: Sawaranaide Kotesashi-kun! Mini Anime",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "TV_SHORT",
+      "episodes": 12,
+      "duration_min": 12,
+      "genres": [
+        "Comedy",
+        "Ecchi",
+        "Romance",
+        "Sports"
+      ],
+      "is_adult": false,
+      "average_score": 51,
+      "popularity": 466,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 6
+      },
+      "studios": [
+        "Front Wing"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 199363,
+      "title_romaji": "Wanmei Shijie 6",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "ONA",
+      "episodes": 52,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 71,
+      "popularity": 438,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 3
+      },
+      "studios": [
+        "Foch"
+      ],
+      "source": "OTHER",
+      "country": "CN"
+    },
+    {
+      "id": 185858,
+      "title_romaji": "Xian Di Guilai",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "ONA",
+      "episodes": 16,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 68,
+      "popularity": 437,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 27
+      },
+      "studios": [],
+      "source": "OTHER",
+      "country": "CN"
+    },
+    {
+      "id": 168252,
+      "title_romaji": "Chaofan Jinhua",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "ONA",
+      "episodes": 14,
+      "duration_min": 18,
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 432,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 12,
+        "day": 23
+      },
+      "studios": [
+        "Joicy Studio"
+      ],
+      "source": "OTHER",
+      "country": "CN"
+    },
+    {
+      "id": 198926,
+      "title_romaji": "Chou Futsuu Mahou Shoujo Asumi Toruverse",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "TV_SHORT",
+      "episodes": 13,
+      "duration_min": 4,
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Mahou Shoujo"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 431,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 2
+      },
+      "studios": [
+        "Super Normal Studio"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 199432,
+      "title_romaji": "Aoshi Dan Shen",
+      "title_english": "The Alchemist's Rise",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "ONA",
+      "episodes": 12,
+      "duration_min": 20,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 65,
+      "popularity": 412,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 12,
+        "day": 2
+      },
+      "studios": [
+        "Ruo Hong Culture"
+      ],
+      "source": "OTHER",
+      "country": "CN"
+    },
+    {
+      "id": 199635,
+      "title_romaji": "PetitCure: Precure Fairies Season 2",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "ONA",
+      "episodes": 23,
+      "duration_min": 1,
+      "genres": [
+        "Fantasy",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 58,
+      "popularity": 367,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 9
+      },
+      "studios": [
+        "IKIF+"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 207848,
+      "title_romaji": "Digimon Story Time Stranger: Prelude",
+      "title_english": "Digimon Story Time Stranger Prelude",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "SPECIAL",
+      "episodes": 1,
+      "duration_min": 4,
+      "genres": [
+        "Action",
+        "Sci-Fi"
+      ],
+      "is_adult": false,
+      "average_score": 63,
+      "popularity": 324,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 13
+      },
+      "studios": [
+        "MUSUHI"
+      ],
+      "source": "VIDEO_GAME",
+      "country": "JP"
+    },
+    {
+      "id": 204628,
+      "title_romaji": "Oshi ga Buka ni Narimashita",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "ONA",
+      "episodes": 30,
+      "duration_min": 2,
+      "genres": [
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 318,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 31
+      },
+      "studios": [],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 200374,
+      "title_romaji": "Kikaijikake no Marie Mini Anime",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "ONA",
+      "episodes": 13,
+      "duration_min": 3,
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": 55,
+      "popularity": 317,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 2
+      },
+      "studios": [],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 155303,
+      "title_romaji": "Tian Xiang",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "ONA",
+      "episodes": 26,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 308,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 15
+      },
+      "studios": [
+        "Honglu Technology"
+      ],
+      "source": "OTHER",
+      "country": "CN"
+    },
+    {
+      "id": 202281,
+      "title_romaji": "BLUE GALE XABUNGLE SIDE R",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "ONA",
+      "episodes": 1,
+      "duration_min": 3,
+      "genres": [
+        "Action",
+        "Mecha",
+        "Sci-Fi"
+      ],
+      "is_adult": false,
+      "average_score": 64,
+      "popularity": 276,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 11,
+        "day": 12
+      },
+      "studios": [
+        "Sunrise",
+        "Kamikaze Douga"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 213642,
+      "title_romaji": "Juequling: Ruo Neng Huazuo Guangmang",
+      "title_english": "Zenless Zone Zero: If I Could Become Light",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "ONA",
+      "episodes": 1,
+      "duration_min": 9,
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 65,
+      "popularity": 257,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 12,
+        "day": 24
+      },
+      "studios": [
+        "Fantasier Animation"
+      ],
+      "source": "VIDEO_GAME",
+      "country": "CN"
+    },
+    {
+      "id": 186736,
+      "title_romaji": "Kagaku×Bouken Survival! 2nd Season",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "TV",
+      "episodes": 19,
+      "duration_min": 24,
+      "genres": [],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 236,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 4
+      },
+      "studios": [
+        "Studio Gallop"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 188522,
+      "title_romaji": "Sumikko Gurashi: Sora no Ookoku to Futari no Ko",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": null,
+      "genres": [
+        "Comedy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 219,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 31
+      },
+      "studios": [
+        "Fanworks"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 211271,
+      "title_romaji": "Odekake Kozame Kurashiki-shi Collab Movie",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "ONA",
+      "episodes": 1,
+      "duration_min": 2,
+      "genres": [
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 208,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 16
+      },
+      "studios": [
+        "ENGI"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 199073,
+      "title_romaji": "Xianwu Zhuan 4",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "ONA",
+      "episodes": 43,
+      "duration_min": 18,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 191,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 9,
+        "day": 6
+      },
+      "studios": [
+        "Xiaoming Taiji"
+      ],
+      "source": "OTHER",
+      "country": "CN"
+    },
+    {
+      "id": 199439,
+      "title_romaji": "Jian Wang 3: Shen Jianxin de 365 Tian",
+      "title_english": "The Man From Dao Xiang Cun",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "ONA",
+      "episodes": 35,
+      "duration_min": null,
+      "genres": [],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 174,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 11,
+        "day": 8
+      },
+      "studios": [],
+      "source": "OTHER",
+      "country": "CN"
+    },
+    {
+      "id": 195383,
+      "title_romaji": "MUZIK TIGER In the Forest 2",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "TV_SHORT",
+      "episodes": 17,
+      "duration_min": 1,
+      "genres": [
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 164,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 1
+      },
+      "studios": [
+        "TOHO animation STUDIO"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 166417,
+      "title_romaji": "Da Tang Chengfeng Lu",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "ONA",
+      "episodes": 26,
+      "duration_min": 21,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 156,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 9,
+        "day": 25
+      },
+      "studios": [
+        "Passion Paint Animation"
+      ],
+      "source": "OTHER",
+      "country": "CN"
+    },
+    {
+      "id": 204396,
+      "title_romaji": "Long Hun",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "ONA",
+      "episodes": 8,
+      "duration_min": 17,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 156,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 12,
+        "day": 1
+      },
+      "studios": [
+        "BYMENT"
+      ],
+      "source": "MANGA",
+      "country": "CN"
+    },
+    {
+      "id": 199008,
+      "title_romaji": "Uso Tantei Tomanto",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "TV_SHORT",
+      "episodes": 26,
+      "duration_min": 1,
+      "genres": [
+        "Mystery"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 152,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 6
+      },
+      "studios": [
+        "Fanworks"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 207855,
+      "title_romaji": "Maru-neun Gangjwi",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "ONA",
+      "episodes": 8,
+      "duration_min": 18,
+      "genres": [
+        "Comedy",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 145,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 11,
+        "day": 21
+      },
+      "studios": [
+        "Studio Shelter"
+      ],
+      "source": "MANGA",
+      "country": "KR"
+    },
+    {
+      "id": 199368,
+      "title_romaji": "Shen Zai Jiong Tu",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "ONA",
+      "episodes": 40,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 137,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 9,
+        "day": 29
+      },
+      "studios": [
+        "Soyep"
+      ],
+      "source": "OTHER",
+      "country": "CN"
+    },
+    {
+      "id": 195173,
+      "title_romaji": "SHIBUYA♡HACHI Part 4",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "TV_SHORT",
+      "episodes": 12,
+      "duration_min": 3,
+      "genres": [
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 132,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 4
+      },
+      "studios": [
+        "Nippon Animation"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 198413,
+      "title_romaji": "JOCHUM Season 2",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "TV_SHORT",
+      "episodes": 24,
+      "duration_min": 2,
+      "genres": [
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 130,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 4
+      },
+      "studios": [
+        "Fanworks"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 204393,
+      "title_romaji": "Wo Zai Tianting Shou Feipin",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "ONA",
+      "episodes": 40,
+      "duration_min": 11,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 126,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 9,
+        "day": 28
+      },
+      "studios": [
+        "Soyep"
+      ],
+      "source": "OTHER",
+      "country": "CN"
+    },
+    {
+      "id": 198748,
+      "title_romaji": "Tianming Dashenhuang",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "ONA",
+      "episodes": 40,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 124,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 9,
+        "day": 11
+      },
+      "studios": [
+        "Ruo Hong Culture"
+      ],
+      "source": null,
+      "country": "CN"
+    },
+    {
+      "id": 204696,
+      "title_romaji": "Little Twin Stars: Hajimari no Monogatari",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "ONA",
+      "episodes": 1,
+      "duration_min": 9,
+      "genres": [
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 124,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 12,
+        "day": 24
+      },
+      "studios": [
+        "Nippon Animation"
+      ],
+      "source": null,
+      "country": "JP"
+    },
+    {
+      "id": 199406,
+      "title_romaji": "Jueshi Shen Huang",
+      "title_english": "Peerless Divine Emperor",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "ONA",
+      "episodes": 40,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 122,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 9,
+        "day": 13
+      },
+      "studios": [
+        "Ruo Hong Culture"
+      ],
+      "source": null,
+      "country": "CN"
+    },
+    {
+      "id": 198921,
+      "title_romaji": "Sylvanian Families: Freya no Wonder Days",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "TV_SHORT",
+      "episodes": 12,
+      "duration_min": 12,
+      "genres": [
+        "Fantasy",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 107,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 2
+      },
+      "studios": [
+        "LandQ studios"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 199405,
+      "title_romaji": "Huanggu En Chou Lu: Po Feng Pian",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "ONA",
+      "episodes": 40,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 107,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 9,
+        "day": 17
+      },
+      "studios": [
+        "Ruo Hong Culture"
+      ],
+      "source": null,
+      "country": "CN"
+    },
+    {
+      "id": 206154,
+      "title_romaji": "Qiyun Dantian: Kaiju Qiandao Zhizun Dantian",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "ONA",
+      "episodes": 60,
+      "duration_min": 9,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 98,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 4
+      },
+      "studios": [],
+      "source": "MANGA",
+      "country": "CN"
+    },
+    {
+      "id": 213095,
+      "title_romaji": "Nihyaku-nen no Yume wo Mita.",
+      "title_english": "Jo Niijima's Story",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "ONA",
+      "episodes": 3,
+      "duration_min": 10,
+      "genres": [],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 94,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 12,
+        "day": 1
+      },
+      "studios": [
+        "Aquastar"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 199358,
+      "title_romaji": "Zhen Dao Ge 3",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "ONA",
+      "episodes": 14,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 93,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 9,
+        "day": 19
+      },
+      "studios": [
+        "Infinity Animation"
+      ],
+      "source": "ORIGINAL",
+      "country": "CN"
+    },
+    {
+      "id": 137711,
+      "title_romaji": "Shen Qian: Qiangzhi Daodai",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "ONA",
+      "episodes": 8,
+      "duration_min": 20,
+      "genres": [
+        "Action",
+        "Sci-Fi"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 92,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 11,
+        "day": 5
+      },
+      "studios": [
+        "Nice Boat Animation"
+      ],
+      "source": "ORIGINAL",
+      "country": "CN"
+    },
+    {
+      "id": 194832,
+      "title_romaji": "Oshiri Tantei 9 Part 2",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "TV",
+      "episodes": 7,
+      "duration_min": 20,
+      "genres": [
+        "Comedy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 92,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 4
+      },
+      "studios": [
+        "Toei Animation"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 199417,
+      "title_romaji": "Wu Hun Dalu",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "ONA",
+      "episodes": 48,
+      "duration_min": 10,
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Sci-Fi"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 88,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 9,
+        "day": 21
+      },
+      "studios": [
+        "Ruo Hong Culture"
+      ],
+      "source": null,
+      "country": "CN"
+    },
+    {
+      "id": 203146,
+      "title_romaji": "Atashinchi NEXT 2",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "ONA",
+      "episodes": 5,
+      "duration_min": 10,
+      "genres": [
+        "Comedy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 86,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 11,
+        "day": 20
+      },
+      "studios": [
+        "Shin-Ei Animation"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 199603,
+      "title_romaji": "Princess Catch! Tiniping",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "TV_SHORT",
+      "episodes": 26,
+      "duration_min": 11,
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Mahou Shoujo"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 84,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 30
+      },
+      "studios": [
+        "SAMG Animation"
+      ],
+      "source": "ORIGINAL",
+      "country": "KR"
+    },
+    {
+      "id": 199931,
+      "title_romaji": "Dokodemo Makibao: World Tour",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "ONA",
+      "episodes": 24,
+      "duration_min": 4,
+      "genres": [
+        "Comedy",
+        "Sports"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 80,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 8
+      },
+      "studios": [
+        "DLE"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 213509,
+      "title_romaji": "Underdog Short Animations",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "ONA",
+      "episodes": 2,
+      "duration_min": 1,
+      "genres": [
+        "Psychological",
+        "Sci-Fi",
+        "Slice of Life",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 78,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 12,
+        "day": 12
+      },
+      "studios": [],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 206277,
+      "title_romaji": "Quanneng Gaoshou",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "ONA",
+      "episodes": 20,
+      "duration_min": 12,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 59,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 11,
+        "day": 1
+      },
+      "studios": [],
+      "source": "OTHER",
+      "country": "CN"
+    },
+    {
+      "id": 200375,
+      "title_romaji": "Inpuru-kun no Sonzai Shinai Oshigoto",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "ONA",
+      "episodes": null,
+      "duration_min": 3,
+      "genres": [
+        "Comedy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 53,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2025,
+        "month": 9,
+        "day": 1
+      },
+      "studios": [],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 204621,
+      "title_romaji": "Koikeya SDGs Gekijou Suss to Tina Season 6",
+      "title_english": "Koikeya SDGs Theater Suss & Tina Season 6",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "TV_SHORT",
+      "episodes": 13,
+      "duration_min": 3,
+      "genres": [
+        "Action",
+        "Comedy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 53,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 10,
+        "day": 1
+      },
+      "studios": [
+        "Garage Film"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 214074,
+      "title_romaji": "Zeztz Anime: Dream Arbeiter Baku",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "ONA",
+      "episodes": 5,
+      "duration_min": 7,
+      "genres": [
+        "Comedy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 44,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 12,
+        "day": 28
+      },
+      "studios": [],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 214873,
+      "title_romaji": "Wang You Guo",
+      "title_english": "The Land of Forgetting Worries",
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "ONA",
+      "episodes": 3,
+      "duration_min": 17,
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 42,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 12,
+        "day": 22
+      },
+      "studios": [],
+      "source": "MANGA",
+      "country": "CN"
+    },
+    {
+      "id": 213460,
+      "title_romaji": "Sorotani no Keibacchi Season 3",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2025,
+      "format": "TV_SHORT",
+      "episodes": 4,
+      "duration_min": 3,
+      "genres": [
+        "Comedy",
+        "Sports"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 27,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 11,
+        "day": 5
+      },
+      "studios": [
+        "DLE"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    }
+  ]
+}

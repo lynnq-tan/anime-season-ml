@@ -1,0 +1,3928 @@
+{
+  "collected_at": "2026-12-20",
+  "season": "WINTER",
+  "season_year": 2026,
+  "count": 137,
+  "items": [
+    {
+      "id": 172463,
+      "title_romaji": "Jujutsu Kaisen: Shimetsu Kaiyuu - Zenpen",
+      "title_english": "JUJUTSU KAISEN Season 3: The Culling Game Part 1",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Drama",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": 86,
+      "popularity": 281460,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 9
+      },
+      "studios": [
+        "MAPPA"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 182255,
+      "title_romaji": "Sousou no Frieren 2nd Season",
+      "title_english": "Frieren: Beyond Journey’s End Season 2",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 10,
+      "duration_min": 24,
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 87,
+      "popularity": 243122,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 16
+      },
+      "studios": [
+        "MADHOUSE"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 166613,
+      "title_romaji": "Jigokuraku 2nd Season",
+      "title_english": "Hell’s Paradise Season 2",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Mystery",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": 82,
+      "popularity": 186435,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 11
+      },
+      "studios": [
+        "MAPPA"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 167152,
+      "title_romaji": "Yuusha Kei ni Shosu: Choubatsu Yuusha 9004-tai Keimu Kiroku",
+      "title_english": "Sentenced to Be a Hero",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 25,
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 80,
+      "popularity": 173696,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 3
+      },
+      "studios": [
+        "Studio KAI"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 184951,
+      "title_romaji": "Seihantai na Kimi to Boku",
+      "title_english": "You and I Are Polar Opposites",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 82,
+      "popularity": 139976,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 11
+      },
+      "studios": [
+        "Lapin Track"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 182587,
+      "title_romaji": "[Oshi no Ko] 3rd Season",
+      "title_english": "OSHI NO KO Season 3",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 11,
+      "duration_min": 24,
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Psychological",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": 86,
+      "popularity": 117778,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 14
+      },
+      "studios": [
+        "Doga Kobo"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 179062,
+      "title_romaji": "Enen no Shouboutai: San no Shou Part 2",
+      "title_english": "Fire Force Season 3 Part 2",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 13,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Drama",
+        "Sci-Fi",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": 82,
+      "popularity": 95782,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 10
+      },
+      "studios": [
+        "david production"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 190327,
+      "title_romaji": "JoJo no Kimyou na Bouken: Steel Ball Run - 1st STAGE",
+      "title_english": "STEEL BALL RUN JoJo's Bizarre Adventure 1st STAGE",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 1,
+      "duration_min": 47,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Mystery",
+        "Sports",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": 87,
+      "popularity": 90386,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 3,
+        "day": 19
+      },
+      "studios": [
+        "david production"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 166617,
+      "title_romaji": "Fate/strange Fake",
+      "title_english": "Fate/strange Fake",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 13,
+      "duration_min": 25,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Mystery",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": 82,
+      "popularity": 87104,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 3
+      },
+      "studios": [
+        "A-1 Pictures"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 187264,
+      "title_romaji": "Yuusha Party wo Oidasareta Kiyou Binbou",
+      "title_english": "Jack-of-All-Trades, Party of None",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 67,
+      "popularity": 76922,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 1
+      },
+      "studios": [
+        "animation studio42"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 201903,
+      "title_romaji": "Chou Kaguya-hime!",
+      "title_english": "Cosmic Princess Kaguya!",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 1,
+      "duration_min": 140,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Fantasy",
+        "Music",
+        "Sci-Fi"
+      ],
+      "is_adult": false,
+      "average_score": 84,
+      "popularity": 68351,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 22
+      },
+      "studios": [
+        "Studio Colorido",
+        "Studio Chromato"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 185262,
+      "title_romaji": "Hell Mode: Yarikomi-zuki no Gamer wa Haisettei no Isekai de Musou Suru",
+      "title_english": "HELL MODE: The Hardcore Gamer Dominates in Another World with Garbage Balancing",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 23,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 72,
+      "popularity": 61150,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 10
+      },
+      "studios": [
+        "Yokohama Animation Lab"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 187942,
+      "title_romaji": "Mayonaka Heart Tune",
+      "title_english": "Tune In to the Midnight Heart",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": 73,
+      "popularity": 56970,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 6
+      },
+      "studios": [
+        "Gekkou"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 176276,
+      "title_romaji": "Mato Seihei no Slave 2",
+      "title_english": "Chained Soldier Season 2",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Ecchi",
+        "Fantasy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": 74,
+      "popularity": 56544,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 8
+      },
+      "studios": [
+        "Passione",
+        "Hayabusa Film"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 177385,
+      "title_romaji": "Ikoku Nikki",
+      "title_english": "Journal with Witch",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 13,
+      "duration_min": 24,
+      "genres": [
+        "Drama",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 87,
+      "popularity": 55479,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 4
+      },
+      "studios": [
+        "Shuka"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 180746,
+      "title_romaji": "Shibou Yuugi de Meshi wo Kuu.",
+      "title_english": "SHIBOYUGI: Playing Death Games to Put Food on the Table",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 11,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Drama",
+        "Mystery",
+        "Psychological",
+        "Thriller"
+      ],
+      "is_adult": false,
+      "average_score": 71,
+      "popularity": 54613,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 7
+      },
+      "studios": [
+        "Studio DEEN"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 195515,
+      "title_romaji": "Yuusha Party ni Kawaii Ko ga Ita no de, Kokuhaku Shitemita.",
+      "title_english": "There was a Cute Girl in the Hero’s Party, so I Tried Confessing to Her",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 13,
+      "duration_min": 24,
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": 62,
+      "popularity": 53891,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 6
+      },
+      "studios": [
+        "Gekkou"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 178005,
+      "title_romaji": "Tamon-kun Ima Docchi!?",
+      "title_english": "Tamon's B-Side",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 13,
+      "duration_min": 24,
+      "genres": [
+        "Comedy",
+        "Music",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": 78,
+      "popularity": 50600,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 1
+      },
+      "studios": [
+        "J.C.STAFF"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 182206,
+      "title_romaji": "Tensei Shitara Slime Datta Ken: Soukai no Namida-hen",
+      "title_english": "That Time I Got Reincarnated as a Slime the Movie: Tears of the Azure Sea",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 104,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 74,
+      "popularity": 50188,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 2,
+        "day": 27
+      },
+      "studios": [
+        "8-bit"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 185993,
+      "title_romaji": "Kizoku Tensei: Megumareta Umare kara Saikyou no Chikara wo Eru",
+      "title_english": "Noble Reincarnation: Born Blessed, So I'll Obtain Ultimate Power",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 66,
+      "popularity": 45435,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 5
+      },
+      "studios": [
+        "CompTown"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 192507,
+      "title_romaji": "Uruwashi no Yoi no Tsuki",
+      "title_english": "In the Clear Moonlit Dusk",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Romance",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 74,
+      "popularity": 43965,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 11
+      },
+      "studios": [
+        "East Fish Studio",
+        "Atelier Peuplier"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 191205,
+      "title_romaji": "Okiraku Ryoushu no Tanoshii Ryouchi Bouei: Seisan-kei Majutsu de Na mo na Kimura wo Saikyou no Jousai Toshi ni",
+      "title_english": "Easygoing Territory Defense by the Optimistic Lord",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 68,
+      "popularity": 42528,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 7
+      },
+      "studios": [
+        "NAZ"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 202955,
+      "title_romaji": "Prism Rondo",
+      "title_english": "Love Through A Prism",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 20,
+      "duration_min": 27,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": 84,
+      "popularity": 42417,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 15
+      },
+      "studios": [
+        "WIT STUDIO"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 195322,
+      "title_romaji": "Vigilante: Boku no Hero Academia ILLEGALS 2nd Season",
+      "title_english": "My Hero Academia: Vigilantes Season 2",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 13,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 74,
+      "popularity": 42318,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 5
+      },
+      "studios": [
+        "bones film"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 186333,
+      "title_romaji": "Majutsushi Kunon wa Mieteiru",
+      "title_english": "Kunon the Sorcerer Can See",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 13,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 65,
+      "popularity": 39319,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 4
+      },
+      "studios": [
+        "Platinum Vision"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 163144,
+      "title_romaji": "TRIGUN STARGAZE",
+      "title_english": "TRIGUN STARGAZE",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "is_adult": false,
+      "average_score": 67,
+      "popularity": 34434,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 10
+      },
+      "studios": [
+        "Orange"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 170110,
+      "title_romaji": "Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta",
+      "title_english": "I Got a Cheat Skill in Another World and Became Unrivaled in The Real World, Too (Special) - The Legendary Dragon—Awakens",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "SPECIAL",
+      "episodes": 1,
+      "duration_min": 47,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": 68,
+      "popularity": 32604,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 3,
+        "day": 30
+      },
+      "studios": [
+        "Millepensee"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 182317,
+      "title_romaji": "Boku no Kokoro no Yabai Yatsu Movie",
+      "title_english": "The Dangers in My Heart: The Movie",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 102,
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 79,
+      "popularity": 32324,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 2,
+        "day": 13
+      },
+      "studios": [
+        "Shin-Ei Animation"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 189565,
+      "title_romaji": "Osananajimi to wa Love Kome ni Naranai",
+      "title_english": "You Can't Be In a Rom-Com with Your Childhood Friends!",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": 63,
+      "popularity": 31079,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 6
+      },
+      "studios": [
+        "Tezuka Productions"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 191718,
+      "title_romaji": "\"Omae Gotoki ga Maou ni Kateru to Omou na\" to Yuusha Party wo Tsuihou Sareta node, Outo de Kimama ni Kurashitai",
+      "title_english": "ROLL OVER AND DIE: I Will Fight for an Ordinary Life with My Love and Cursed Sword!",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Horror"
+      ],
+      "is_adult": false,
+      "average_score": 65,
+      "popularity": 30394,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 9
+      },
+      "studios": [
+        "A.C.G.T."
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 187901,
+      "title_romaji": "Dead Account",
+      "title_english": "Dead Account",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": 66,
+      "popularity": 29521,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 10
+      },
+      "studios": [
+        "SynergySP"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 185039,
+      "title_romaji": "Toumei Otoko to Ningen Onna: Sonouchi Fuufu ni Naru Futari",
+      "title_english": "The Invisible Man and His Soon-to-Be Wife",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": 76,
+      "popularity": 28910,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 8
+      },
+      "studios": [
+        "project No.9"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 187941,
+      "title_romaji": "Tensei Shitara Dragon no Tamago Datta: Saikyou Igai Mezasa Nee",
+      "title_english": "Reincarnated as a Dragon Hatchling",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 63,
+      "popularity": 28488,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 10
+      },
+      "studios": [
+        "GA-CREW",
+        "Felix Film"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 177679,
+      "title_romaji": "Darwin Jihen",
+      "title_english": "The Darwin Incident",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 13,
+      "duration_min": 24,
+      "genres": [
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "is_adult": false,
+      "average_score": 69,
+      "popularity": 27384,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 7
+      },
+      "studios": [
+        "BELLNOX FILMS"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 195518,
+      "title_romaji": "Akuyaku Reijou wa Ringoku no Outaishi ni Dekiai Sareru",
+      "title_english": "The Villainess Is Adored by the Prince of the Neighbor Kingdom",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Fantasy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": 60,
+      "popularity": 27280,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 11
+      },
+      "studios": [
+        "Studio DEEN"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 183661,
+      "title_romaji": "Isekai no Sata wa Shachiku Shidai",
+      "title_english": "Isekai Office Worker: The Other World's Books Depend on the Bean Counter",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 25,
+      "genres": [
+        "Adventure",
+        "Fantasy",
+        "Romance",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 69,
+      "popularity": 26599,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 6
+      },
+      "studios": [
+        "Studio DEEN"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 183660,
+      "title_romaji": "Kaya-chan wa Kowakunai",
+      "title_english": "Kaya-chan Isn't Scary",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Slice of Life",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": 72,
+      "popularity": 26269,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 11
+      },
+      "studios": [
+        "East Fish Studio"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 183270,
+      "title_romaji": "Eris no Seihai",
+      "title_english": "The Holy Grail of Eris",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Mystery",
+        "Romance",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": 69,
+      "popularity": 25664,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 8
+      },
+      "studios": [
+        "Ashi Productions"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 192261,
+      "title_romaji": "29-sai Dokushin Chuuken Boukensha no Nichijou",
+      "title_english": "An Adventurer’s Daily Grind at Age 29",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Adventure",
+        "Fantasy",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 64,
+      "popularity": 24911,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 7
+      },
+      "studios": [
+        "HORNETS"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 199112,
+      "title_romaji": "Watashi ga Koibito ni Nareru Wake Nai jan, Muri Muri! (※Muri ja Nakatta!?): Next Shine!",
+      "title_english": "There's No Freaking Way I'll Be Your Lover! Unless… ~Next Shine~",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 5,
+      "duration_min": 24,
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": 79,
+      "popularity": 24827,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 1
+      },
+      "studios": [
+        "studio MOTHER"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 194028,
+      "title_romaji": "Kirei ni Shitemoraemasu ka.",
+      "title_english": "Wash It All Away",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 67,
+      "popularity": 24771,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 5
+      },
+      "studios": [
+        "Okuruto Noboru"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 194742,
+      "title_romaji": "Maou no Musume wa Yasashi Sugiru!!",
+      "title_english": "The Demon King's Daughter is Too Kind!!",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 71,
+      "popularity": 23779,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 6
+      },
+      "studios": [
+        "EMT Squared"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 166521,
+      "title_romaji": "Golden Kamuy: Saishuushou",
+      "title_english": "Golden Kamuy Final Season",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 13,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "is_adult": false,
+      "average_score": 83,
+      "popularity": 23184,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 5
+      },
+      "studios": [
+        "Brain's Base"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 187267,
+      "title_romaji": "BEASTARS FINAL SEASON Part 2",
+      "title_english": "BEASTARS Final Season Part 2",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Psychological",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 73,
+      "popularity": 21292,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 3,
+        "day": 7
+      },
+      "studios": [
+        "Orange"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 187989,
+      "title_romaji": "Yuusha no Kuzu",
+      "title_english": "Scum of the Brave",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 24,
+      "duration_min": 23,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Fantasy",
+        "Sci-Fi"
+      ],
+      "is_adult": false,
+      "average_score": 65,
+      "popularity": 20916,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 11
+      },
+      "studios": [
+        "OLM"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 189275,
+      "title_romaji": "Medalist 2nd Season",
+      "title_english": "Medalist Season 2",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 9,
+      "duration_min": 23,
+      "genres": [
+        "Drama",
+        "Psychological",
+        "Sports"
+      ],
+      "is_adult": false,
+      "average_score": 83,
+      "popularity": 20828,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 25
+      },
+      "studios": [
+        "ENGI"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 177580,
+      "title_romaji": "Hanazakari no Kimitachi e",
+      "title_english": "Hana-Kimi",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 69,
+      "popularity": 20817,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 4
+      },
+      "studios": [
+        "Signal.MD"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 137662,
+      "title_romaji": "Fangkai Nage Nüwu",
+      "title_english": "Release that Witch",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 8,
+      "duration_min": 22,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": 80,
+      "popularity": 19767,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 3,
+        "day": 3
+      },
+      "studios": [
+        "Thundray"
+      ],
+      "source": "OTHER",
+      "country": "CN"
+    },
+    {
+      "id": 181443,
+      "title_romaji": "DARK MOON: Kuro no Tsuki - Tsuki no Saidan",
+      "title_english": "DARK MOON: THE BLOOD ALTAR",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": 63,
+      "popularity": 18843,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 10
+      },
+      "studios": [
+        "TROYCA"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 198374,
+      "title_romaji": "Jingai Kyoushitsu no Ningengirai Kyoushi",
+      "title_english": "A Misanthrope Teaches a Class for Demi-Humans",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 13,
+      "duration_min": 24,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Fantasy",
+        "Romance",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 64,
+      "popularity": 18635,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 11
+      },
+      "studios": [
+        "Asread"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 185514,
+      "title_romaji": "Champignon no Majo",
+      "title_english": "Champignon Witch",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": 65,
+      "popularity": 18339,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 9
+      },
+      "studios": [
+        "Qzil.la",
+        "TYPHOON GRAPHICS"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 187892,
+      "title_romaji": "ALL YOU NEED IS KILL",
+      "title_english": "ALL YOU NEED IS KILL",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 82,
+      "genres": [
+        "Action",
+        "Sci-Fi",
+        "Supernatural",
+        "Thriller"
+      ],
+      "is_adult": false,
+      "average_score": 66,
+      "popularity": 18042,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 9
+      },
+      "studios": [
+        "Studio 4°C"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 176509,
+      "title_romaji": "BAKI-DOU",
+      "title_english": "BAKI-DOU: The Invincible Samurai",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 13,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Sports"
+      ],
+      "is_adult": false,
+      "average_score": 75,
+      "popularity": 17750,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 2,
+        "day": 26
+      },
+      "studios": [
+        "TMS Entertainment"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 182771,
+      "title_romaji": "Odayaka Kizoku no Kyuuka no Susume.",
+      "title_english": "A Gentle Noble's Vacation Recommendation",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Adventure",
+        "Fantasy",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 67,
+      "popularity": 16909,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 8
+      },
+      "studios": [
+        "Ascension",
+        "SynergySP"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 198373,
+      "title_romaji": "Ansatsu Kyoushitsu: Minna no Jikan",
+      "title_english": "Assassination Classroom the Movie: Our Time",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 87,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Sci-Fi",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": 76,
+      "popularity": 16393,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 3,
+        "day": 20
+      },
+      "studios": [
+        "Lerche"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 185857,
+      "title_romaji": "Xian Wang de Richang Shenghuo 5",
+      "title_english": "The Daily Life of the Immortal King Season 5",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 12,
+      "duration_min": 18,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 76,
+      "popularity": 16256,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 12,
+        "day": 14
+      },
+      "studios": [
+        "Liyu Culture"
+      ],
+      "source": "OTHER",
+      "country": "CN"
+    },
+    {
+      "id": 192867,
+      "title_romaji": "Android wa Keiken Ninzuu ni Hairimasu ka??",
+      "title_english": "Does it Count if You Lose Your Innocence to an Android?",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "TV_SHORT",
+      "episodes": 8,
+      "duration_min": 4,
+      "genres": [
+        "Comedy",
+        "Ecchi",
+        "Romance",
+        "Sci-Fi"
+      ],
+      "is_adult": true,
+      "average_score": 60,
+      "popularity": 15552,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 10
+      },
+      "studios": [
+        "Nyan Pollution-ω-"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 185753,
+      "title_romaji": "MF Ghost 3rd Season",
+      "title_english": "MF GHOST Season 3",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 13,
+      "duration_min": 24,
+      "genres": [
+        "Sports"
+      ],
+      "is_adult": false,
+      "average_score": 77,
+      "popularity": 14561,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 1
+      },
+      "studios": [
+        "Felix Film"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 176370,
+      "title_romaji": "Hime-sama, \"Goumon\" no Jikan desu 2nd Season",
+      "title_english": "'Tis Time for \"Torture,\" Princess Season 2",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Comedy",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 76,
+      "popularity": 13808,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 12
+      },
+      "studios": [
+        "PINE JAM"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 197731,
+      "title_romaji": "Goumon Baito-kun no Nichijou",
+      "title_english": "The Daily Life of a Part-time Torturer",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Comedy",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 63,
+      "popularity": 12347,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 5
+      },
+      "studios": [
+        "diomedéa"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 183984,
+      "title_romaji": "Arne no Jikenbo",
+      "title_english": "The Case Book of Arne",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 23,
+      "genres": [
+        "Mystery"
+      ],
+      "is_adult": false,
+      "average_score": 60,
+      "popularity": 11872,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 7
+      },
+      "studios": [
+        "SILVER LINK."
+      ],
+      "source": "VIDEO_GAME",
+      "country": "JP"
+    },
+    {
+      "id": 113971,
+      "title_romaji": "Kidou Senshi Gundam: Senkou no Hathaway - Circe no Majo",
+      "title_english": "MOBILE SUIT GUNDAM HATHAWAY The Sorcery of Nymph Circe",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 108,
+      "genres": [
+        "Action",
+        "Drama",
+        "Mecha",
+        "Sci-Fi"
+      ],
+      "is_adult": false,
+      "average_score": 79,
+      "popularity": 10290,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 30
+      },
+      "studios": [
+        "Sunrise"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 177132,
+      "title_romaji": "Hanarokushou ga Akeru Hi ni",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 75,
+      "genres": [
+        "Drama"
+      ],
+      "is_adult": false,
+      "average_score": 68,
+      "popularity": 8058,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 3,
+        "day": 6
+      },
+      "studios": [
+        "Studio Outrigger"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 197474,
+      "title_romaji": "Shin Gintama Movie: Yoshiwara Daienjou",
+      "title_english": "Gintama the Movie 2026: Yoshiwara in Flames",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 124,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "is_adult": false,
+      "average_score": 88,
+      "popularity": 7649,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 2,
+        "day": 13
+      },
+      "studios": [
+        "Bandai Namco Pictures"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 189137,
+      "title_romaji": "Douse, Koishite Shimaunda. Season 2",
+      "title_english": "Anyway, I'm Falling in Love with You. Season 2",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": 61,
+      "popularity": 7392,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 9
+      },
+      "studios": [
+        "TYPHOON GRAPHICS"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 202957,
+      "title_romaji": "Meitantei Precure!",
+      "title_english": "Star Detective Precure!",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 51,
+      "duration_min": 24,
+      "genres": [
+        "Mahou Shoujo",
+        "Mystery"
+      ],
+      "is_adult": false,
+      "average_score": 76,
+      "popularity": 7214,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 2,
+        "day": 1
+      },
+      "studios": [
+        "Toei Animation"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 204270,
+      "title_romaji": "Evangelion: Housou 30 Shuunen Kinen Tokubetsu Kougyou",
+      "title_english": "Evangelion 30th Anniversary Special Screening",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "SPECIAL",
+      "episodes": 1,
+      "duration_min": 15,
+      "genres": [
+        "Comedy",
+        "Psychological",
+        "Sci-Fi"
+      ],
+      "is_adult": false,
+      "average_score": 78,
+      "popularity": 7199,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 2,
+        "day": 21
+      },
+      "studios": [
+        "Studio Khara"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 187062,
+      "title_romaji": "Hikuidori",
+      "title_english": "Oedo Fire Slayer -The Legend of Phoenix-",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "is_adult": false,
+      "average_score": 46,
+      "popularity": 4966,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 11
+      },
+      "studios": [
+        "SynergySP"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 194318,
+      "title_romaji": "Yoroi Shinden Samurai Troopers",
+      "title_english": "Yoroi-Shinden Samurai Troopers",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "is_adult": false,
+      "average_score": 58,
+      "popularity": 4732,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 6
+      },
+      "studios": [
+        "Sunrise"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 191967,
+      "title_romaji": "Jigoku Sensei Nube (2025) Part 2",
+      "title_english": "Hell Teacher: Jigoku Sensei Nube (2025) Part 2",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 13,
+      "duration_min": 23,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Horror",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": 69,
+      "popularity": 4334,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 7
+      },
+      "studios": [
+        "Studio KAI"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 197097,
+      "title_romaji": "Paris ni Saku Étoile",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 119,
+      "genres": [
+        "Slice of Life",
+        "Sports"
+      ],
+      "is_adult": false,
+      "average_score": 65,
+      "popularity": 4179,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 3,
+        "day": 13
+      },
+      "studios": [
+        "Arvo Animation"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 189258,
+      "title_romaji": "Ao no Miburo: Serizawa Ansatsu-hen",
+      "title_english": "Blue Miburo Season 2",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 14,
+      "duration_min": 24,
+      "genres": [
+        "Drama"
+      ],
+      "is_adult": false,
+      "average_score": 68,
+      "popularity": 3975,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 12,
+        "day": 20
+      },
+      "studios": [
+        "Maho Film"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 208517,
+      "title_romaji": "Android wa Keiken Ninzuu ni Hairimasu ka??: 5-kakan Tsuzukete......?",
+      "title_english": "Does it Count if You Lose Your Innocence to an Android?: Five Days Running...?",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 1,
+      "duration_min": 5,
+      "genres": [
+        "Comedy",
+        "Ecchi",
+        "Romance",
+        "Sci-Fi"
+      ],
+      "is_adult": true,
+      "average_score": 61,
+      "popularity": 3925,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 3,
+        "day": 7
+      },
+      "studios": [
+        "Nyan Pollution-ω-"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 198767,
+      "title_romaji": "Ichigo Aika: Zatsu de Namaiki na Imouto to Warikirenai Ani",
+      "title_english": "Ichigo Aika: Strawberry Elegy",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 12,
+      "duration_min": 7,
+      "genres": [
+        "Comedy",
+        "Ecchi",
+        "Romance"
+      ],
+      "is_adult": true,
+      "average_score": 59,
+      "popularity": 3504,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 5
+      },
+      "studios": [
+        "Studio Houkiboshi"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 189956,
+      "title_romaji": "Kusunoki no Bannin",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 113,
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": 60,
+      "popularity": 3491,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 30
+      },
+      "studios": [
+        "A-1 Pictures",
+        "Psyde Kick Studio"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 166039,
+      "title_romaji": "Terror Man",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 8,
+      "duration_min": 29,
+      "genres": [
+        "Action",
+        "Psychological"
+      ],
+      "is_adult": false,
+      "average_score": 62,
+      "popularity": 3129,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 29
+      },
+      "studios": [
+        "DR Movie"
+      ],
+      "source": "MANGA",
+      "country": "KR"
+    },
+    {
+      "id": 204949,
+      "title_romaji": "Ginga Tokkyuu Milky☆Subway: Kakueki Teisha Gekijou Yuki",
+      "title_english": "Milky☆Subway: The Galactic Limited Express – the Movie",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 47,
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Sci-Fi"
+      ],
+      "is_adult": false,
+      "average_score": 77,
+      "popularity": 3129,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 2,
+        "day": 6
+      },
+      "studios": [],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 199446,
+      "title_romaji": "Saioshi no Gikei wo Mederu Tame, Nagaikishimasu!",
+      "title_english": "I'll Live a Long Life to Dote on My Favorite Stepbrother!",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 12,
+      "duration_min": 4,
+      "genres": [
+        "Fantasy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": 53,
+      "popularity": 2835,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 3
+      },
+      "studios": [
+        "Imageworks Studio",
+        "Imagica Infos"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 195384,
+      "title_romaji": "Meikyuu no Shiori",
+      "title_english": "LABYRINTH",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 125,
+      "genres": [
+        "Horror",
+        "Sci-Fi"
+      ],
+      "is_adult": false,
+      "average_score": 54,
+      "popularity": 2666,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 1
+      },
+      "studios": [
+        "SANZIGEN"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 206425,
+      "title_romaji": "Sousou no Frieren: ●● no Mahou Part 3",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 6,
+      "duration_min": 1,
+      "genres": [
+        "Comedy",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 70,
+      "popularity": 2524,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 19
+      },
+      "studios": [
+        "TOHO animation STUDIO"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 200556,
+      "title_romaji": "High School! Kimengumi (2026)",
+      "title_english": "High School! Kimengumi (2026)",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 23,
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": 50,
+      "popularity": 2074,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 9
+      },
+      "studios": [
+        "Seven"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 207084,
+      "title_romaji": "Onee-chan Gokko",
+      "title_english": "Playing Sister",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 3,
+      "duration_min": 25,
+      "genres": [
+        "Mystery",
+        "Psychological",
+        "Supernatural",
+        "Thriller"
+      ],
+      "is_adult": false,
+      "average_score": 70,
+      "popularity": 2022,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 31
+      },
+      "studios": [
+        "Studio Gohan"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 184280,
+      "title_romaji": "Tensui no Sakuna-hime: Kokorowa Inasaku Nisshi",
+      "title_english": "Sakuna: Of Rice and Ruin Kokorowa Rice Cultivation Diary",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "SPECIAL",
+      "episodes": 2,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 66,
+      "popularity": 1843,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 2,
+        "day": 15
+      },
+      "studios": [
+        "P.A.WORKS"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 199411,
+      "title_romaji": "Yu Ling Shi",
+      "title_english": "B.King",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 18,
+      "duration_min": 22,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 67,
+      "popularity": 1671,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 2,
+        "day": 26
+      },
+      "studios": [],
+      "source": "MANGA",
+      "country": "CN"
+    },
+    {
+      "id": 198749,
+      "title_romaji": "Yi Ren Zhi Xia 6",
+      "title_english": "The Outcast Season 6",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 26,
+      "duration_min": 25,
+      "genres": [
+        "Action",
+        "Drama",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": 62,
+      "popularity": 1579,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 2
+      },
+      "studios": [
+        "Qiyuan Yinghua"
+      ],
+      "source": "MANGA",
+      "country": "CN"
+    },
+    {
+      "id": 202419,
+      "title_romaji": "Omae wa Mada Gunma wo Shiranai: Reiwa-ban",
+      "title_english": "You don't know Gunma yet.: Reiwa version",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "TV_SHORT",
+      "episodes": 12,
+      "duration_min": 6,
+      "genres": [
+        "Comedy"
+      ],
+      "is_adult": false,
+      "average_score": 44,
+      "popularity": 1569,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 10
+      },
+      "studios": [
+        "Imagica Infos",
+        "Imageworks Studio"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 205905,
+      "title_romaji": "Guangyin Zhi Wai",
+      "title_english": "Beyond Time's Gaze",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 26,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 79,
+      "popularity": 1435,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 12,
+        "day": 28
+      },
+      "studios": [
+        "Pure Arts",
+        "Passion Paint Animation"
+      ],
+      "source": "OTHER",
+      "country": "CN"
+    },
+    {
+      "id": 203127,
+      "title_romaji": "Princess Principal: Crown Handler - Chapter 4: Fabulous Platypus",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "OVA",
+      "episodes": 1,
+      "duration_min": 6,
+      "genres": [
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 62,
+      "popularity": 1426,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 28
+      },
+      "studios": [
+        "Actas"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 203939,
+      "title_romaji": "Yami Shibai 16",
+      "title_english": "Theatre of Darkness: Yamishibai 16",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "TV_SHORT",
+      "episodes": 13,
+      "duration_min": 4,
+      "genres": [
+        "Horror",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": 54,
+      "popularity": 1355,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 12
+      },
+      "studios": [
+        "ILCA"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 204432,
+      "title_romaji": "CHOPPER's",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "TV_SHORT",
+      "episodes": 12,
+      "duration_min": 1,
+      "genres": [
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 58,
+      "popularity": 1318,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 5
+      },
+      "studios": [
+        "STUDIO EIGHTCOLORS",
+        "Dandelion Animation Studio"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 203367,
+      "title_romaji": "Mou Ichido, Shitemitai.",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "OVA",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Hentai"
+      ],
+      "is_adult": true,
+      "average_score": 72,
+      "popularity": 1267,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 2,
+        "day": 27
+      },
+      "studios": [
+        "Seven"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 198511,
+      "title_romaji": "Seifuku wa Kita mama de",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "OVA",
+      "episodes": 2,
+      "duration_min": 20,
+      "genres": [
+        "Hentai"
+      ],
+      "is_adult": true,
+      "average_score": 64,
+      "popularity": 1248,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 30
+      },
+      "studios": [],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 208105,
+      "title_romaji": "Yani Neko Mini",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 22,
+      "duration_min": 1,
+      "genres": [
+        "Comedy"
+      ],
+      "is_adult": false,
+      "average_score": 61,
+      "popularity": 1214,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 2,
+        "day": 22
+      },
+      "studios": [],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 198720,
+      "title_romaji": "Hokuto no Ken: Kenou-gun Zako-tachi no Banka",
+      "title_english": "Elegy for the Henchmen: Fist of the North Star",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "TV_SHORT",
+      "episodes": 12,
+      "duration_min": 4,
+      "genres": [
+        "Comedy"
+      ],
+      "is_adult": false,
+      "average_score": 50,
+      "popularity": 1126,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 5
+      },
+      "studios": [
+        "Doraku"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 203296,
+      "title_romaji": "Cardfight!! Vanguard: Divinez - Genma Seisen-hen",
+      "title_english": "CARDFIGHT!! VANGUARD Divinez Parallactic Clash",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 63,
+      "popularity": 1126,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 10
+      },
+      "studios": [
+        "Gift-o’-Animation",
+        "Kinema Citrus",
+        "Studio JEMI"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 204656,
+      "title_romaji": "mofusand",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": null,
+      "duration_min": 1,
+      "genres": [
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 65,
+      "popularity": 989,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2025,
+        "month": 12,
+        "day": 22
+      },
+      "studios": [
+        "Monster's Egg"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 189259,
+      "title_romaji": "Arisugawa Ren tte Honto wa Onna Nanda yo ne.",
+      "title_english": "Ren Arisugawa Is Actually a Girl",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 8,
+      "duration_min": 7,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Hentai"
+      ],
+      "is_adult": true,
+      "average_score": 55,
+      "popularity": 962,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 5
+      },
+      "studios": [
+        "studio LEO"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 166443,
+      "title_romaji": "Zi Jin: Yu Miao Fang",
+      "title_english": "Paw & Palaces",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 16,
+      "duration_min": 20,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 56,
+      "popularity": 915,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 12,
+        "day": 3
+      },
+      "studios": [
+        "Colored Pencil Animation"
+      ],
+      "source": "MANGA",
+      "country": "CN"
+    },
+    {
+      "id": 198368,
+      "title_romaji": "Doraemon: Shin Nobita no Kaitei Kiganjou",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": null,
+      "genres": [
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 66,
+      "popularity": 910,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 2,
+        "day": 27
+      },
+      "studios": [
+        "Shin-Ei Animation"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 185870,
+      "title_romaji": "Cheng He Titong 2",
+      "title_english": "How Dare You!? 2nd Season",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 24,
+      "duration_min": 23,
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Romance"
+      ],
+      "is_adult": false,
+      "average_score": 70,
+      "popularity": 906,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 25
+      },
+      "studios": [
+        "Shengying Animation"
+      ],
+      "source": "OTHER",
+      "country": "CN"
+    },
+    {
+      "id": 187375,
+      "title_romaji": "THE IDOLM@STER Million Live!: Itsuka, Mannaka de",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "OVA",
+      "episodes": 1,
+      "duration_min": 29,
+      "genres": [
+        "Music"
+      ],
+      "is_adult": false,
+      "average_score": 66,
+      "popularity": 857,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 3,
+        "day": 27
+      },
+      "studios": [
+        "Shirogumi"
+      ],
+      "source": "VIDEO_GAME",
+      "country": "JP"
+    },
+    {
+      "id": 199410,
+      "title_romaji": "Ze Tian Ji (2026)",
+      "title_english": "Way of Choices",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 26,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 73,
+      "popularity": 814,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 31
+      },
+      "studios": [
+        "Shenman Entertainment"
+      ],
+      "source": "OTHER",
+      "country": "CN"
+    },
+    {
+      "id": 204463,
+      "title_romaji": "Hebi to Kumo",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "OVA",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Hentai"
+      ],
+      "is_adult": true,
+      "average_score": 61,
+      "popularity": 791,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 3,
+        "day": 27
+      },
+      "studios": [
+        "Shion"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 199005,
+      "title_romaji": "#Kanagawa ni Sunderu Elf",
+      "title_english": "Kanagawa Elves",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "TV_SHORT",
+      "episodes": 12,
+      "duration_min": 4,
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 46,
+      "popularity": 771,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 12,
+        "day": 4
+      },
+      "studios": [
+        "Imagica Infos",
+        "Imageworks Studio"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 206916,
+      "title_romaji": "Kegareboshi Kuro",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "OVA",
+      "episodes": 1,
+      "duration_min": null,
+      "genres": [
+        "Hentai"
+      ],
+      "is_adult": true,
+      "average_score": 62,
+      "popularity": 756,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 3,
+        "day": 27
+      },
+      "studios": [
+        "T-REX"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 206915,
+      "title_romaji": "Kegareboshi Murasaki",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "OVA",
+      "episodes": 1,
+      "duration_min": null,
+      "genres": [
+        "Hentai"
+      ],
+      "is_adult": true,
+      "average_score": 63,
+      "popularity": 751,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 3,
+        "day": 27
+      },
+      "studios": [
+        "T-REX"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 204560,
+      "title_romaji": "Phantom Alchemia: Sylvia no Dokidoki Sakusei Toshi Keikaku",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "OVA",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Fantasy",
+        "Hentai"
+      ],
+      "is_adult": true,
+      "average_score": 57,
+      "popularity": 677,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 3,
+        "day": 27
+      },
+      "studios": [
+        "Majin petit"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 202894,
+      "title_romaji": "Kenki Virgo",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "OVA",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Hentai"
+      ],
+      "is_adult": true,
+      "average_score": 55,
+      "popularity": 669,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 2,
+        "day": 27
+      },
+      "studios": [
+        "Majin petit"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 198706,
+      "title_romaji": "Da Zhu Zai 2",
+      "title_english": "The Great Ruler 2nd Season",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 52,
+      "duration_min": 18,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 66,
+      "popularity": 634,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 9
+      },
+      "studios": [
+        "Motion Magic"
+      ],
+      "source": "OTHER",
+      "country": "CN"
+    },
+    {
+      "id": 205290,
+      "title_romaji": "Jian Lai 2",
+      "title_english": "Sword of Coming 2nd Season",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 27,
+      "duration_min": 31,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 74,
+      "popularity": 617,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 12,
+        "day": 25
+      },
+      "studios": [
+        "Cloud Art"
+      ],
+      "source": "OTHER",
+      "country": "CN"
+    },
+    {
+      "id": 202893,
+      "title_romaji": "L'amour fou de l'automate",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "OVA",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Hentai"
+      ],
+      "is_adult": true,
+      "average_score": 60,
+      "popularity": 573,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 2,
+        "day": 27
+      },
+      "studios": [],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 187508,
+      "title_romaji": "Duel Masters LOST: Boukyaku no Taiyou",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 4,
+      "duration_min": 24,
+      "genres": [
+        "Adventure",
+        "Supernatural"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 553,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 2,
+        "day": 6
+      },
+      "studios": [
+        "J.C.STAFF",
+        "Shogakukan Music & Digital Entertainment"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 199436,
+      "title_romaji": "Shen Kong Bian",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 26,
+      "duration_min": 19,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 64,
+      "popularity": 541,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 16
+      },
+      "studios": [
+        "Motion Magic"
+      ],
+      "source": "OTHER",
+      "country": "CN"
+    },
+    {
+      "id": 210376,
+      "title_romaji": "Huhuan Shaonü Special: Xiang Zuo de Shi Daodi Shi Shenme",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "SPECIAL",
+      "episodes": 1,
+      "duration_min": 30,
+      "genres": [
+        "Comedy",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 63,
+      "popularity": 467,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 2,
+        "day": 14
+      },
+      "studios": [
+        "A4works"
+      ],
+      "source": "MANGA",
+      "country": "CN"
+    },
+    {
+      "id": 201153,
+      "title_romaji": "Seikou Senki Pony Celes",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "OVA",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Hentai"
+      ],
+      "is_adult": true,
+      "average_score": 51,
+      "popularity": 461,
+      "status": "RELEASING",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 30
+      },
+      "studios": [
+        "Majin petit"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 195877,
+      "title_romaji": "Bai Lian Cheng Shen 3",
+      "title_english": "Apotheosis 3",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 26,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 65,
+      "popularity": 435,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 12,
+        "day": 9
+      },
+      "studios": [
+        "Qingxiang"
+      ],
+      "source": "OTHER",
+      "country": "CN"
+    },
+    {
+      "id": 186834,
+      "title_romaji": "Yong Sheng 5",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 26,
+      "duration_min": 20,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 64,
+      "popularity": 406,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 12,
+        "day": 20
+      },
+      "studios": [],
+      "source": "OTHER",
+      "country": "CN"
+    },
+    {
+      "id": 204394,
+      "title_romaji": "You Shou Yan 5",
+      "title_english": "Fabulous Beasts 5",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 12,
+      "duration_min": 7,
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": 69,
+      "popularity": 397,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 2,
+        "day": 20
+      },
+      "studios": [
+        "FENZ"
+      ],
+      "source": "MANGA",
+      "country": "CN"
+    },
+    {
+      "id": 206358,
+      "title_romaji": "Xiuluo Wushen 2",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 16,
+      "duration_min": 20,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": 63,
+      "popularity": 335,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 2,
+        "day": 24
+      },
+      "studios": [
+        "Tang Kirin Culture"
+      ],
+      "source": "OTHER",
+      "country": "CN"
+    },
+    {
+      "id": 155311,
+      "title_romaji": "Shanhai Jing Mima",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 13,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 319,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 12,
+        "day": 27
+      },
+      "studios": [],
+      "source": "OTHER",
+      "country": "CN"
+    },
+    {
+      "id": 203148,
+      "title_romaji": "Hoppe-chan: Sun Oukoku to Kuro Hoppe-dan no Himitsu",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 304,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 10
+      },
+      "studios": [
+        "Toon Harbor Works"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 155304,
+      "title_romaji": "Xiuxianzhe Dazhan Chaonengli",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 40,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 260,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 2,
+        "day": 14
+      },
+      "studios": [
+        "Ruo Hong Culture"
+      ],
+      "source": "MANGA",
+      "country": "CN"
+    },
+    {
+      "id": 206895,
+      "title_romaji": "Shishang Zui Qiang Lian Ti Lao Zu",
+      "title_english": "The Supreme Body Refining Master",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 40,
+      "duration_min": 11,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 239,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 26
+      },
+      "studios": [],
+      "source": "MANGA",
+      "country": "CN"
+    },
+    {
+      "id": 213663,
+      "title_romaji": "Cang Yuan Tu Qianzhuan: Dongning Fu de Xiatian",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 3,
+      "duration_min": 22,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 206,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 3,
+        "day": 13
+      },
+      "studios": [
+        "Shenman Entertainment"
+      ],
+      "source": "OTHER",
+      "country": "CN"
+    },
+    {
+      "id": 199366,
+      "title_romaji": "Zhongguo Qitan 2",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 9,
+      "duration_min": 15,
+      "genres": [
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 198,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 1
+      },
+      "studios": [
+        "Shanghai Animation Film Studio"
+      ],
+      "source": "ORIGINAL",
+      "country": "CN"
+    },
+    {
+      "id": 205676,
+      "title_romaji": "Black Jack Yanen",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 12,
+      "duration_min": 2,
+      "genres": [
+        "Comedy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 194,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 8
+      },
+      "studios": [
+        "DLE"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 153467,
+      "title_romaji": "Xian Jian Qi Xia Zhuan 3",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 26,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 191,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 12,
+        "day": 30
+      },
+      "studios": [
+        "Year Young Culture"
+      ],
+      "source": "VIDEO_GAME",
+      "country": "CN"
+    },
+    {
+      "id": 206857,
+      "title_romaji": "Oshirimae Man: Fukkatsu no Oshirimae Teikoku",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 78,
+      "genres": [
+        "Comedy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 184,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 3,
+        "day": 20
+      },
+      "studios": [
+        "Studio Outrigger"
+      ],
+      "source": "VIDEO_GAME",
+      "country": "JP"
+    },
+    {
+      "id": 155331,
+      "title_romaji": "Long Po Jiutian",
+      "title_english": "Dragon's Triumph in the Celestial Realm",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 40,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 182,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 2,
+        "day": 11
+      },
+      "studios": [
+        "Dancing CG Studio"
+      ],
+      "source": "ORIGINAL",
+      "country": "CN"
+    },
+    {
+      "id": 204698,
+      "title_romaji": "GelPiyo",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "TV_SHORT",
+      "episodes": 10,
+      "duration_min": 4,
+      "genres": [
+        "Comedy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 172,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 21
+      },
+      "studios": [
+        "ODDJOB",
+        "SUGARLESS FACTORY"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 208064,
+      "title_romaji": "Tang Zhi Zhi Yi",
+      "title_english": "Tang Zhi's Strange Tales",
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 26,
+      "duration_min": 7,
+      "genres": [
+        "Adventure",
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 141,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 2,
+        "day": 2
+      },
+      "studios": [
+        "Panda Tower Studio"
+      ],
+      "source": "ORIGINAL",
+      "country": "CN"
+    },
+    {
+      "id": 203472,
+      "title_romaji": "Himitsu Kessha Taka no Tsume XX",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 12,
+      "duration_min": 5,
+      "genres": [
+        "Comedy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 121,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 6
+      },
+      "studios": [
+        "DLE"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 206856,
+      "title_romaji": "Sinbi Apateu 10-junyeon Geugjangpan: Han Beon Deo, Sohwan",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 86,
+      "genres": [
+        "Fantasy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 111,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 14
+      },
+      "studios": [],
+      "source": "ORIGINAL",
+      "country": "KR"
+    },
+    {
+      "id": 213928,
+      "title_romaji": "Han ye Deng Zhu",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 90,
+      "genres": [
+        "Drama",
+        "Sci-Fi"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 80,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 2,
+        "day": 14
+      },
+      "studios": [],
+      "source": "ORIGINAL",
+      "country": "CN"
+    },
+    {
+      "id": 208065,
+      "title_romaji": "Lele Bianlidian",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "ONA",
+      "episodes": 10,
+      "duration_min": 10,
+      "genres": [
+        "Fantasy",
+        "Slice of Life"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 57,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 2,
+        "day": 4
+      },
+      "studios": [
+        "Sharefun Studio"
+      ],
+      "source": "ORIGINAL",
+      "country": "CN"
+    },
+    {
+      "id": 204626,
+      "title_romaji": "Metal Cardbot W",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "TV_SHORT",
+      "episodes": 26,
+      "duration_min": 12,
+      "genres": [],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 55,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2025,
+        "month": 12,
+        "day": 4
+      },
+      "studios": [
+        "SAMG Animation"
+      ],
+      "source": "OTHER",
+      "country": "KR"
+    },
+    {
+      "id": 207363,
+      "title_romaji": "Xi Yangyang Yu Hui Tailang: Gu Guguai Jie You Guguai",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2026,
+      "format": "TV",
+      "episodes": 60,
+      "duration_min": 15,
+      "genres": [
+        "Action",
+        "Comedy"
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 47,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2026,
+        "month": 1,
+        "day": 23
+      },
+      "studios": [
+        "Creative Power Entertaining"
+      ],
+      "source": "ORIGINAL",
+      "country": "CN"
+    }
+  ]
+}
