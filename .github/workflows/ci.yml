@@ -1,0 +1,47 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+  schedule:
+    # Coleta semanal: segunda-feira 09:00 UTC
+    - cron: "0 9 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instalar pytest
+        run: pip install pytest
+      - name: Rodar testes
+        run: python -m pytest tests/ -q
+      - name: Compilar coletor
+        run: python -m py_compile src/collect.py
+
+  collect:
+    # So na coleta semanal ou manual, depois dos testes passarem
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    needs: test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Coletar temporada atual da AniList
+        run: python src/collect.py
+      - name: Commitar snapshot semanal
+        run: |
+          git config user.name "lynnq-tan"
+          git config user.email "lynnq-tan@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "coleta semanal de animes"
+          git push
