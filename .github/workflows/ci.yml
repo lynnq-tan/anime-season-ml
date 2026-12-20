@@ -24,7 +24,9 @@ jobs:
       - name: Rodar testes
         run: python -m pytest tests/ -q
       - name: Compilar coletor
-        run: python -m py_compile src/collect.py src/analyze.py
+        run: python -m py_compile src/collect.py src/analyze.py src/recommend.py
+      - name: Testar motor em Rust
+        run: cargo test --manifest-path engine/Cargo.toml
 
   collect:
     # So na coleta semanal ou manual, depois dos testes passarem
@@ -38,6 +40,8 @@ jobs:
           python-version: "3.12"
       - name: Coletar temporada atual da AniList
         run: python src/collect.py --backfill 7 && python src/analyze.py
+      - name: Prever proxima temporada com o motor em Rust
+        run: cargo run --release --manifest-path engine/Cargo.toml -- data/analise.json data/previsao.json
       - name: Commitar snapshot semanal
         run: |
           git config user.name "lynnq-tan"
