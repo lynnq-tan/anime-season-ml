@@ -1,0 +1,9 @@
+body { background: linear-gradient(180deg, #fff8fb, #fde7f0 240px, #fff8fb); color: #1a1216;
+         font-family: ui-sans-serif, system-ui, sans-serif; min-height: 100vh; }
+  .barra { transition: width .4s ease; }
+  .barra:hover { filter: brightness(1.12); }
+  table { font-variant-numeric: tabular-nums; }
+  section, .cartao { transition: box-shadow .2s ease, transform .2s ease; }
+  section:hover, .cartao:hover { box-shadow: 0 8px 24px rgba(231,84,128,.16); }
+  nav a { transition: background .15s ease, color .15s ease; }
+  ::selection { background: #f7a8c4; }
