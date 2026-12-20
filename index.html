@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>anime-season-ml (♡ω♡)</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = { theme: { extend: { colors: {
+  rosa: '#f7a8c4', rosaclaro: '#fde7f0', rosaforte: '#e75480',
+  tinta: '#1a1216', papel: '#fff8fb'
+} } } }
+</script>
+<style>
+  body { background: #fff8fb; color: #1a1216; font-family: ui-sans-serif, system-ui, sans-serif; }
+  .barra { transition: width .4s ease; }
+  .barra:hover { filter: brightness(1.12); }
+</style>
+</head>
+<body>
+<div id="app" class="max-w-5xl mx-auto p-6"></div>
+<script type="module">
+import { h, render } from 'https://esm.sh/preact@10.24.3';
+import { useEffect, useState } from 'https://esm.sh/preact@10.24.3/hooks';
+import htm from 'https://esm.sh/htm@3.1.1';
+const html = htm.bind(h);
+
+function contar(items, chave) {
+  const mapa = new Map();
+  for (const item of items) {
+    const valores = chave(item);
+    for (const v of (Array.isArray(valores) ? valores : [valores])) {
+      if (v == null || v === '') continue;
+      mapa.set(v, (mapa.get(v) || 0) + 1);
+    }
+  }
+  return [...mapa.entries()].sort((a, b) => b[1] - a[1]);
+}
+
+function Grafico({ titulo, dados, limite = 12 }) {
+  const visiveis = dados.slice(0, limite);
+  const max = Math.max(1, ...visiveis.map(d => d[1]));
+  return html`
+    <section class="bg-white rounded-2xl border border-rosa/50 p-5 shadow-sm">
+      <h2 class="font-bold text-lg mb-4">${titulo}</h2>
+      <div class="space-y-2">
+        ${visiveis.map(([rotulo, valor]) => html`
+          <div class="flex items-center gap-3" title="${rotulo}: ${valor}">
+            <span class="w-36 shrink-0 text-sm truncate">${rotulo}</span>
+            <div class="flex-1 bg-rosaclaro rounded-full h-5 overflow-hidden">
+              <div class="barra bg-rosaforte h-5 rounded-full" style=${{ width: (valor / max * 100) + '%' }}></div>
+            </div>
+            <span class="w-10 text-right font-mono text-sm">${valor}</span>
+          </div>`)}
+      </div>
+    </section>`;
+}
+
+function App() {
+  const [snap, setSnap] = useState(null);
+  const [erro, setErro] = useState(null);
+  useEffect(() => {
+    (async () => {
+      try {
+        const lista = await (await fetch('https://api.github.com/repos/lynnq-tan/anime-season-ml/contents/data')).json();
+        const jsons = lista.filter(f => f.name.endsWith('.json')).sort((a, b) => b.name.localeCompare(a.name));
+        if (!jsons.length) throw new Error('nenhum snapshot ainda');
+        setSnap(await (await fetch(jsons[0].download_url)).json());
+      } catch (e) { setErro(String(e)); }
+    })();
+  }, []);
+  if (erro) return html`<p class="text-rosaforte">Erro ao carregar dados: ${erro}</p>`;
+  if (!snap) return html`<p>Carregando, pyon pyon...</p>`;
+  const items = snap.items;
+  const adultos = items.filter(i => i.is_adult).length;
+  return html`
+    <header class="mb-6">
+      <h1 class="text-3xl font-black">anime-season-ml <span class="text-rosaforte">(♡ω♡)</span></h1>
+      <p class="mt-1 text-sm">Lancamentos de anime por estudio, genero, faixa etaria, tamanho e temporada.</p>
+      <p class="mt-2 font-mono text-sm bg-rosaclaro inline-block px-3 py-1 rounded-full">
+        ${snap.season} ${snap.season_year} · ${snap.count} animes · coleta ${snap.collected_at}
+      </p>
+    </header>
+    <main class="grid md:grid-cols-2 gap-5">
+      <${Grafico} titulo="Por estudio" dados=${contar(items, i => i.studios)} />
+      <${Grafico} titulo="Por genero" dados=${contar(items, i => i.genres)} />
+      <${Grafico} titulo="Por formato (tamanho)" dados=${contar(items, i => i.format)} />
+      <${Grafico} titulo="Faixa etaria" dados=${[['Livre', items.length - adultos], ['Adulto', adultos]]} />
+      <${Grafico} titulo="Por fonte" dados=${contar(items, i => i.source)} />
+      <${Grafico} titulo="Por pais" dados=${contar(items, i => i.country)} />
+    </main>
+    <footer class="mt-8 text-sm">Lynnq-tan com Mateus, doki doki. Dados da AniList, coleta semanal via CI.</footer>`;
+}
+render(html`<${App} />`, document.getElementById('app'));
+</script>
+</body>
+</html>
