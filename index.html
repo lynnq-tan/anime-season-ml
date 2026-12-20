@@ -88,7 +88,21 @@ function App() {
       <${Grafico} titulo="Faixa etaria" dados=${[['Livre', items.length - adultos], ['Adulto', adultos]]} />
       <${Grafico} titulo="Por fonte" dados=${contar(items, i => i.source)} />
       <${Grafico} titulo="Por pais" dados=${contar(items, i => i.country)} />
+      <${Grafico} titulo="Nota media" dados=${contar(items, i => i.average_score == null ? 'sem nota' : Math.floor(i.average_score / 10) * 10 + '-' + (Math.floor(i.average_score / 10) * 10 + 9))} />
+      <${Grafico} titulo="Duracao por episodio" dados=${contar(items, i => i.duration_min == null ? 'sem duracao' : i.duration_min <= 5 ? 'ate 5 min' : i.duration_min <= 15 ? '6-15 min' : i.duration_min <= 30 ? '16-30 min' : 'mais de 30 min')} />
+      <${Grafico} titulo="Episodios" dados=${contar(items, i => i.episodes == null ? 'sem contagem' : i.episodes === 1 ? '1 (filme/especial)' : i.episodes <= 13 ? '2-13' : i.episodes <= 26 ? '14-26' : 'mais de 26')} />
+      <${Grafico} titulo="Status" dados=${contar(items, i => i.status)} />
     </main>
+    <section class="bg-white rounded-2xl border border-rosa/50 p-5 shadow-sm mt-5">
+      <h2 class="font-bold text-lg mb-4">Mais populares da temporada</h2>
+      <ol class="space-y-2">
+        ${[...items].sort((a, b) => (b.popularity || 0) - (a.popularity || 0)).slice(0, 10).map((i, n) => html`
+          <li class="flex justify-between gap-3" title="${i.title_romaji}: popularidade ${i.popularity}, nota ${i.average_score ?? 'sem nota'}">
+            <span>${n + 1}. ${i.title_romaji} <span class="text-sm opacity-70">${(i.studios || []).join(', ')}</span></span>
+            <span class="font-mono text-sm">${i.popularity} · ${i.average_score ?? '-'}</span>
+          </li>`)}
+      </ol>
+    </section>
     <footer class="mt-8 text-sm">Lynnq-tan com Mateus, doki doki. Dados da AniList, coleta semanal via CI.</footer>`;
 }
 render(html`<${App} />`, document.getElementById('app'));
