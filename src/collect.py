@@ -12,6 +12,8 @@ import datetime
 import json
 import pathlib
 import sys
+import time
+import urllib.error
 import urllib.request
 
 API = "https://graphql.anilist.co"
@@ -67,8 +69,16 @@ def fetch_page(season: str, year: int, page: int) -> dict:
             "User-Agent": "anime-season-ml/0.1 (+https://github.com/lynnq-tan/anime-season-ml)",
         },
     )
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        return json.loads(resp.read().decode())
+    for tentativa in range(5):
+        try:
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                return json.loads(resp.read().decode())
+        except urllib.error.HTTPError as e:
+            if e.code != 429 or tentativa == 4:
+                raise
+            espera = int(e.headers.get("Retry-After", "10"))
+            print(f"AniList pediu calma (429), esperando {espera}s", file=sys.stderr)
+            time.sleep(espera)
 
 
 def normalize(media: dict) -> dict:
@@ -103,6 +113,7 @@ def collect(season: str, year: int) -> list[dict]:
         if not page_data["pageInfo"]["hasNextPage"]:
             return items
         page += 1
+        time.sleep(1)
 
 
 def main() -> int:
