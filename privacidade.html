@@ -15,19 +15,19 @@ tailwind.config = { theme: { extend: { colors: {
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-<div class="max-w-3xl mx-auto p-6">
-  <header class="mb-6">
-    <h1 class="text-3xl font-black">Privacidade <span class="text-rosaforte">(♡ω♡)</span></h1>
-    <p class="mt-1 text-sm">anime-season-ml · atualizado em 21 de dezembro de 2026</p>
-    <nav class="flex flex-wrap gap-2 mt-4">
-      <a href="index.html" class="px-4 py-2 rounded-full border bg-white border-rosa/60">Visão geral</a>
-      <a href="perfil.html" class="px-4 py-2 rounded-full border bg-white border-rosa/60">Perfil</a>
-      <a href="chat.html" class="px-4 py-2 rounded-full border bg-white border-rosa/60">Chat global</a>
-      <a href="privacidade.html" class="px-4 py-2 rounded-full border bg-rosaforte text-white border-rosaforte">Privacidade</a>
-      <a href="exclusao-de-dados.html" class="px-4 py-2 rounded-full border bg-white border-rosa/60">Exclusão de dados</a>
+<div class="pagina-legal">
+  <header class="topo"><div class="marca">
+    <h1>Privacidade <span class="text-rosaforte">(♡ω♡)</span></h1>
+    <p>anime-season-ml · atualizado em 21 de dezembro de 2026</p>
+    </div><nav class="navegacao" aria-label="Páginas">
+      <a href="index.html" class="botao-nav">Visão geral</a>
+      <a href="perfil.html" class="botao-nav">Perfil</a>
+      <a href="chat.html" class="botao-nav">Chat global</a>
+      <a href="privacidade.html" class="botao-nav ativo" aria-current="page">Privacidade</a>
+      <a href="exclusao-de-dados.html" class="botao-nav">Exclusão de dados</a>
     </nav>
   </header>
-  <main class="bg-white rounded-2xl border border-rosa/50 p-6 shadow-sm space-y-5 text-sm leading-relaxed">
+  <main class="painel texto-legal">
     <section>
       <h2 class="font-bold text-lg mb-2">O que é este site</h2>
       <p>O anime-season-ml é um projeto pessoal de estudo que analisa lançamentos de anime por estúdio, gênero, faixa etária, tamanho e temporada, com dados públicos da AniList. Não é um serviço comercial, não exibe anúncios e não vende dados de ninguém.</p>
@@ -68,7 +68,7 @@ tailwind.config = { theme: { extend: { colors: {
       <p>Dúvidas sobre privacidade podem ser abertas como issue no repositório do projeto: <a class="text-rosaforte font-semibold" href="https://github.com/lynnq-tan/anime-season-ml">github.com/lynnq-tan/anime-season-ml</a>.</p>
     </section>
   </main>
-  <footer class="mt-10 pt-5 border-t border-rosa/50 text-sm flex flex-wrap gap-2 justify-between">
+  <footer class="rodape">
     <span>Lynnq-tan com Mateus, doki doki.</span>
     <a class="text-rosaforte font-semibold" href="https://github.com/lynnq-tan/anime-season-ml">Código no GitHub</a>
   </footer>

@@ -28,16 +28,15 @@ function Grafico({ titulo, dados, limite = 12 }) {
   const visiveis = dados.slice(0, limite);
   const max = Math.max(1, ...visiveis.map(d => d[1]));
   return html`
-    <section class="bg-white rounded-2xl border border-rosa/50 p-5 shadow-sm">
-      <h2 class="font-bold text-lg mb-4">${titulo}</h2>
-      <div class="space-y-2">
+    <section class="painel grafico">
+      <h2>${titulo}</h2>
+      <div class="barras">
         ${visiveis.map(([rotulo, valor]) => html`
-          <div class="flex items-center gap-3" title="${rotulo}: ${valor}">
-            <span class="w-40 shrink-0 text-sm truncate">${rotulo}</span>
-            <div class="flex-1 bg-rosaclaro rounded-full h-5 overflow-hidden">
-              <div class="barra bg-rosaforte h-5 rounded-full" style=${{ width: (valor / max * 100) + '%' }}></div>
+          <div class="linha-barra" title="${rotulo}: ${valor}">
+            <span class="rotulo-barra" title="${rotulo}">${rotulo}</span>
+            <div class="trilho"><div class="barra" style=${{ width: (valor / max * 100) + '%' }}></div>
             </div>
-            <span class="w-12 text-right font-mono text-sm">${valor}</span>
+            <span class="valor-barra">${valor}</span>
           </div>`)}
       </div>
     </section>`;
@@ -45,8 +44,8 @@ function Grafico({ titulo, dados, limite = 12 }) {
 
 function Tabela({ titulo, colunas, linhas }) {
   return html`
-    <section class="bg-white rounded-2xl border border-rosa/50 p-5 shadow-sm overflow-x-auto">
-      <h2 class="font-bold text-lg mb-4">${titulo}</h2>
+    <section class="painel tabela-painel">
+      <h2>${titulo}</h2><div class="rolagem-tabela">
       <table class="w-full text-sm">
         <thead><tr class="text-left border-b border-rosa/50">
           ${colunas.map(c => html`<th class="py-2 pr-4">${c}</th>`)}
@@ -56,7 +55,7 @@ function Tabela({ titulo, colunas, linhas }) {
             ${l.map((c, i) => html`<td class="py-2 pr-4 ${i > 0 ? 'font-mono' : ''}">${c}</td>`)}
           </tr>`)}
         </tbody>
-      </table>
+      </table></div>
     </section>`;
 }
 
@@ -91,13 +90,12 @@ function PaginaVisao({ snap, items }) {
     ['Duração média', fmt(media(items.map(i => i.duration_min).filter(x => x != null))) + ' min']
   ];
   return html`
-    <div class="grid grid-cols-2 md:grid-cols-3 gap-4 mb-5">
+    <div class="kpis">
       ${kpis.map(([r, v]) => html`
-        <div class="bg-white rounded-2xl border border-rosa/50 p-4 shadow-sm" title="${r}: ${v}">
-          <div class="text-sm">${r}</div><div class="text-2xl font-black text-rosaforte">${v}</div>
+        <div class="kpi" title="${r}: ${v}"><div class="kpi-rotulo">${r}</div><div class="kpi-valor">${v}</div>
         </div>`)}
     </div>
-    <main class="grid md:grid-cols-2 gap-5">
+    <main class="grade grade-3">
       <${Grafico} titulo="Por estúdio" dados=${contar(items, i => i.studios)} />
       <${Grafico} titulo="Por gênero" dados=${contar(items, i => i.genres)} />
       <${Grafico} titulo="Por formato (tamanho)" dados=${contar(items, i => i.format)} />
@@ -110,7 +108,7 @@ function PaginaVisao({ snap, items }) {
 function PaginaEstudios({ items }) {
   const linhas = agrupar(items, i => i.studios).slice(0, 30)
     .map(g => [g.nome, g.total, fmt(g.nota), Math.round(g.popularidade), fmt(g.episodios), fmt(g.duracao) + ' min', g.adultos]);
-  return html`<div class="space-y-5">
+  return html`<div class="grade grade-larga">
     <${Grafico} titulo="Estúdios com mais lançamentos" dados=${contar(items, i => i.studios)} limite=${20} />
     <${Tabela} titulo="Estúdios em detalhe" colunas=${['Estúdio', 'Títulos', 'Nota média', 'Popularidade média', 'Episódios médios', 'Duração média', 'Adultos']} linhas=${linhas} />
   </div>`;
@@ -119,7 +117,7 @@ function PaginaEstudios({ items }) {
 function PaginaGeneros({ items }) {
   const linhas = agrupar(items, i => i.genres)
     .map(g => [g.nome, g.total, fmt(g.nota), Math.round(g.popularidade), fmt(g.episodios), g.adultos]);
-  return html`<div class="space-y-5">
+  return html`<div class="grade grade-larga">
     <${Grafico} titulo="Gêneros da temporada" dados=${contar(items, i => i.genres)} limite=${20} />
     <${Tabela} titulo="Gêneros em detalhe" colunas=${['Gênero', 'Títulos', 'Nota média', 'Popularidade média', 'Episódios médios', 'Adultos']} linhas=${linhas} />
     <${Grafico} titulo="Por fonte" dados=${contar(items, i => i.source)} />
@@ -136,7 +134,7 @@ function PaginaTemporadas({ historico }) {
       contar(items, i => i.genres)[0]?.[0] || '-',
       contar(items, i => i.studios)[0]?.[0] || '-'];
   });
-  return html`<div class="space-y-5">
+  return html`<div class="grade grade-larga">
     <${Grafico} titulo="Lançamentos por temporada" dados=${historico.map(s => [`${s.season} ${s.season_year}`, s.count])} limite=${40} />
     <${Tabela} titulo="Temporadas coletadas" colunas=${['Temporada', 'Animes', 'Estúdios', 'Nota média', 'Adultos', 'Gênero líder', 'Estúdio líder']} linhas=${linhas} />
   </div>`;
@@ -152,8 +150,8 @@ function PaginaTitulos({ items }) {
     i.format || '-', i.episodes ?? '-', i.duration_min ? i.duration_min + ' min' : '-',
     i.average_score ?? '-', i.popularity ?? '-', i.is_adult ? 'adulto' : 'livre'
   ]);
-  return html`<div class="space-y-5">
-    <input class="w-full bg-white border border-rosa/60 rounded-full px-5 py-3 outline-none focus:border-rosaforte"
+  return html`<div class="pilha">
+    <input class="busca"
       placeholder="Buscar título..." value=${busca} onInput=${e => setBusca(e.target.value)} />
     <${Tabela} titulo=${`Títulos (${filtrados.length})`}
       colunas=${['Título', 'Estúdio', 'Gêneros', 'Formato', 'Episódios', 'Duração', 'Nota', 'Popularidade', 'Faixa']}
@@ -173,18 +171,17 @@ function PaginaAnalise({ historico }) {
   const contagens = historico.map(s => s.count);
   const mediaRecente = media(contagens.slice(-4));
   const tendencia = contagens.length > 1 ? contagens[contagens.length - 1] - contagens[0] : 0;
-  return html`<div class="space-y-5">
-    <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+  return html`<div class="pilha">
+    <div class="kpis kpis-4">
       ${[['Temporadas', historico.length],
          ['Média recente', fmt(mediaRecente, 0) + ' animes'],
          ['Tendência', (tendencia >= 0 ? '+' : '') + tendencia],
          ['Previsão simples', fmt(mediaRecente, 0) + ' animes']]
         .map(([r, v]) => html`
-        <div class="bg-white rounded-2xl border border-rosa/50 p-4 shadow-sm" title="${r}: ${v}">
-          <div class="text-sm">${r}</div><div class="text-2xl font-black text-rosaforte">${v}</div>
+        <div class="kpi" title="${r}: ${v}"><div class="kpi-rotulo">${r}</div><div class="kpi-valor">${v}</div>
         </div>`)}
     </div>
-    <main class="grid md:grid-cols-2 gap-5">
+    <main class="grade grade-3">
       <${Grafico} titulo="Lançamentos por temporada" dados=${serie(items => items.length)} limite=${40} />
       <${Grafico} titulo="Nota média por temporada" dados=${serie(items => Math.round(media(items.map(i => i.average_score).filter(x => x != null))))} limite=${40} />
       <${Grafico} titulo="Adultos por temporada" dados=${serie(items => items.filter(i => i.is_adult).length)} limite=${40} />
@@ -344,8 +341,8 @@ function recomendarPorRelacoes(historico, corpus, relacoes, limite = 12) {
 
 function ListaRecomendacoes({ titulo, recomendados }) {
   return html`
-    <section class="bg-white rounded-2xl border border-rosa/50 p-5 shadow-sm">
-      <h2 class="font-bold text-lg mb-4">${titulo}</h2>
+    <section class="painel">
+      <h2>${titulo}</h2>
       ${recomendados.length === 0
         ? html`<p class="text-sm">Marque favoritos ou assistidos para o modelo cruzar seus gostos.</p>`
         : html`<ol class="space-y-3">
@@ -406,11 +403,11 @@ function PaginaRecomendacao({ items, corpus, relacoes }) {
     ? [...candidatos].sort((a, b) => (b.average_score || 0) - (a.average_score || 0)).slice(0, 12)
         .map(c => [c, null, [['popular bem avaliado', 0]]])
     : recomendarPorRelacoes(historico, candidatos, relacoes, 12);
-  return html`<div class="space-y-5">
-    <section class="bg-white rounded-2xl border border-rosa/50 p-5 shadow-sm">
-      <h2 class="font-bold text-lg mb-1">Marque seus favoritos do corpus</h2>
+  return html`<div class="grade grade-recomendacao">
+    <section class="painel">
+      <h2>Marque seus favoritos do corpus</h2>
       <p class="text-sm mb-4">${usuario ? 'Logado: favoritos e assistidos salvos entram no cruzamento. ' : 'Sem login os favoritos vivem só nesta página. '}Modelo TF-IDF com cosseno relaciona cada anime por gênero, tema, estúdio, formato, fonte, época e franquia.</p>
-      <input class="w-full bg-white border border-rosa/60 rounded-full px-5 py-3 mb-4 outline-none focus:border-rosaforte"
+      <input class="busca"
         placeholder="Buscar no corpus..." value=${busca} onInput=${e => setBusca(e.target.value)} />
       <div class="flex flex-wrap gap-2">
         ${populares.map(i => html`
@@ -524,14 +521,24 @@ function PaginaPerfil({ corpus, relacoes }) {
   };
 
   if (!configurado) return html`
-    <section class="bg-white rounded-2xl border border-rosa/50 p-5 shadow-sm">
-      <h2 class="font-bold text-lg mb-2">Perfil de usuário</h2>
+    <section class="painel">
+      <h2>Perfil de usuário</h2>
       <p class="text-sm">Supabase não configurado neste ambiente.</p>
     </section>`;
 
   if (!usuario) return html`
-    <section class="bg-white rounded-2xl border border-rosa/50 p-5 shadow-sm max-w-md">
-      <h2 class="font-bold text-lg mb-4">Perfil de usuário</h2>
+    <div class="grade grade-login">
+    <section class="painel destaque-login">
+      <h2>Seu mapa de gostos</h2>
+      <p class="text-sm">Favoritos e assistidos viram cruzamentos de gênero, tema, estúdio, época e relações entre animes.</p>
+      <ul class="mini-lista">
+        <li>Corpus completo para buscar e marcar.</li>
+        <li>Recomendações pelo mapa TF-IDF.</li>
+        <li>Listas separadas por conta.</li>
+      </ul>
+    </section>
+    <section class="painel">
+      <h2>Perfil de usuário</h2>
       <label class="block text-sm mb-1">E-mail</label>
       <input class="w-full border border-rosa/60 rounded-xl px-3 py-2 mb-3" type="email" value=${email}
         onInput=${e => setEmail(e.target.value)} />
@@ -554,7 +561,8 @@ function PaginaPerfil({ corpus, relacoes }) {
         </div>
       </div>
       ${mensagem && html`<p class="text-sm mt-4 text-rosaforte">${mensagem}</p>`}
-    </section>`;
+    </section>
+    </div>`;
 
   const historico = historicoDoUsuario(corpus, favoritos, assistidos);
   const idsHistorico = new Set(historico.map(item => item.id));
@@ -591,11 +599,11 @@ function PaginaPerfil({ corpus, relacoes }) {
     ['Animes no corpus', corpus.length]
   ];
 
-  return html`<div class="space-y-5">
-    <section class="bg-white rounded-2xl border border-rosa/50 p-5 shadow-sm">
+  return html`<div class="pilha">
+    <section class="painel cabecalho-perfil">
       <div class="flex flex-wrap items-center justify-between gap-3">
         <div>
-          <h2 class="font-bold text-lg">Seu mapa de gostos</h2>
+          <h2>Seu mapa de gostos</h2>
           <p class="text-sm">Logado como <span class="font-semibold">${usuario.email || 'visitante anonimo'}</span>. Cruzamento calculado no navegador a partir das suas listas.</p>
         </div>
         <button onClick=${sair} class="px-4 py-2 rounded-full bg-rosaforte text-white">Sair</button>
@@ -603,17 +611,16 @@ function PaginaPerfil({ corpus, relacoes }) {
       ${mensagem && html`<p class="text-sm mt-3 text-rosaforte">${mensagem}</p>`}
     </section>
 
-    <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+    <div class="kpis">
       ${kpis.map(([r, v]) => html`
-        <div class="bg-white rounded-2xl border border-rosa/50 p-4 shadow-sm" title="${r}: ${v}">
-          <div class="text-sm">${r}</div><div class="text-2xl font-black text-rosaforte">${v}</div>
+        <div class="kpi" title="${r}: ${v}"><div class="kpi-rotulo">${r}</div><div class="kpi-valor">${v}</div>
         </div>`)}
     </div>
 
-    <section class="bg-white rounded-2xl border border-rosa/50 p-5 shadow-sm">
-      <h2 class="font-bold text-lg mb-1">Adicionar ao seu mapa</h2>
+    <section class="painel">
+      <h2>Adicionar ao seu mapa</h2>
       <p class="text-sm mb-4">Busque no corpus e marque favorito ou assistido.</p>
-      <input class="w-full bg-white border border-rosa/60 rounded-full px-5 py-3 outline-none focus:border-rosaforte"
+      <input class="busca"
         placeholder="Buscar título..." value=${busca} onInput=${e => setBusca(e.target.value)} />
       <div class="space-y-2 mt-4">
         ${resultadosBusca.map(item => html`
@@ -631,12 +638,12 @@ function PaginaPerfil({ corpus, relacoes }) {
     </section>
 
     ${historico.length === 0
-      ? html`<section class="bg-white rounded-2xl border border-rosa/50 p-5 shadow-sm">
-          <h2 class="font-bold text-lg mb-2">Mapa ainda vazio</h2>
+      ? html`<section class="painel">
+          <h2>Mapa ainda vazio</h2>
           <p class="text-sm">Marque alguns favoritos ou assistidos para ver gêneros, temas, estúdios, época e relações cruzadas.</p>
         </section>`
-      : html`<div class="space-y-5">
-        <main class="grid md:grid-cols-2 gap-5">
+      : html`<div class="pilha">
+        <main class="grade grade-3">
           <${GraficoGosto} titulo="Gêneros que mais pesam" linhas=${cruzamento(historico, i => i.genres)} />
           <${GraficoGosto} titulo="Temas que mais pesam" linhas=${cruzamento(historico, i => (i.tags || []).map(nomeTag))} />
           <${GraficoGosto} titulo="Estúdios que mais pesam" linhas=${cruzamento(historico, i => i.studios)} />
@@ -648,6 +655,7 @@ function PaginaPerfil({ corpus, relacoes }) {
           ])} />
         </main>
 
+        <div class="grade grade-3">
         <${TabelaCruzada} titulo="Cruzamento gênero x formato" historico=${historico}
           linha=${i => i.genres} coluna=${i => i.format} />
         <${TabelaCruzada} titulo="Cruzamento estúdio x gênero" historico=${historico}
@@ -655,15 +663,16 @@ function PaginaPerfil({ corpus, relacoes }) {
         <${TabelaCruzada} titulo="Cruzamento época x fonte" historico=${historico}
           linha=${i => i.season_year ? `${Math.floor(i.season_year / 3) * 3}-${Math.floor(i.season_year / 3) * 3 + 2}` : null}
           coluna=${i => i.source} />
-
+        </div>
+        <div class="grade grade-2">
         <${Tabela} titulo="Relações mais fortes dentro das suas listas"
           colunas=${['Anime', 'Relacionado', 'Similaridade', 'Motivos']}
           linhas=${relacoesInternas.slice(0, 20)} />
 
         <${ListaRecomendacoes} titulo="Próximos pelo mapa de relações" recomendados=${recomendados} />
-
-        <section class="bg-white rounded-2xl border border-rosa/50 p-5 shadow-sm overflow-x-auto">
-          <h2 class="font-bold text-lg mb-4">Suas listas no corpus</h2>
+        </div>
+        <section class="painel tabela-painel">
+          <h2>Suas listas no corpus</h2>
           <table class="w-full text-sm">
             <thead><tr class="text-left border-b border-rosa/50">
               <th class="py-2 pr-4">Anime</th><th class="py-2 pr-4">Ano</th>
@@ -730,8 +739,8 @@ function PaginaChat() {
     if (error) setAviso(error.message); else setTexto('');
   };
   return html`
-    <section class="bg-white rounded-2xl border border-rosa/50 p-5 shadow-sm">
-      <h2 class="font-bold text-lg mb-1">Chat global</h2>
+    <section class="painel">
+      <h2>Chat global</h2>
       <p class="text-sm mb-4">Todo mundo lê, quem está logado fala, inclusive visitante anônimo. Mensagem nova aparece na hora, via Realtime, doki doki.</p>
       <div class="space-y-2 max-h-96 overflow-y-auto pr-2 mb-4">
         ${mensagens.length === 0 && html`<p class="text-sm">Silêncio por enquanto, fuwa fuwa. Seja a primeira voz.</p>`}
@@ -771,28 +780,30 @@ function App() {
       } catch (e) { setErro(String(e)); }
     })();
   }, []);
-  if (erro) return html`<div class="bg-white rounded-2xl border border-rosa/50 p-6 shadow-sm">
+  if (erro) return html`<div class="painel">
     <p class="font-bold text-rosaforte">Nao consegui carregar os dados, Mateus-san ToT</p>
     <p class="text-sm mt-2">${erro}</p>
     <button class="mt-4 px-4 py-2 rounded-full bg-rosaforte text-white" onClick=${() => location.reload()}>Tentar de novo</button>
   </div>`;
-  if (!historico) return html`<div class="space-y-4" aria-busy="true">
+  if (!historico) return html`<div class="pilha" aria-busy="true">
     <p class="font-bold">Carregando, pyon pyon...</p>
-    ${[1,2,3].map(() => html`<div class="h-28 rounded-2xl bg-rosaclaro animate-pulse"></div>`)}
+    ${[1,2,3].map(() => html`<div class="esqueleto"></div>`)}
   </div>`;
   const snap = historico[historico.length - 1];
   const items = snap.items;
   const corpus = relacoes?.items?.length ? relacoes.items : historico.flatMap(s => s.items);
   return html`
-    <header class="mb-6">
-      <h1 class="text-3xl font-black">anime-season-ml <span class="text-rosaforte">(♡ω♡)</span></h1>
-      <p class="mt-1 text-sm">Lançamentos de anime por estúdio, gênero, faixa etária, tamanho e temporada.</p>
-      <p class="mt-2 font-mono text-sm bg-rosaclaro inline-block px-3 py-1 rounded-full">
-        ${snap.season} ${snap.season_year} · ${snap.count} animes · corpus ${relacoes?.corpus?.primeira_temporada || ''} a ${relacoes?.corpus?.ultima_temporada || ''} · ${historico.length} temporadas · ${corpus.length} no corpus
+    <header class="topo">
+      <div class="marca">
+        <h1>anime-season-ml <span>(♡ω♡)</span></h1>
+        <p>Lançamentos por estúdio, gênero, faixa etária, tamanho e temporada.</p>
+      </div>
+      <p class="selo-corpus" title="Temporada atual e tamanho do corpus">
+        ${snap.season} ${snap.season_year} · ${snap.count} animes · ${relacoes?.corpus?.primeira_temporada || ''} a ${relacoes?.corpus?.ultima_temporada || ''} · ${historico.length} temporadas · ${corpus.length} no corpus
       </p>
-      <nav class="flex flex-wrap gap-2 mt-4">
+      <nav class="navegacao" aria-label="Páginas">
         ${PAGINAS.map(([id, rotulo, arquivo]) => html`
-          <a href="${arquivo}" class="px-4 py-2 rounded-full border ${pagina === id ? 'bg-rosaforte text-white border-rosaforte' : 'bg-white border-rosa/60'}">${rotulo}</a>`)}
+          <a href="${arquivo}" class="botao-nav ${pagina === id ? 'ativo' : ''}" aria-current=${pagina === id ? 'page' : null}>${rotulo}</a>`)}
       </nav>
     </header>
     ${pagina === 'visao' && html`<${PaginaVisao} snap=${snap} items=${items} />`}
@@ -804,7 +815,7 @@ function App() {
     ${pagina === 'recomendacao' && html`<${PaginaRecomendacao} items=${items} corpus=${corpus} relacoes=${relacoes} />`}
     ${pagina === 'perfil' && html`<${PaginaPerfil} corpus=${corpus} relacoes=${relacoes} />`}
     ${pagina === 'chat' && html`<${PaginaChat} />`}
-    <footer class="mt-10 pt-5 border-t border-rosa/50 text-sm flex flex-wrap gap-2 justify-between">
+    <footer class="rodape">
       <span>Lynnq-tan com Mateus, doki doki.</span>
       <span>Dados da AniList · coleta e análise semanais via CI · motor em Rust</span>
       <span class="flex gap-3">
