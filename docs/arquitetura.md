@@ -146,3 +146,21 @@ classDiagram
 - CI/CD desde o primeiro passo: testes Python, sintaxe JavaScript e
   Rust em todo push; coleta, análise, relações e previsão semanais
   commitadas pelo próprio pipeline; interface no GitHub Pages.
+
+## Mapa das páginas
+
+A navegação agrupa as páginas por intenção: Explorar (Início, Catálogo,
+Temporadas), Padrões (Estúdios, Gêneros e temas, Tendências), Descobrir
+(Relações, Para você) e Você (Meu perfil, Comunidade). Privacidade e
+Exclusão de dados ficam no rodapé.
+
+Cada página abre com objetivo curto, KPIs, filtros quando há recorte,
+gráficos com unidade e número visível, tabelas e ações nessa ordem.
+Estúdios e Gêneros e temas alternam entre corpus completo e temporada mais
+recente. Catálogo e Relações trabalham sempre no corpus completo.
+
+Compatibilidade de URLs: `titulos.html`, `analise.html`,
+`recomendacao.html` e `chat.html` são redirecionamentos para os nomes
+novos, preservando busca e âncora. `perfil.html`, `privacidade.html` e
+`exclusao-de-dados.html` não mudaram de endereço, para não quebrar retorno
+de login social nem o cadastro dos aplicativos OAuth.

@@ -67,3 +67,25 @@ ol li{border-radius:12px;padding:4px 6px}ol li:hover{background:rgba(255,255,255
 .rotulo-barra{width:7.6rem;font-size:.8rem;line-height:1.1}
 .linha-barra{gap:7px}
 .trilho{height:13px}
+.grupo-nav{display:inline-flex;align-items:center;flex-wrap:wrap;gap:6px;padding-right:10px;margin-right:2px;border-right:1px solid rgba(217,61,115,.25)}
+.grupo-nav:last-child{border-right:none;padding-right:0}
+.rotulo-grupo{font-size:.68rem;font-weight:900;text-transform:uppercase;letter-spacing:.07em;color:#9c4a6d}
+.cabecalho-pagina{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px}
+.cabecalho-pagina h2{font-size:1.18rem;margin:0}
+.cabecalho-pagina p{color:var(--tinta-suave);margin:0}
+.unidade-grafico{font-size:.74rem;color:var(--tinta-suave);margin:-.3rem 0 .45rem}
+.nota-secao{font-size:.8rem;color:var(--tinta-suave);margin-top:.55rem}
+.atalhos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:8px}
+.atalho{display:block;text-decoration:none;color:var(--tinta);border-radius:16px;padding:10px 12px;border:1px solid rgba(255,255,255,.9);background:linear-gradient(180deg,rgba(255,255,255,.9),rgba(255,255,255,.35) 48%,rgba(247,168,196,.22)),linear-gradient(180deg,#fff5f9,#fde0ec);box-shadow:inset 0 1px 0 #fff,inset 0 -7px 11px rgba(217,61,115,.13),0 4px 10px rgba(185,44,94,.15);transition:transform .12s ease,filter .18s ease}
+.atalho:hover{transform:translateY(-1px);filter:brightness(1.04)}
+.atalho-nome{display:block;font-weight:900;color:var(--rosa-fundo)}
+.atalho-texto{display:block;font-size:.83rem;color:var(--tinta-suave)}
+.filtros{display:flex;flex-wrap:wrap;gap:10px;align-items:end}
+.campo{display:grid;gap:4px;font-size:.8rem}
+.campo-largo{flex:1 1 260px}
+.campo select{border-radius:999px;padding:8px 14px}
+.escopo{display:flex;flex-wrap:wrap;gap:8px}
+.botao-titulo{background:none;border:none;box-shadow:none;padding:0;border-radius:6px;color:var(--tinta);font-weight:800;text-align:left}
+.botao-titulo::after{display:none}
+.botao-titulo:hover{filter:none;transform:none;box-shadow:none;color:var(--rosa-fundo);text-decoration:underline}
+@media (max-width:640px){.grupo-nav{border-right:none;padding-right:0}.rotulo-grupo{width:100%}}

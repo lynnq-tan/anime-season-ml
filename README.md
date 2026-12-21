@@ -13,9 +13,31 @@ Interface ao vivo: https://lynnq-tan.github.io/anime-season-ml/
 - `src/relations.py`: modelo de relações entre animes com vetores TF-IDF ponderados por campo, similaridade cosseno e vizinhos top-10. Gera `data/relacoes.json`, com corpus deduplicado, motivos de cada relação, cobertura e validação por recall de relações diretas da AniList sem usar franquia como atributo.
 - `engine/`: motor de inferência em Rust sem dependências. Holt amortecido ETS(A,Ad,N) misturado ao sazonal ingênuo, previsão da próxima temporada com intervalos de 80% e 95% em `data/previsao.json`.
 - `src/recommend.py`: recomendação por favoritos e assistidos. Perfil de gosto com pesos por gênero, tema, estúdio, formato e fonte, agregação dos vizinhos do modelo de relações, ranking com explicação e cold start com os populares bem avaliados.
-- Páginas HTML separadas em Preact e Tailwind via CDN, paleta rosinha, vidro fosco, botões molhados com reflexo e grades densas: Visão geral, Estúdios, Gêneros, Temporadas, Títulos, Análise, Recomendação, Perfil e Chat global. O Perfil cruza favoritos e assistidos por gênero, tema, estúdio, formato, fonte, época, duração e tamanho, mostra relações internas e recomenda pelo mapa TF-IDF. Número visível e tooltip em todos os gráficos.
+- Páginas HTML separadas em Preact e Tailwind via CDN, paleta rosinha, vidro fosco, botões molhados com reflexo e grades densas, agrupadas por intenção na navegação. Número visível, unidade e tooltip em todos os gráficos.
 - `.github/workflows/ci.yml`: CI/CD desde o primeiro passo. Testes Python, sintaxe da interface e Rust em todo push; coleta, análise, relações e previsão semanais commitadas pelo pipeline; backfill manual retomável por anos ou ano inicial; interface no GitHub Pages.
 - `docs/arquitetura.md`: documentação com UML em Mermaid (componentes, sequência semanal e modelo de dados).
+
+## Mapa das páginas
+
+| Grupo | Página | Arquivo | Para quê |
+|---|---|---|---|
+| Explorar | Início | `index.html` | Panorama do corpus e da temporada atual, com atalhos |
+| Explorar | Catálogo | `catalogo.html` | Busca e filtros em todos os animes do corpus |
+| Explorar | Temporadas | `temporadas.html` | Todas as temporadas coletadas em gráfico e tabela |
+| Padrões | Estúdios | `estudios.html` | Volume, nota e tamanho por estúdio, corpus ou temporada atual |
+| Padrões | Gêneros e temas | `generos.html` | Gêneros, temas sem spoiler e fontes de adaptação |
+| Padrões | Tendências | `tendencias.html` | Séries por ano, gêneros por década e previsão em Rust |
+| Descobrir | Relações | `relacoes.html` | Vizinhos TF-IDF de cada anime, motivos e métricas do modelo |
+| Descobrir | Para você | `para-voce.html` | Recomendações a partir dos favoritos marcados |
+| Você | Meu perfil | `perfil.html` | Listas, cruzamento de gostos, relações internas e próximos |
+| Você | Comunidade | `comunidade.html` | Conversa aberta com leitura pública e escrita logada |
+| Legal | Privacidade | `privacidade.html` | Política de privacidade do site e dos logins |
+| Legal | Exclusão de dados | `exclusao-de-dados.html` | Como pedir exclusão dos dados da conta |
+
+URLs antigas continuam valendo por redirecionamento: `titulos.html` vai para
+o Catálogo, `analise.html` para Tendências, `recomendacao.html` para Para
+você e `chat.html` para Comunidade. `perfil.html` mantém o endereço porque é
+o retorno dos logins sociais.
 
 ## Uso
 
