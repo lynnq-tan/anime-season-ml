@@ -10,7 +10,9 @@
       "genero_lider": "Comedy",
       "genero_lider_total": 58,
       "estudio_lider": "MAPPA",
-      "estudio_lider_total": 3
+      "estudio_lider_total": 3,
+      "com_tags": 0,
+      "com_relacoes": 0
     },
     {
       "season": "SUMMER",
@@ -22,7 +24,9 @@
       "genero_lider": "Comedy",
       "genero_lider_total": 62,
       "estudio_lider": "CloverWorks",
-      "estudio_lider_total": 4
+      "estudio_lider_total": 4,
+      "com_tags": 0,
+      "com_relacoes": 0
     },
     {
       "season": "FALL",
@@ -34,7 +38,9 @@
       "genero_lider": "Action",
       "genero_lider_total": 60,
       "estudio_lider": "MAPPA",
-      "estudio_lider_total": 5
+      "estudio_lider_total": 5,
+      "com_tags": 0,
+      "com_relacoes": 0
     },
     {
       "season": "WINTER",
@@ -46,7 +52,9 @@
       "genero_lider": "Fantasy",
       "genero_lider_total": 58,
       "estudio_lider": "Studio DEEN",
-      "estudio_lider_total": 3
+      "estudio_lider_total": 3,
+      "com_tags": 0,
+      "com_relacoes": 0
     },
     {
       "season": "SPRING",
@@ -58,7 +66,9 @@
       "genero_lider": "Comedy",
       "genero_lider_total": 51,
       "estudio_lider": "TMS Entertainment",
-      "estudio_lider_total": 7
+      "estudio_lider_total": 7,
+      "com_tags": 0,
+      "com_relacoes": 0
     },
     {
       "season": "SUMMER",
@@ -70,7 +80,9 @@
       "genero_lider": "Fantasy",
       "genero_lider_total": 68,
       "estudio_lider": "Studio DEEN",
-      "estudio_lider_total": 4
+      "estudio_lider_total": 4,
+      "com_tags": 0,
+      "com_relacoes": 0
     },
     {
       "season": "FALL",
@@ -82,7 +94,9 @@
       "genero_lider": "Action",
       "genero_lider_total": 54,
       "estudio_lider": "J.C.STAFF",
-      "estudio_lider_total": 4
+      "estudio_lider_total": 4,
+      "com_tags": 0,
+      "com_relacoes": 0
     },
     {
       "season": "WINTER",
@@ -94,7 +108,9 @@
       "genero_lider": "Action",
       "genero_lider_total": 41,
       "estudio_lider": "J.C.STAFF",
-      "estudio_lider_total": 5
+      "estudio_lider_total": 5,
+      "com_tags": 0,
+      "com_relacoes": 0
     }
   ],
   "previsao_simples_proxima_temporada": 134,

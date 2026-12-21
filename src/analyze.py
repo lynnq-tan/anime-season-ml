@@ -10,6 +10,7 @@ Sem dependencias alem da biblioteca padrao.
 import collections
 import json
 import pathlib
+import re
 import statistics
 import sys
 
@@ -45,13 +46,15 @@ def resumir(snapshot):
         "genero_lider_total": genero_total,
         "estudio_lider": estudio,
         "estudio_lider_total": estudio_total,
+        "com_tags": sum(1 for i in items if i.get("tags")),
+        "com_relacoes": sum(1 for i in items if i.get("relations")),
     }
 
 
 def carregar(data_dir):
     snapshots = []
     for path in sorted(pathlib.Path(data_dir).glob("*.json")):
-        if path.name == "analise.json" or path.name[0].isdigit():
+        if not re.fullmatch(r"(winter|spring|summer|fall)-\d{4}\.json", path.name):
             continue
         snapshots.append(json.loads(path.read_text(encoding="utf-8")))
     snapshots.sort(key=lambda s: (s["season_year"], ORDEM[s["season"]]))

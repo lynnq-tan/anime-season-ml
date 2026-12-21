@@ -14,8 +14,12 @@ flowchart LR
     Analise --> AnaliseJson[(data/analise.json)]
     AnaliseJson --> Motor[engine/ Rust<br/>Holt amortecido + sazonal]
     Motor --> Previsao[(data/previsao.json)]
-    Snapshots --> Interface[index.html<br/>Preact + Tailwind via CDN]
-    Recomendacao[src/recommend.py<br/>perfil de gosto] -. mesma regra .-> Interface
+    Snapshots --> Relacoes[src/relations.py<br/>TF-IDF + cosseno top-k]
+    Relacoes --> RelacoesJson[(data/relacoes.json<br/>corpus + vizinhos + métricas)]
+    RelacoesJson --> Interface[páginas HTML<br/>Preact + Tailwind via CDN]
+    Snapshots --> Interface
+    Recomendacao[src/recommend.py<br/>perfil + vizinhos] -. mesma regra .-> Interface
+    Supabase[(Supabase Auth + RLS<br/>favoritos e assistidos)] --> Interface
     CI[GitHub Actions] --> Coletor
     CI --> Analise
     CI --> Motor
@@ -32,12 +36,13 @@ sequenceDiagram
     participant Analise as analyze.py
     participant Motor as engine (Rust)
     participant Repo as repositório
-    Cron->>Coletor: collect.py --backfill 7
+    Cron->>Coletor: collect.py temporada atual ou backfill retomável
     Coletor->>AniList: GraphQL paginado, retry em 429
     AniList-->>Coletor: temporadas e metadados
     Coletor->>Repo: data/<temporada>-<ano>.json
     Cron->>Analise: analyze.py
     Analise->>Repo: data/analise.json
+    Cron->>Repo: relations.py gera data/relacoes.json
     Cron->>Motor: cargo run -- data/analise.json
     Motor->>Repo: data/previsao.json
     Cron->>Repo: commit da coleta semanal
@@ -62,6 +67,8 @@ classDiagram
         +int episodes
         +int duration
         +String[] genres
+        +Tag[] tags
+        +Relacao[] relations
         +bool is_adult
         +float average_score
         +int popularity
@@ -89,15 +96,24 @@ classDiagram
     }
     class PerfilGosto {
         +Map generos
+        +Map temas
         +Map estudios
         +Map formatos
         +Map fontes
         +recomendar(historico, candidatos)
+        +recomendar_por_relacoes(historico, vizinhos, candidatos)
+    }
+    class ModeloRelacoes {
+        +Map pesos_campos
+        +vetorizar(items)
+        +vizinhos(items, vetores, limite)
+        +validar(items, limite)
     }
     Snapshot "1" o-- "n" Anime
     Snapshot --> ResumoTemporada : analyze.py
     ResumoTemporada --> Previsao : engine Rust
     Anime --> PerfilGosto : favoritos e assistidos
+    Anime --> ModeloRelacoes : atributos TF-IDF
 ```
 
 ## Decisões
@@ -108,15 +124,25 @@ classDiagram
   busca em grade de alpha, beta e phi minimizando o RMSE um passo à
   frente, misturado ao sazonal ingênuo de período 4. Intervalos de
   80% e 95% a partir do desvio dos resíduos.
-- Recomendação por conteúdo: favorito pesa 2, assistido com nota
-  pesa conforme a nota centrada, assistido sem nota pesa 0,3.
-  Pesos por gênero, estúdio, formato e fonte; candidato pontua pela
-  soma dos pesos que carrega, com explicação dos fatores. Cold
-  start devolve os populares bem avaliados. DL com embeddings fica
-  para quando houver volume de listas de usuários para treinar.
-- Interface em um único `index.html`, Preact e Tailwind via CDN,
+- Corpus histórico: backfill de winter-2018 até winter-2027, com
+  retomada por snapshot existente e espera entre páginas para
+  respeitar o limite da AniList. Se a coleta cair no meio, o workflow
+  commita os snapshots parciais e falha de forma explícita.
+- Relações entre animes: vetores esparsos TF-IDF ponderados por
+  gênero, tag temática, estúdio, formato, fonte, país, faixa,
+  franquia, época, duração, tamanho, nota e popularidade.
+  Similaridade cosseno gera vizinhos top-12 com motivos. A validação
+  mede recall de relações diretas da AniList sem usar o atributo de
+  franquia, como controle de sanidade e não como prova de gosto.
+- Recomendação: favorito pesa 2, assistido com nota pesa conforme a
+  nota centrada, assistido sem nota pesa 0,3. O Perfil cruza as
+  listas do usuário e agrega os vizinhos TF-IDF dos títulos dele,
+  com explicação por título próximo e atributos compartilhados.
+  Cold start devolve os populares bem avaliados. DL com embeddings
+  fica para quando houver volume de listas de usuários.
+- Interface em páginas HTML separadas, Preact e Tailwind via CDN,
   paleta rosinha da Lynnq-tan, número visível e tooltip em todos os
   gráficos, como manda a regra da casa.
-- CI/CD desde o primeiro passo: testes Python e Rust em todo push,
-  coleta, análise e previsão semanais commitadas pelo próprio
-  pipeline, interface publicada no GitHub Pages.
+- CI/CD desde o primeiro passo: testes Python, sintaxe JavaScript e
+  Rust em todo push; coleta, análise, relações e previsão semanais
+  commitadas pelo próprio pipeline; interface no GitHub Pages.

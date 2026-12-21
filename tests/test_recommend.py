@@ -36,3 +36,21 @@ def test_cold_start_popular():
     ]
     resultado = recomendar([], candidatos)
     assert resultado[0]["anime"]["id"] == 2
+
+
+def test_recomenda_por_vizinhos_do_modelo():
+    from recommend import recomendar_por_relacoes
+
+    historico = [{"id": 1, "title_romaji": "Robo Um", "favorito": True}]
+    candidatos = [
+        {"id": 1, "title_romaji": "Robo Um"},
+        {"id": 2, "title_romaji": "Robo Dois"},
+        {"id": 3, "title_romaji": "Doce Escolar"},
+    ]
+    vizinhos = {"1": [
+        {"id": 2, "pontos": 0.9, "porque": ["tema Mecha"]},
+        {"id": 3, "pontos": 0.1, "porque": ["formato TV"]},
+    ]}
+    resultado = recomendar_por_relacoes(historico, vizinhos, candidatos)
+    assert resultado[0]["anime"]["id"] == 2
+    assert resultado[0]["porque"][0][0] == "perto de Robo Um"

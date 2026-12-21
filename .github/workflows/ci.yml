@@ -7,6 +7,22 @@ on:
     # Coleta semanal: segunda-feira 09:00 UTC
     - cron: "0 9 * * 1"
   workflow_dispatch:
+    inputs:
+      backfill_years:
+        description: "Anos adicionais para coletar antes da temporada final"
+        required: false
+        default: "0"
+        type: string
+      from_year:
+        description: "Ano inicial explícito do backfill, vazio para não usar"
+        required: false
+        default: ""
+        type: string
+      skip_existing:
+        description: "Pular temporadas já gravadas para retomar"
+        required: false
+        default: true
+        type: boolean
 
 permissions:
   contents: write
@@ -23,29 +39,64 @@ jobs:
         run: pip install pytest
       - name: Rodar testes
         run: python -m pytest tests/ -q
-      - name: Compilar coletor
-        run: python -m py_compile src/collect.py src/analyze.py src/recommend.py
+      - name: Compilar módulos Python
+        run: python -m py_compile src/collect.py src/analyze.py src/recommend.py src/relations.py
+      - name: Conferir sintaxe da interface
+        run: node --check assets/app.js
       - name: Testar motor em Rust
         run: cargo test --manifest-path engine/Cargo.toml
 
   collect:
-    # So na coleta semanal ou manual, depois dos testes passarem
     if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
     needs: test
     runs-on: ubuntu-latest
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Coletar temporada atual da AniList
-        run: python src/collect.py --backfill 7 && python src/analyze.py
-      - name: Prever proxima temporada com o motor em Rust
+      - name: Coletar AniList com retomada
+        id: collect
+        continue-on-error: true
+        env:
+          BACKFILL_YEARS: ${{ inputs.backfill_years || '0' }}
+          FROM_YEAR: ${{ inputs.from_year || '' }}
+          SKIP_EXISTING: ${{ inputs.skip_existing }}
+        run: |
+          set -e
+          args=(--delay 2.1)
+          if [ -n "$FROM_YEAR" ]; then
+            args+=(--from-season WINTER --from-year "$FROM_YEAR" --season WINTER --year 2027)
+          elif [ "$BACKFILL_YEARS" != "0" ]; then
+            args+=(--backfill-years "$BACKFILL_YEARS")
+          fi
+          if [ "$SKIP_EXISTING" = "true" ]; then
+            args+=(--skip-existing)
+          fi
+          python src/collect.py "${args[@]}"
+      - name: Analisar corpus e treinar relações
+        if: always()
+        run: |
+          python src/analyze.py
+          python src/relations.py data 12
+      - name: Prever próxima temporada com o motor em Rust
+        if: always()
         run: cargo run --release --manifest-path engine/Cargo.toml -- data/analise.json data/previsao.json
-      - name: Commitar snapshot semanal
+      - name: Commitar corpus e artefatos
+        if: always()
         run: |
           git config user.name "lynnq-tan"
           git config user.email "lynnq-tan@users.noreply.github.com"
           git add data/
-          git diff --cached --quiet || git commit -m "coleta semanal de animes"
-          git push
+          if git diff --cached --quiet; then
+            echo "Sem mudanças de dados para commitar"
+          else
+            git commit -m "coleta AniList e modelo de relações"
+            git push
+          fi
+      - name: Falhar se a coleta ficou incompleta
+        if: steps.collect.outcome == 'failure'
+        run: |
+          echo "Coleta incompleta. Snapshots parciais foram commitados para retomada."
+          exit 1

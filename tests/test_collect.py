@@ -39,3 +39,51 @@ def test_normalize():
     assert item["genres"] == ["Action", "Sci-Fi"]
     assert item["is_adult"] is False
     assert item["duration_min"] == 24
+
+
+def test_normalize_tags_sem_spoiler_e_relacoes():
+    from collect import normalize as normalizar
+
+    media = {
+        "id": 10,
+        "title": {"romaji": "Teste"},
+        "season": "WINTER",
+        "seasonYear": 2018,
+        "format": "TV",
+        "episodes": 12,
+        "duration": 24,
+        "genres": ["Action"],
+        "tags": [
+            {"name": "Mecha", "rank": 90, "category": "Theme", "isMediaSpoiler": False},
+            {"name": "Segredo", "rank": 99, "category": "Theme", "isMediaSpoiler": True},
+        ],
+        "relations": {"edges": [
+            {"relationType": "SEQUEL", "node": {
+                "id": 11, "title": {"romaji": "Teste 2"}, "type": "ANIME",
+                "format": "TV", "season": "SPRING", "seasonYear": 2018,
+            }},
+            {"relationType": "ADAPTATION", "node": {
+                "id": 12, "title": {"romaji": "Manga"}, "type": "MANGA",
+            }},
+        ]},
+        "isAdult": False,
+        "averageScore": 80,
+        "popularity": 1000,
+        "status": "FINISHED",
+        "startDate": {"year": 2018, "month": 1, "day": 1},
+        "studios": {"nodes": [{"name": "Estudio"}]},
+        "source": "MANGA",
+        "countryOfOrigin": "JP",
+    }
+    item = normalizar(media)
+    assert [tag["name"] for tag in item["tags"]] == ["Mecha"]
+    assert [relacao["id"] for relacao in item["relations"]] == [11]
+
+
+def test_intervalo_de_sete_anos_tem_37_temporadas():
+    from collect import season_range
+
+    temporadas = season_range(("WINTER", 2018), ("WINTER", 2027))
+    assert len(temporadas) == 37
+    assert temporadas[0] == ("WINTER", 2018)
+    assert temporadas[-1] == ("WINTER", 2027)

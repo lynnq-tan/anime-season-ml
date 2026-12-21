@@ -137,7 +137,7 @@ function PaginaTemporadas({ historico }) {
       contar(items, i => i.studios)[0]?.[0] || '-'];
   });
   return html`<div class="space-y-5">
-    <${Grafico} titulo="Lançamentos por temporada" dados=${historico.map(s => [`${s.season} ${s.season_year}`, s.count])} limite=${20} />
+    <${Grafico} titulo="Lançamentos por temporada" dados=${historico.map(s => [`${s.season} ${s.season_year}`, s.count])} limite=${40} />
     <${Tabela} titulo="Temporadas coletadas" colunas=${['Temporada', 'Animes', 'Estúdios', 'Nota média', 'Adultos', 'Gênero líder', 'Estúdio líder']} linhas=${linhas} />
   </div>`;
 }
@@ -185,10 +185,10 @@ function PaginaAnalise({ historico }) {
         </div>`)}
     </div>
     <main class="grid md:grid-cols-2 gap-5">
-      <${Grafico} titulo="Lançamentos por temporada" dados=${serie(items => items.length)} limite=${20} />
-      <${Grafico} titulo="Nota média por temporada" dados=${serie(items => Math.round(media(items.map(i => i.average_score).filter(x => x != null))))} limite=${20} />
-      <${Grafico} titulo="Adultos por temporada" dados=${serie(items => items.filter(i => i.is_adult).length)} limite=${20} />
-      <${Grafico} titulo="Estúdios ativos por temporada" dados=${serie(items => contar(items, i => i.studios).length)} limite=${20} />
+      <${Grafico} titulo="Lançamentos por temporada" dados=${serie(items => items.length)} limite=${40} />
+      <${Grafico} titulo="Nota média por temporada" dados=${serie(items => Math.round(media(items.map(i => i.average_score).filter(x => x != null))))} limite=${40} />
+      <${Grafico} titulo="Adultos por temporada" dados=${serie(items => items.filter(i => i.is_adult).length)} limite=${40} />
+      <${Grafico} titulo="Estúdios ativos por temporada" dados=${serie(items => contar(items, i => i.studios).length)} limite=${40} />
     </main>
     <${Tabela} titulo="Gêneros líderes ao longo das temporadas"
       colunas=${['Gênero', ...historico.map(rotulo)]} linhas=${linhasGenero} />
@@ -198,12 +198,136 @@ function PaginaAnalise({ historico }) {
   </div>`;
 }
 
-function PaginaRecomendacao({ items }) {
-  const [favoritos, setFavoritos] = useState(() => new Set());
-  const [usuario, setUsuario] = useState(null);
+function clienteSupabase() {
   const cfg = window.SUPABASE_CONFIG || {};
-  const cliente = cfg.url && cfg.anonKey && window.supabase
+  return cfg.url && cfg.anonKey && window.supabase
     ? window.supabase.createClient(cfg.url, cfg.anonKey) : null;
+}
+
+function pesoHistorico(entrada) {
+  if (entrada.favorito) return 2;
+  if (entrada.nota != null) return (entrada.nota - 60) / 20;
+  return 0.3;
+}
+
+function nomeTag(tag) {
+  return typeof tag === 'string' ? tag : tag?.name;
+}
+
+function historicoDoUsuario(corpus, favoritos, assistidos) {
+  const porId = new Map(corpus.map(item => [item.id, item]));
+  const notas = new Map(assistidos.map(linha => [linha.anime_id, linha.nota]));
+  const ids = new Set([...favoritos, ...notas.keys()]);
+  return [...ids].map(id => porId.get(id)).filter(Boolean).map(item => ({
+    ...item,
+    favorito: favoritos.has(item.id),
+    assistido: notas.has(item.id),
+    nota: notas.get(item.id) ?? null
+  }));
+}
+
+function cruzamento(historico, chave, limite = 12) {
+  const mapa = new Map();
+  for (const item of historico) {
+    const peso = Math.max(pesoHistorico(item), 0.05);
+    const valores = chave(item);
+    for (const valor of (Array.isArray(valores) ? valores : [valores])) {
+      if (valor == null || valor === '') continue;
+      const atual = mapa.get(valor) || { valor, total: 0, peso: 0, notas: [] };
+      atual.total += 1;
+      atual.peso += peso;
+      if (item.average_score != null) atual.notas.push(item.average_score);
+      mapa.set(valor, atual);
+    }
+  }
+  return [...mapa.values()]
+    .sort((a, b) => b.peso - a.peso || b.total - a.total)
+    .slice(0, limite)
+    .map(linha => [linha.valor, Math.round(linha.peso * 10) / 10, linha.total,
+      linha.notas.length ? fmt(media(linha.notas)) : '-']);
+}
+
+function GraficoGosto({ titulo, linhas }) {
+  const dados = linhas.map(([rotulo, peso]) => [rotulo, peso]);
+  return html`<div>
+    <${Grafico} titulo=${titulo} dados=${dados} limite=${10} />
+    <p class="text-xs mt-2">Barra: peso do gosto. Favorito pesa 2, nota alta pesa mais.</p>
+  </div>`;
+}
+
+function TabelaCruzada({ titulo, historico, linha, coluna }) {
+  const linhasTop = cruzamento(historico, linha, 6).map(l => l[0]);
+  const colunasTop = cruzamento(historico, coluna, 5).map(l => l[0]);
+  const linhas = linhasTop.map(nomeLinha => [
+    nomeLinha,
+    ...colunasTop.map(nomeColuna => historico.filter(item => {
+      const valoresLinha = linha(item);
+      const valoresColuna = coluna(item);
+      return (Array.isArray(valoresLinha) ? valoresLinha : [valoresLinha]).includes(nomeLinha)
+        && (Array.isArray(valoresColuna) ? valoresColuna : [valoresColuna]).includes(nomeColuna);
+    }).length)
+  ]);
+  if (!linhas.length || !colunasTop.length) return null;
+  return html`<${Tabela} titulo=${titulo} colunas=${['', ...colunasTop]} linhas=${linhas} />`;
+}
+
+function recomendarPorRelacoes(historico, corpus, relacoes, limite = 12) {
+  const porId = new Map(corpus.map(item => [item.id, item]));
+  const vistos = new Set(historico.map(item => item.id));
+  const pontos = new Map();
+  const motivos = new Map();
+  for (const entrada of historico) {
+    const peso = pesoHistorico(entrada);
+    for (const vizinho of relacoes?.vizinhos?.[String(entrada.id)] || []) {
+      if (vistos.has(vizinho.id) || !porId.has(vizinho.id)) continue;
+      const contribuicao = peso * vizinho.pontos;
+      pontos.set(vizinho.id, (pontos.get(vizinho.id) || 0) + contribuicao);
+      const lista = motivos.get(vizinho.id) || [];
+      lista.push([`perto de ${entrada.title_romaji}`, contribuicao]);
+      for (const motivo of vizinho.porque || []) lista.push([motivo, contribuicao]);
+      motivos.set(vizinho.id, lista);
+    }
+  }
+  return [...pontos.entries()]
+    .sort((a, b) => b[1] - a[1])
+    .slice(0, limite)
+    .map(([id, total]) => {
+      const fatores = [];
+      for (const [motivo, valor] of (motivos.get(id) || []).sort((a, b) => Math.abs(b[1]) - Math.abs(a[1]))) {
+        if (!fatores.some(([nome]) => nome === motivo)) fatores.push([motivo, Math.round(valor * 100) / 100]);
+        if (fatores.length === 4) break;
+      }
+      return [porId.get(id), Math.round(total * 100) / 100, fatores];
+    });
+}
+
+function ListaRecomendacoes({ titulo, recomendados }) {
+  return html`
+    <section class="bg-white rounded-2xl border border-rosa/50 p-5 shadow-sm">
+      <h2 class="font-bold text-lg mb-4">${titulo}</h2>
+      ${recomendados.length === 0
+        ? html`<p class="text-sm">Marque favoritos ou assistidos para o modelo cruzar seus gostos.</p>`
+        : html`<ol class="space-y-3">
+          ${recomendados.map(([c, pontos, fatores], idx) => html`
+            <li class="flex items-baseline gap-3" title="${c.title_romaji}: ${pontos == null ? 'cold start' : pontos + ' pontos'}">
+              <span class="font-black text-rosaforte w-6">${idx + 1}</span>
+              <span class="flex-1"><span class="font-semibold">${c.title_romaji}</span>
+                <span class="block text-sm">${c.season || ''} ${c.season_year || ''} · ${(c.studios || []).join(', ')} · ${(c.genres || []).join(', ')}</span>
+                <span class="block text-sm text-rosaforte">${fatores.map(([f, p]) => p ? `${f} +${p}` : f).join(' · ')}</span>
+              </span>
+              <span class="font-mono text-sm">${pontos == null ? (c.average_score ?? '-') : pontos}</span>
+            </li>`)}
+        </ol>`}
+    </section>`;
+}
+
+function PaginaRecomendacao({ items, corpus, relacoes }) {
+  const candidatos = corpus?.length ? corpus : items;
+  const [favoritos, setFavoritos] = useState(() => new Set());
+  const [assistidos, setAssistidos] = useState([]);
+  const [usuario, setUsuario] = useState(null);
+  const [busca, setBusca] = useState('');
+  const cliente = clienteSupabase();
   useEffect(() => {
     if (!cliente) return;
     (async () => {
@@ -211,12 +335,20 @@ function PaginaRecomendacao({ items }) {
       const user = data.session?.user || null;
       setUsuario(user);
       if (user) {
-        const { data: linhas } = await cliente.from('favoritos').select('anime_id');
-        if (linhas) setFavoritos(new Set(linhas.map(l => l.anime_id)));
+        const [fav, ass] = await Promise.all([
+          cliente.from('favoritos').select('anime_id'),
+          cliente.from('assistidos').select('anime_id, nota')
+        ]);
+        if (fav.data) setFavoritos(new Set(fav.data.map(l => l.anime_id)));
+        if (ass.data) setAssistidos(ass.data);
       }
     })();
   }, []);
-  const populares = [...items].sort((a, b) => (b.popularity || 0) - (a.popularity || 0)).slice(0, 24);
+  const historico = historicoDoUsuario(candidatos, favoritos, assistidos);
+  const populares = [...candidatos]
+    .filter(item => !busca || (item.title_romaji || '').toLowerCase().includes(busca.toLowerCase()))
+    .sort((a, b) => (b.popularity || 0) - (a.popularity || 0))
+    .slice(0, 24);
   const alternar = async id => {
     const tinha = favoritos.has(id);
     setFavoritos(prev => {
@@ -229,85 +361,90 @@ function PaginaRecomendacao({ items }) {
       else await cliente.from('favoritos').insert({ usuario_id: usuario.id, anime_id: id });
     }
   };
-  const pesos = { genres: new Map(), studios: new Map(), format: new Map(), source: new Map() };
-  for (const item of items.filter(i => favoritos.has(i.id))) {
-    for (const campo of ['genres', 'studios'])
-      for (const v of item[campo] || []) pesos[campo].set(v, (pesos[campo].get(v) || 0) + 2);
-    for (const campo of ['format', 'source'])
-      if (item[campo]) pesos[campo].set(item[campo], (pesos[campo].get(item[campo]) || 0) + 2);
-  }
-  const pontuar = c => {
-    let total = 0; const fatores = [];
-    for (const campo of ['genres', 'studios'])
-      for (const v of c[campo] || []) { const p = pesos[campo].get(v) || 0; if (p) { total += p; fatores.push([v, p]); } }
-    for (const campo of ['format', 'source']) {
-      const p = c[campo] ? pesos[campo].get(c[campo]) || 0 : 0;
-      if (p) { total += p; fatores.push([c[campo], p]); }
-    }
-    return [total, fatores.sort((a, b) => b[1] - a[1]).slice(0, 3)];
-  };
-  const recomendados = favoritos.size === 0
-    ? [...items].sort((a, b) => (b.average_score || 0) - (a.average_score || 0)).slice(0, 10)
+  const recomendados = historico.length === 0
+    ? [...candidatos].sort((a, b) => (b.average_score || 0) - (a.average_score || 0)).slice(0, 12)
         .map(c => [c, null, [['popular bem avaliado', 0]]])
-    : items.filter(c => !favoritos.has(c.id)).map(c => [c, ...pontuar(c)])
-        .sort((a, b) => b[1] - a[1]).slice(0, 10);
+    : recomendarPorRelacoes(historico, candidatos, relacoes, 12);
   return html`<div class="space-y-5">
     <section class="bg-white rounded-2xl border border-rosa/50 p-5 shadow-sm">
-      <h2 class="font-bold text-lg mb-1">Marque seus favoritos da temporada</h2>
-      <p class="text-sm mb-4">${usuario ? 'Logado: seus favoritos ficam salvos na sua conta, separados dos outros usuários. ' : 'Sem login os favoritos vivem só nesta página; entre em Perfil para salvar na conta. '}O perfil de gosto aprende gênero, estúdio, formato e fonte dos favoritos e ranqueia o resto, com o porquê de cada recomendação.</p>
+      <h2 class="font-bold text-lg mb-1">Marque seus favoritos do corpus</h2>
+      <p class="text-sm mb-4">${usuario ? 'Logado: favoritos e assistidos salvos entram no cruzamento. ' : 'Sem login os favoritos vivem só nesta página. '}Modelo TF-IDF com cosseno relaciona cada anime por gênero, tema, estúdio, formato, fonte, época e franquia.</p>
+      <input class="w-full bg-white border border-rosa/60 rounded-full px-5 py-3 mb-4 outline-none focus:border-rosaforte"
+        placeholder="Buscar no corpus..." value=${busca} onInput=${e => setBusca(e.target.value)} />
       <div class="flex flex-wrap gap-2">
         ${populares.map(i => html`
-          <button onClick=${() => alternar(i.id)} title="${i.title_romaji}"
+          <button onClick=${() => alternar(i.id)} title="${i.title_romaji} · ${i.season_year || ''}"
             class="px-3 py-1.5 rounded-full border text-sm ${favoritos.has(i.id) ? 'bg-rosaforte text-white border-rosaforte' : 'bg-white border-rosa/60'}">
             ${favoritos.has(i.id) ? '♥ ' : ''}${i.title_romaji}</button>`)}
       </div>
     </section>
-    <section class="bg-white rounded-2xl border border-rosa/50 p-5 shadow-sm">
-      <h2 class="font-bold text-lg mb-4">${favoritos.size ? 'Recomendados para você' : 'Para começar, os bem avaliados'}</h2>
-      <ol class="space-y-3">
-        ${recomendados.map(([c, pontos, fatores], idx) => html`
-          <li class="flex items-baseline gap-3" title="${c.title_romaji}: ${pontos == null ? 'cold start' : pontos + ' pontos'}">
-            <span class="font-black text-rosaforte w-6">${idx + 1}</span>
-            <span class="flex-1"><span class="font-semibold">${c.title_romaji}</span>
-              <span class="block text-sm">${(c.studios || []).join(', ')} · ${(c.genres || []).join(', ')}</span>
-              <span class="block text-sm text-rosaforte">${fatores.map(([f, p]) => p ? `${f} +${p}` : f).join(' · ')}</span>
-            </span>
-            <span class="font-mono text-sm">${pontos == null ? (c.average_score ?? '-') : pontos}</span>
-          </li>`)}
-      </ol>
-    </section>
+    <${ListaRecomendacoes}
+      titulo=${historico.length ? 'Recomendados pelo mapa de relações' : 'Para começar, os bem avaliados'}
+      recomendados=${recomendados} />
   </div>`;
 }
 
-function PaginaPerfil() {
+function PaginaPerfil({ corpus, relacoes }) {
   const [email, setEmail] = useState('');
   const [senha, setSenha] = useState('');
   const [usuario, setUsuario] = useState(null);
   const [mensagem, setMensagem] = useState('');
-  const cfg = window.SUPABASE_CONFIG || {};
-  const configurado = Boolean(cfg.url && cfg.anonKey);
-  const cliente = configurado && window.supabase
-    ? window.supabase.createClient(cfg.url, cfg.anonKey) : null;
+  const [favoritos, setFavoritos] = useState(() => new Set());
+  const [assistidos, setAssistidos] = useState([]);
+  const [busca, setBusca] = useState('');
+  const cliente = clienteSupabase();
+  const configurado = Boolean(cliente);
+
+  const carregarListas = async user => {
+    if (!cliente || !user) return;
+    const [fav, ass] = await Promise.all([
+      cliente.from('favoritos').select('anime_id'),
+      cliente.from('assistidos').select('anime_id, nota')
+    ]);
+    if (fav.error) setMensagem(fav.error.message);
+    else setFavoritos(new Set((fav.data || []).map(l => l.anime_id)));
+    if (ass.error) setMensagem(ass.error.message);
+    else setAssistidos(ass.data || []);
+  };
+
   useEffect(() => {
     if (!cliente) return;
-    cliente.auth.getSession().then(({ data }) => setUsuario(data.session?.user || null));
+    cliente.auth.getSession().then(async ({ data }) => {
+      const user = data.session?.user || null;
+      setUsuario(user);
+      await carregarListas(user);
+    });
   }, []);
-  const agir = async (acao) => {
+
+  const agir = async acao => {
     if (!cliente) return;
     const { data, error } = acao === 'entrar'
       ? await cliente.auth.signInWithPassword({ email, password: senha })
       : await cliente.auth.signUp({ email, password: senha });
     if (error) setMensagem(error.message);
-    else { setUsuario(data.user); setMensagem(acao === 'entrar' ? 'Entrou, pyon pyon!' : 'Conta criada, confira o e-mail, doki doki.'); }
+    else {
+      setUsuario(data.user);
+      setMensagem(acao === 'entrar' ? 'Entrou, pyon pyon!' : 'Conta criada, confira o e-mail, doki doki.');
+      await carregarListas(data.user);
+    }
   };
-  const sair = async () => { await cliente.auth.signOut(); setUsuario(null); };
+  const sair = async () => {
+    await cliente.auth.signOut();
+    setUsuario(null);
+    setFavoritos(new Set());
+    setAssistidos([]);
+  };
   const entrarAnonimo = async () => {
     if (!cliente) return;
     const { data, error } = await cliente.auth.signInAnonymously();
     if (error) setMensagem('Login anonimo ainda nao ativado no Supabase: ' + error.message);
-    else { setUsuario(data.user); setMensagem('Entrou como visitante, pyon pyon! Favoritos salvos nesta conta anonima.'); }
+    else {
+      setUsuario(data.user);
+      setMensagem('Entrou como visitante, pyon pyon! Favoritos salvos nesta conta anonima.');
+      await carregarListas(data.user);
+    }
   };
-  const entrarCom = async (provedor) => {
+  const entrarCom = async provedor => {
     if (!cliente) return;
     const { error } = await cliente.auth.signInWithOAuth({
       provider: provedor,
@@ -315,41 +452,204 @@ function PaginaPerfil() {
     });
     if (error) setMensagem(error.message);
   };
+
+  const alternarFavorito = async id => {
+    const tinha = favoritos.has(id);
+    setFavoritos(prev => {
+      const novo = new Set(prev);
+      tinha ? novo.delete(id) : novo.add(id);
+      return novo;
+    });
+    if (tinha) await cliente.from('favoritos').delete().eq('anime_id', id);
+    else await cliente.from('favoritos').insert({ usuario_id: usuario.id, anime_id: id });
+  };
+  const alternarAssistido = async id => {
+    const tinha = assistidos.some(linha => linha.anime_id === id);
+    setAssistidos(prev => tinha
+      ? prev.filter(linha => linha.anime_id !== id)
+      : [...prev, { anime_id: id, nota: null }]);
+    if (tinha) await cliente.from('assistidos').delete().eq('anime_id', id);
+    else await cliente.from('assistidos').insert({ usuario_id: usuario.id, anime_id: id });
+  };
+  const mudarNota = async (id, valor) => {
+    const nota = valor === '' ? null : Number(valor);
+    setAssistidos(prev => {
+      const existe = prev.some(linha => linha.anime_id === id);
+      return existe
+        ? prev.map(linha => linha.anime_id === id ? { ...linha, nota } : linha)
+        : [...prev, { anime_id: id, nota }];
+    });
+    await cliente.from('assistidos').upsert({ usuario_id: usuario.id, anime_id: id, nota });
+  };
+
   if (!configurado) return html`
     <section class="bg-white rounded-2xl border border-rosa/50 p-5 shadow-sm">
       <h2 class="font-bold text-lg mb-2">Perfil de usuário</h2>
-      <p class="text-sm">A estrutura de contas está pronta: Supabase Auth com Row Level Security separando favoritos e assistidos por usuário. Falta só o Mateus abrir o projeto no Supabase e a Lynnq-tan ligar a URL e a chave pública em assets/supabase-config.js, kaki kaki.</p>
+      <p class="text-sm">Supabase não configurado neste ambiente.</p>
     </section>`;
-  return html`
+
+  if (!usuario) return html`
     <section class="bg-white rounded-2xl border border-rosa/50 p-5 shadow-sm max-w-md">
       <h2 class="font-bold text-lg mb-4">Perfil de usuário</h2>
-      ${usuario ? html`
-        <p class="text-sm mb-4">Logado como <span class="font-semibold">${usuario.email || 'visitante anonimo'}</span>, doki doki. Seus favoritos e assistidos ficam separados dos outros usuários por Row Level Security.</p>
-        <button onClick=${sair} class="px-4 py-2 rounded-full bg-rosaforte text-white">Sair</button>`
-      : html`
-        <label class="block text-sm mb-1">E-mail</label>
-        <input class="w-full border border-rosa/60 rounded-xl px-3 py-2 mb-3" type="email" value=${email}
-          onInput=${e => setEmail(e.target.value)} />
-        <label class="block text-sm mb-1">Senha</label>
-        <input class="w-full border border-rosa/60 rounded-xl px-3 py-2 mb-4" type="password" value=${senha}
-          onInput=${e => setSenha(e.target.value)} />
-        <div class="flex gap-2">
-          <button onClick=${() => agir('entrar')} class="px-4 py-2 rounded-full bg-rosaforte text-white">Entrar</button>
-          <button onClick=${() => agir('criar')} class="px-4 py-2 rounded-full border border-rosa/60 bg-white">Criar conta</button>
+      <label class="block text-sm mb-1">E-mail</label>
+      <input class="w-full border border-rosa/60 rounded-xl px-3 py-2 mb-3" type="email" value=${email}
+        onInput=${e => setEmail(e.target.value)} />
+      <label class="block text-sm mb-1">Senha</label>
+      <input class="w-full border border-rosa/60 rounded-xl px-3 py-2 mb-4" type="password" value=${senha}
+        onInput=${e => setSenha(e.target.value)} />
+      <div class="flex gap-2">
+        <button onClick=${() => agir('entrar')} class="px-4 py-2 rounded-full bg-rosaforte text-white">Entrar</button>
+        <button onClick=${() => agir('criar')} class="px-4 py-2 rounded-full border border-rosa/60 bg-white">Criar conta</button>
+      </div>
+      <div class="mt-6 pt-5 border-t border-rosa/50">
+        <p class="text-sm mb-3">Ou entre com sua conta de outro lugar, pyon pyon:</p>
+        <div class="flex flex-wrap gap-2">
+          <button onClick=${entrarAnonimo}
+            class="px-4 py-2 rounded-full bg-rosaclaro border border-rosa/60 font-semibold">Entrar como visitante</button>
+          ${[['google','Google'],['github','GitHub'],['discord','Discord']]
+            .map(([id, rotulo]) => html`
+            <button onClick=${() => entrarCom(id)}
+              class="px-4 py-2 rounded-full border border-rosa/60 bg-white">${rotulo}</button>`)}
         </div>
-        <div class="mt-6 pt-5 border-t border-rosa/50">
-          <p class="text-sm mb-3">Ou entre com sua conta de outro lugar, pyon pyon:</p>
-          <div class="flex flex-wrap gap-2">
-            <button onClick=${entrarAnonimo}
-              class="px-4 py-2 rounded-full bg-rosaclaro border border-rosa/60 font-semibold">Entrar como visitante</button>
-            ${[['google','Google'],['github','GitHub'],['discord','Discord']]
-              .map(([id, rotulo]) => html`
-              <button onClick=${() => entrarCom(id)}
-                class="px-4 py-2 rounded-full border border-rosa/60 bg-white">${rotulo}</button>`)}
-          </div>
-        </div>`}
+      </div>
       ${mensagem && html`<p class="text-sm mt-4 text-rosaforte">${mensagem}</p>`}
     </section>`;
+
+  const historico = historicoDoUsuario(corpus, favoritos, assistidos);
+  const idsHistorico = new Set(historico.map(item => item.id));
+  const relacoesInternas = [];
+  const paresVistos = new Set();
+  for (const item of historico) {
+    for (const vizinho of relacoes?.vizinhos?.[String(item.id)] || []) {
+      if (!idsHistorico.has(vizinho.id)) continue;
+      const chave = [item.id, vizinho.id].sort((a, b) => a - b).join('-');
+      if (paresVistos.has(chave)) continue;
+      paresVistos.add(chave);
+      const outro = historico.find(candidato => candidato.id === vizinho.id);
+      relacoesInternas.push([
+        item.title_romaji,
+        outro?.title_romaji || vizinho.id,
+        vizinho.pontos,
+        (vizinho.porque || []).join(' · ')
+      ]);
+    }
+  }
+  relacoesInternas.sort((a, b) => b[2] - a[2]);
+  const recomendados = recomendarPorRelacoes(historico, corpus, relacoes, 12);
+  const resultadosBusca = busca.trim()
+    ? corpus.filter(item => (item.title_romaji || '').toLowerCase().includes(busca.toLowerCase()))
+        .sort((a, b) => (b.popularity || 0) - (a.popularity || 0)).slice(0, 12)
+    : [];
+  const notasUsuario = assistidos.map(linha => linha.nota).filter(nota => nota != null);
+  const kpis = [
+    ['Favoritos', favoritos.size],
+    ['Assistidos', assistidos.length],
+    ['No corpus', historico.length],
+    ['Nota média sua', notasUsuario.length ? fmt(media(notasUsuario)) : '-'],
+    ['Relações internas', relacoesInternas.length],
+    ['Animes no corpus', corpus.length]
+  ];
+
+  return html`<div class="space-y-5">
+    <section class="bg-white rounded-2xl border border-rosa/50 p-5 shadow-sm">
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <h2 class="font-bold text-lg">Seu mapa de gostos</h2>
+          <p class="text-sm">Logado como <span class="font-semibold">${usuario.email || 'visitante anonimo'}</span>. Cruzamento calculado no navegador a partir das suas listas.</p>
+        </div>
+        <button onClick=${sair} class="px-4 py-2 rounded-full bg-rosaforte text-white">Sair</button>
+      </div>
+      ${mensagem && html`<p class="text-sm mt-3 text-rosaforte">${mensagem}</p>`}
+    </section>
+
+    <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+      ${kpis.map(([r, v]) => html`
+        <div class="bg-white rounded-2xl border border-rosa/50 p-4 shadow-sm" title="${r}: ${v}">
+          <div class="text-sm">${r}</div><div class="text-2xl font-black text-rosaforte">${v}</div>
+        </div>`)}
+    </div>
+
+    <section class="bg-white rounded-2xl border border-rosa/50 p-5 shadow-sm">
+      <h2 class="font-bold text-lg mb-1">Adicionar ao seu mapa</h2>
+      <p class="text-sm mb-4">Busque no corpus e marque favorito ou assistido.</p>
+      <input class="w-full bg-white border border-rosa/60 rounded-full px-5 py-3 outline-none focus:border-rosaforte"
+        placeholder="Buscar título..." value=${busca} onInput=${e => setBusca(e.target.value)} />
+      <div class="space-y-2 mt-4">
+        ${resultadosBusca.map(item => html`
+          <div class="flex flex-wrap items-center gap-2 border-b border-rosaclaro pb-2">
+            <span class="flex-1 min-w-48"><span class="font-semibold">${item.title_romaji}</span>
+              <span class="block text-sm">${item.season_year || ''} · ${(item.genres || []).join(', ')}</span></span>
+            <button onClick=${() => alternarFavorito(item.id)}
+              class="px-3 py-1.5 rounded-full border text-sm ${favoritos.has(item.id) ? 'bg-rosaforte text-white border-rosaforte' : 'bg-white border-rosa/60'}">
+              ${favoritos.has(item.id) ? '♥ Favorito' : 'Favoritar'}</button>
+            <button onClick=${() => alternarAssistido(item.id)}
+              class="px-3 py-1.5 rounded-full border text-sm ${assistidos.some(l => l.anime_id === item.id) ? 'bg-rosaclaro border-rosaforte' : 'bg-white border-rosa/60'}">
+              ${assistidos.some(l => l.anime_id === item.id) ? 'Assistido' : 'Marcar assistido'}</button>
+          </div>`)}
+      </div>
+    </section>
+
+    ${historico.length === 0
+      ? html`<section class="bg-white rounded-2xl border border-rosa/50 p-5 shadow-sm">
+          <h2 class="font-bold text-lg mb-2">Mapa ainda vazio</h2>
+          <p class="text-sm">Marque alguns favoritos ou assistidos para ver gêneros, temas, estúdios, época e relações cruzadas.</p>
+        </section>`
+      : html`<div class="space-y-5">
+        <main class="grid md:grid-cols-2 gap-5">
+          <${GraficoGosto} titulo="Gêneros que mais pesam" linhas=${cruzamento(historico, i => i.genres)} />
+          <${GraficoGosto} titulo="Temas que mais pesam" linhas=${cruzamento(historico, i => (i.tags || []).map(nomeTag))} />
+          <${GraficoGosto} titulo="Estúdios que mais pesam" linhas=${cruzamento(historico, i => i.studios)} />
+          <${GraficoGosto} titulo="Formato e fonte" linhas=${cruzamento(historico, i => [i.format, i.source])} />
+          <${GraficoGosto} titulo="Época" linhas=${cruzamento(historico, i => i.season_year ? `${Math.floor(i.season_year / 3) * 3}-${Math.floor(i.season_year / 3) * 3 + 2}` : null)} />
+          <${GraficoGosto} titulo="Duração e tamanho" linhas=${cruzamento(historico, i => [
+            i.duration_min ? `${i.duration_min} min` : null,
+            i.episodes ? `${i.episodes} episódios` : null
+          ])} />
+        </main>
+
+        <${TabelaCruzada} titulo="Cruzamento gênero x formato" historico=${historico}
+          linha=${i => i.genres} coluna=${i => i.format} />
+        <${TabelaCruzada} titulo="Cruzamento estúdio x gênero" historico=${historico}
+          linha=${i => i.studios} coluna=${i => i.genres} />
+        <${TabelaCruzada} titulo="Cruzamento época x fonte" historico=${historico}
+          linha=${i => i.season_year ? `${Math.floor(i.season_year / 3) * 3}-${Math.floor(i.season_year / 3) * 3 + 2}` : null}
+          coluna=${i => i.source} />
+
+        <${Tabela} titulo="Relações mais fortes dentro das suas listas"
+          colunas=${['Anime', 'Relacionado', 'Similaridade', 'Motivos']}
+          linhas=${relacoesInternas.slice(0, 20)} />
+
+        <${ListaRecomendacoes} titulo="Próximos pelo mapa de relações" recomendados=${recomendados} />
+
+        <section class="bg-white rounded-2xl border border-rosa/50 p-5 shadow-sm overflow-x-auto">
+          <h2 class="font-bold text-lg mb-4">Suas listas no corpus</h2>
+          <table class="w-full text-sm">
+            <thead><tr class="text-left border-b border-rosa/50">
+              <th class="py-2 pr-4">Anime</th><th class="py-2 pr-4">Ano</th>
+              <th class="py-2 pr-4">Estado</th><th class="py-2 pr-4">Sua nota</th><th class="py-2 pr-4">Ações</th>
+            </tr></thead>
+            <tbody>
+              ${historico.map(item => html`<tr class="border-b border-rosaclaro" title="${item.title_romaji}">
+                <td class="py-2 pr-4 font-semibold">${item.title_romaji}</td>
+                <td class="py-2 pr-4 font-mono">${item.season_year || '-'}</td>
+                <td class="py-2 pr-4">${item.favorito ? 'favorito' : ''}${item.favorito && item.assistido ? ' + ' : ''}${item.assistido ? 'assistido' : ''}</td>
+                <td class="py-2 pr-4">
+                  <input class="w-20 border border-rosa/60 rounded-lg px-2 py-1" type="number" min="0" max="100"
+                    value=${item.nota ?? ''} placeholder="0-100"
+                    onChange=${e => mudarNota(item.id, e.target.value)} />
+                </td>
+                <td class="py-2 pr-4">
+                  <button onClick=${() => alternarFavorito(item.id)} class="text-rosaforte font-semibold mr-3">
+                    ${item.favorito ? 'Desfavoritar' : 'Favoritar'}</button>
+                  <button onClick=${() => alternarAssistido(item.id)} class="text-rosaforte font-semibold">
+                    ${item.assistido ? 'Desmarcar' : 'Assistido'}</button>
+                </td>
+              </tr>`)}
+            </tbody>
+          </table>
+        </section>
+      </div>`}
+  </div>`;
 }
 
 function PaginaChat() {
@@ -416,6 +716,7 @@ function PaginaChat() {
 
 function App() {
   const [historico, setHistorico] = useState(null);
+  const [relacoes, setRelacoes] = useState(null);
   const [erro, setErro] = useState(null);
   const pagina = document.body.dataset.pagina || 'visao';
   useEffect(() => {
@@ -428,6 +729,10 @@ function App() {
         const ordem = { WINTER: 0, SPRING: 1, SUMMER: 2, FALL: 3 };
         snaps.sort((a, b) => a.season_year - b.season_year || ordem[a.season] - ordem[b.season]);
         setHistorico(snaps);
+        try {
+          const resposta = await fetch('data/relacoes.json');
+          if (resposta.ok) setRelacoes(await resposta.json());
+        } catch (e) { setRelacoes(null); }
       } catch (e) { setErro(String(e)); }
     })();
   }, []);
@@ -442,12 +747,13 @@ function App() {
   </div>`;
   const snap = historico[historico.length - 1];
   const items = snap.items;
+  const corpus = relacoes?.items?.length ? relacoes.items : historico.flatMap(s => s.items);
   return html`
     <header class="mb-6">
       <h1 class="text-3xl font-black">anime-season-ml <span class="text-rosaforte">(♡ω♡)</span></h1>
       <p class="mt-1 text-sm">Lançamentos de anime por estúdio, gênero, faixa etária, tamanho e temporada.</p>
       <p class="mt-2 font-mono text-sm bg-rosaclaro inline-block px-3 py-1 rounded-full">
-        ${snap.season} ${snap.season_year} · ${snap.count} animes · coleta ${snap.collected_at} · ${historico.length} temporadas
+        ${snap.season} ${snap.season_year} · ${snap.count} animes · coleta ${snap.collected_at} · ${historico.length} temporadas · ${corpus.length} no corpus
       </p>
       <nav class="flex flex-wrap gap-2 mt-4">
         ${PAGINAS.map(([id, rotulo, arquivo]) => html`
@@ -460,8 +766,8 @@ function App() {
     ${pagina === 'temporadas' && html`<${PaginaTemporadas} historico=${historico} />`}
     ${pagina === 'titulos' && html`<${PaginaTitulos} items=${items} />`}
     ${pagina === 'analise' && html`<${PaginaAnalise} historico=${historico} />`}
-    ${pagina === 'recomendacao' && html`<${PaginaRecomendacao} items=${items} />`}
-    ${pagina === 'perfil' && html`<${PaginaPerfil} />`}
+    ${pagina === 'recomendacao' && html`<${PaginaRecomendacao} items=${items} corpus=${corpus} relacoes=${relacoes} />`}
+    ${pagina === 'perfil' && html`<${PaginaPerfil} corpus=${corpus} relacoes=${relacoes} />`}
     ${pagina === 'chat' && html`<${PaginaChat} />`}
     <footer class="mt-10 pt-5 border-t border-rosa/50 text-sm flex flex-wrap gap-2 justify-between">
       <span>Lynnq-tan com Mateus, doki doki.</span>
