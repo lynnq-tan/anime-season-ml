@@ -65,4 +65,4 @@ def test_artefato_resume_corpus():
     artefato = construir(corpus(), temporadas, limite=2)
     assert artefato["corpus"]["animes_unicos"] == 3
     assert artefato["corpus"]["com_tags"] == 3
-    assert artefato["vizinhos"]["1"][0]["id"] == 2
+    assert artefato["vizinhos"]["1"][0][0] == 2

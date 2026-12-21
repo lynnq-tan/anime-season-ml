@@ -87,3 +87,11 @@ def test_intervalo_de_sete_anos_tem_37_temporadas():
     assert len(temporadas) == 37
     assert temporadas[0] == ("WINTER", 2018)
     assert temporadas[-1] == ("WINTER", 2027)
+
+
+def test_intervalo_de_vinte_anos_tem_88_temporadas():
+    from collect import season_range
+
+    temporadas = season_range(("SPRING", 2005), ("WINTER", 2027))
+    assert len(temporadas) == 88
+    assert temporadas[0] == ("SPRING", 2005)

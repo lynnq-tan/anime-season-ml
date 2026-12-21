@@ -147,36 +147,66 @@ def vetorizar(items, incluir_franquia=True):
     return vetores, documento
 
 
-def vizinhos(items, vetores, limite=12):
-    """Top-k por cosseno usando índice invertido para gerar candidatos."""
+def vizinhos(items, vetores, limite=10):
+    """Top-k por cosseno com candidatos discriminativos e reranqueio exato.
+
+    A primeira passada acumula pontos pelo índice invertido só com
+    atributos que aparecem em até 18% do corpus, mais franquia. Os
+    80 melhores candidatos são repontuados com o vetor completo,
+    incluindo atributos frequentes. Isso evita todos contra todos em
+    corpus de décadas e mantém motivos e similaridade finais exatos
+    para os candidatos reranqueados.
+    """
     indice = collections.defaultdict(list)
     for posicao, vetor in enumerate(vetores):
         for atributo, peso in vetor.items():
             indice[atributo].append((posicao, peso))
+    teto = max(250, int(len(items) * 0.18))
+    reranqueio = max(limite * 8, 80)
 
     resultado = []
     for posicao, vetor in enumerate(vetores):
-        pontos = collections.Counter()
-        contribuicoes = collections.defaultdict(list)
+        aproximados = collections.Counter()
         for atributo, peso in vetor.items():
-            for outro, peso_outro in indice[atributo]:
-                if outro == posicao:
-                    continue
-                contribuicao = peso * peso_outro
-                pontos[outro] += contribuicao
-                contribuicoes[outro].append((contribuicao, atributo))
-        melhores = sorted(pontos.items(), key=lambda par: (-par[1], items[par[0]]["id"]))[:limite]
+            ocorrencias = indice[atributo]
+            if not atributo.startswith("franquia:") and len(ocorrencias) > teto:
+                continue
+            for outro, peso_outro in ocorrencias:
+                if outro != posicao:
+                    aproximados[outro] += peso * peso_outro
+        candidatos = [outro for outro, _ in aproximados.most_common(reranqueio)]
+        if len(candidatos) < limite:
+            candidatos = [i for i in range(len(items)) if i != posicao]
+
+        pontuados = []
+        for outro in candidatos:
+            vetor_outro = vetores[outro]
+            if len(vetor) <= len(vetor_outro):
+                contribuicoes = [
+                    (peso * vetor_outro[atributo], atributo)
+                    for atributo, peso in vetor.items() if atributo in vetor_outro
+                ]
+            else:
+                contribuicoes = [
+                    (peso * vetor[atributo], atributo)
+                    for atributo, peso in vetor_outro.items() if atributo in vetor
+                ]
+            ponto = sum(valor for valor, _ in contribuicoes)
+            if ponto > 0:
+                pontuados.append((outro, ponto, contribuicoes))
+        pontuados.sort(key=lambda par: (-par[1], items[par[0]]["id"]))
+
         linhas = []
-        for outro, ponto in melhores:
+        for outro, ponto, contribuicoes in pontuados[:limite]:
             motivos = []
-            for contribuicao, atributo in sorted(contribuicoes[outro], reverse=True):
+            for contribuicao, atributo in sorted(contribuicoes, reverse=True):
                 campo, _, valor = atributo.partition(":")
                 rotulo = f"{ROTULOS.get(campo, campo)} {valor}"
                 if campo == "franquia":
                     rotulo = "mesma franquia"
                 if rotulo not in motivos:
                     motivos.append(rotulo)
-                if len(motivos) == 4:
+                if len(motivos) == 3:
                     break
             linhas.append({
                 "id": items[outro]["id"],
@@ -226,7 +256,6 @@ def item_publico(item):
     return {
         "id": item["id"],
         "title_romaji": item.get("title_romaji"),
-        "title_english": item.get("title_english"),
         "season": item.get("season"),
         "season_year": item.get("season_year"),
         "format": item.get("format"),
@@ -234,16 +263,19 @@ def item_publico(item):
         "duration_min": item.get("duration_min"),
         "genres": item.get("genres") or [],
         "tags": [
-            tag if isinstance(tag, dict) else {"name": tag, "rank": 50, "category": None}
+            [tag.get("name"), tag.get("rank")]
+            if isinstance(tag, dict) else [tag, 50]
             for tag in item.get("tags") or []
         ],
-        "relations": item.get("relations") or [],
+        "relations": [
+            [relacao.get("id"), relacao.get("relation")]
+            for relacao in item.get("relations") or []
+        ],
         "is_adult": bool(item.get("is_adult")),
         "average_score": item.get("average_score"),
         "popularity": item.get("popularity"),
         "studios": item.get("studios") or [],
         "source": item.get("source"),
-        "country": item.get("country"),
     }
 
 
@@ -276,16 +308,32 @@ def construir(items, temporadas, limite=12):
             "similaridade_media_top_k": round(statistics.mean(pontos), 4) if pontos else None,
             "validacao": validar(items, limite=limite),
         },
-        "items": [item_publico(item) for item in items],
+        "campos_items": [
+            "id", "title_romaji", "season", "season_year", "format",
+            "episodes", "duration_min", "genres", "tags", "relations",
+            "is_adult", "average_score", "popularity", "studios", "source",
+        ],
+        "items": [
+            [item_publico(item)[campo] for campo in [
+                "id", "title_romaji", "season", "season_year", "format",
+                "episodes", "duration_min", "genres", "tags", "relations",
+                "is_adult", "average_score", "popularity", "studios", "source",
+            ]]
+            for item in items
+        ],
+        "formato_vizinhos": ["id", "pontos", "porque"],
         "vizinhos": {
-            str(item["id"]): linhas for item, linhas in zip(items, relacoes)
+            str(item["id"]): [
+                [linha["id"], linha["pontos"], linha["porque"]] for linha in linhas
+            ]
+            for item, linhas in zip(items, relacoes)
         },
     }
 
 
 def main():
     data_dir = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else "data")
-    limite = int(sys.argv[2]) if len(sys.argv) > 2 else 12
+    limite = int(sys.argv[2]) if len(sys.argv) > 2 else 10
     items, temporadas = carregar_corpus(data_dir)
     artefato = construir(items, temporadas, limite=limite)
     destino = data_dir / "relacoes.json"

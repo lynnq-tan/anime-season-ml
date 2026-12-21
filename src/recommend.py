@@ -30,8 +30,8 @@ def perfil(historico):
             for valor in entrada.get(campo) or []:
                 pesos[campo][valor] += peso
         for tag in entrada.get("tags") or []:
-            nome = tag.get("name") if isinstance(tag, dict) else tag
-            rank = tag.get("rank", 50) if isinstance(tag, dict) else 50
+            nome = tag.get("name") if isinstance(tag, dict) else tag[0] if isinstance(tag, (list, tuple)) else tag
+            rank = tag.get("rank", 50) if isinstance(tag, dict) else tag[1] if isinstance(tag, (list, tuple)) and len(tag) > 1 else 50
             if nome:
                 pesos["tags"][nome] += peso * (0.35 + min(rank or 50, 100) / 100)
         for campo in ("format", "source"):
@@ -51,7 +51,7 @@ def pontuar(pesos, candidato):
                 total += peso
                 fatores.append((valor, round(peso, 2)))
     for tag in candidato.get("tags") or []:
-        nome = tag.get("name") if isinstance(tag, dict) else tag
+        nome = tag.get("name") if isinstance(tag, dict) else tag[0] if isinstance(tag, (list, tuple)) else tag
         peso = pesos["tags"].get(nome, 0.0) if nome else 0.0
         if peso:
             total += peso
@@ -98,6 +98,8 @@ def recomendar_por_relacoes(historico, vizinhos, candidatos, limite=10):
     for entrada in historico:
         peso = _peso(entrada)
         for vizinho in vizinhos.get(str(entrada.get("id")), []):
+            if isinstance(vizinho, (list, tuple)):
+                vizinho = {"id": vizinho[0], "pontos": vizinho[1], "porque": vizinho[2]}
             candidato_id = vizinho.get("id")
             if candidato_id in vistos or candidato_id not in por_id:
                 continue

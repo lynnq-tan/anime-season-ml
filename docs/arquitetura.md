@@ -124,14 +124,14 @@ classDiagram
   busca em grade de alpha, beta e phi minimizando o RMSE um passo à
   frente, misturado ao sazonal ingênuo de período 4. Intervalos de
   80% e 95% a partir do desvio dos resíduos.
-- Corpus histórico: backfill de winter-2018 até winter-2027, com
+- Corpus histórico: backfill de spring-2005 até winter-2027, com
   retomada por snapshot existente e espera entre páginas para
   respeitar o limite da AniList. Se a coleta cair no meio, o workflow
   commita os snapshots parciais e falha de forma explícita.
 - Relações entre animes: vetores esparsos TF-IDF ponderados por
   gênero, tag temática, estúdio, formato, fonte, país, faixa,
   franquia, época, duração, tamanho, nota e popularidade.
-  Similaridade cosseno gera vizinhos top-12 com motivos. A validação
+  Similaridade cosseno gera vizinhos top-10 com motivos. A validação
   mede recall de relações diretas da AniList sem usar o atributo de
   franquia, como controle de sanidade e não como prova de gosto.
 - Recomendação: favorito pesa 2, assistido com nota pesa conforme a

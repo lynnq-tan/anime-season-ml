@@ -211,7 +211,48 @@ function pesoHistorico(entrada) {
 }
 
 function nomeTag(tag) {
+  if (Array.isArray(tag)) return tag[0];
   return typeof tag === 'string' ? tag : tag?.name;
+}
+
+function decodificarRelacoes(dados) {
+  if (!dados) return null;
+  if (dados.campos_items && Array.isArray(dados.items?.[0])) {
+    dados.items = dados.items.map(linha => Object.fromEntries(
+      dados.campos_items.map((campo, indice) => [campo, linha[indice]])
+    ));
+  }
+  if (dados.vizinhos) {
+    for (const [id, linhas] of Object.entries(dados.vizinhos)) {
+      dados.vizinhos[id] = linhas.map(linha => Array.isArray(linha)
+        ? { id: linha[0], pontos: linha[1], porque: linha[2] }
+        : linha);
+    }
+  }
+  return dados;
+}
+
+function historicoDoCorpus(corpus) {
+  const ordem = { WINTER: 0, SPRING: 1, SUMMER: 2, FALL: 3 };
+  const mapa = new Map();
+  for (const item of corpus) {
+    if (!item.season || !item.season_year) continue;
+    const chave = `${item.season}-${item.season_year}`;
+    if (!mapa.has(chave)) {
+      mapa.set(chave, {
+        season: item.season,
+        season_year: item.season_year,
+        collected_at: '',
+        count: 0,
+        items: []
+      });
+    }
+    const snap = mapa.get(chave);
+    snap.items.push(item);
+    snap.count += 1;
+  }
+  return [...mapa.values()].sort((a, b) =>
+    a.season_year - b.season_year || ordem[a.season] - ordem[b.season]);
 }
 
 function historicoDoUsuario(corpus, favoritos, assistidos) {
@@ -722,17 +763,11 @@ function App() {
   useEffect(() => {
     (async () => {
       try {
-        const lista = await (await fetch('https://api.github.com/repos/lynnq-tan/anime-season-ml/contents/data')).json();
-        const jsons = lista.filter(f => /^(winter|spring|summer|fall)-\d{4}\.json$/.test(f.name))
-          .sort((a, b) => a.name.localeCompare(b.name));
-        const snaps = await Promise.all(jsons.map(async f => await (await fetch(f.download_url)).json()));
-        const ordem = { WINTER: 0, SPRING: 1, SUMMER: 2, FALL: 3 };
-        snaps.sort((a, b) => a.season_year - b.season_year || ordem[a.season] - ordem[b.season]);
-        setHistorico(snaps);
-        try {
-          const resposta = await fetch('data/relacoes.json');
-          if (resposta.ok) setRelacoes(await resposta.json());
-        } catch (e) { setRelacoes(null); }
+        const resposta = await fetch('data/relacoes.json');
+        if (!resposta.ok) throw new Error('data/relacoes.json: ' + resposta.status);
+        const dados = decodificarRelacoes(await resposta.json());
+        setRelacoes(dados);
+        setHistorico(historicoDoCorpus(dados.items || []));
       } catch (e) { setErro(String(e)); }
     })();
   }, []);
@@ -753,7 +788,7 @@ function App() {
       <h1 class="text-3xl font-black">anime-season-ml <span class="text-rosaforte">(♡ω♡)</span></h1>
       <p class="mt-1 text-sm">Lançamentos de anime por estúdio, gênero, faixa etária, tamanho e temporada.</p>
       <p class="mt-2 font-mono text-sm bg-rosaclaro inline-block px-3 py-1 rounded-full">
-        ${snap.season} ${snap.season_year} · ${snap.count} animes · coleta ${snap.collected_at} · ${historico.length} temporadas · ${corpus.length} no corpus
+        ${snap.season} ${snap.season_year} · ${snap.count} animes · corpus ${relacoes?.corpus?.primeira_temporada || ''} a ${relacoes?.corpus?.ultima_temporada || ''} · ${historico.length} temporadas · ${corpus.length} no corpus
       </p>
       <nav class="flex flex-wrap gap-2 mt-4">
         ${PAGINAS.map(([id, rotulo, arquivo]) => html`

@@ -18,6 +18,12 @@ on:
         required: false
         default: ""
         type: string
+      from_season:
+        description: "Temporada inicial do backfill explícito"
+        required: false
+        default: "WINTER"
+        type: choice
+        options: [WINTER, SPRING, SUMMER, FALL]
       skip_existing:
         description: "Pular temporadas já gravadas para retomar"
         required: false
@@ -62,12 +68,13 @@ jobs:
         env:
           BACKFILL_YEARS: ${{ inputs.backfill_years || '0' }}
           FROM_YEAR: ${{ inputs.from_year || '' }}
+          FROM_SEASON: ${{ inputs.from_season || 'WINTER' }}
           SKIP_EXISTING: ${{ inputs.skip_existing }}
         run: |
           set -e
           args=(--delay 2.1)
           if [ -n "$FROM_YEAR" ]; then
-            args+=(--from-season WINTER --from-year "$FROM_YEAR" --season WINTER --year 2027)
+            args+=(--from-season "$FROM_SEASON" --from-year "$FROM_YEAR" --season WINTER --year 2027)
           elif [ "$BACKFILL_YEARS" != "0" ]; then
             args+=(--backfill-years "$BACKFILL_YEARS")
           fi
@@ -79,7 +86,7 @@ jobs:
         if: always()
         run: |
           python src/analyze.py
-          python src/relations.py data 12
+          python src/relations.py data 10
       - name: Prever próxima temporada com o motor em Rust
         if: always()
         run: cargo run --release --manifest-path engine/Cargo.toml -- data/analise.json data/previsao.json
