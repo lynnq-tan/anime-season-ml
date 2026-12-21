@@ -342,7 +342,7 @@ function PaginaPerfil() {
           <div class="flex flex-wrap gap-2">
             <button onClick=${entrarAnonimo}
               class="px-4 py-2 rounded-full bg-rosaclaro border border-rosa/60 font-semibold">Entrar como visitante</button>
-            ${[['google','Google'],['github','GitHub'],['facebook','Facebook'],['discord','Discord']]
+            ${[['google','Google'],['github','GitHub'],['discord','Discord']]
               .map(([id, rotulo]) => html`
               <button onClick=${() => entrarCom(id)}
                 class="px-4 py-2 rounded-full border border-rosa/60 bg-white">${rotulo}</button>`)}
@@ -466,7 +466,11 @@ function App() {
     <footer class="mt-10 pt-5 border-t border-rosa/50 text-sm flex flex-wrap gap-2 justify-between">
       <span>Lynnq-tan com Mateus, doki doki.</span>
       <span>Dados da AniList · coleta e análise semanais via CI · motor em Rust</span>
-      <a class="text-rosaforte font-semibold" href="https://github.com/lynnq-tan/anime-season-ml">Código no GitHub</a>
+      <span class="flex gap-3">
+        <a class="text-rosaforte font-semibold" href="privacidade.html">Privacidade</a>
+        <a class="text-rosaforte font-semibold" href="exclusao-de-dados.html">Exclusão de dados</a>
+        <a class="text-rosaforte font-semibold" href="https://github.com/lynnq-tan/anime-season-ml">Código no GitHub</a>
+      </span>
     </footer>`;
 }
 render(html`<${App} />`, document.getElementById('app'));
