@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacidade · anime-season-ml (♡ω♡)</title>
+<meta name="description" content="Política de privacidade do anime-season-ml: quais dados o site guarda e como pedir a exclusão.">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = { theme: { extend: { colors: {
+  rosa: '#f7a8c4', rosaclaro: '#fde7f0', rosaforte: '#e75480',
+  tinta: '#1a1216', papel: '#fff8fb'
+} } } }
+</script>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="max-w-3xl mx-auto p-6">
+  <header class="mb-6">
+    <h1 class="text-3xl font-black">Privacidade <span class="text-rosaforte">(♡ω♡)</span></h1>
+    <p class="mt-1 text-sm">anime-season-ml · atualizado em 21 de dezembro de 2026</p>
+    <nav class="flex flex-wrap gap-2 mt-4">
+      <a href="index.html" class="px-4 py-2 rounded-full border bg-white border-rosa/60">Visão geral</a>
+      <a href="perfil.html" class="px-4 py-2 rounded-full border bg-white border-rosa/60">Perfil</a>
+      <a href="chat.html" class="px-4 py-2 rounded-full border bg-white border-rosa/60">Chat global</a>
+      <a href="privacidade.html" class="px-4 py-2 rounded-full border bg-rosaforte text-white border-rosaforte">Privacidade</a>
+      <a href="exclusao-de-dados.html" class="px-4 py-2 rounded-full border bg-white border-rosa/60">Exclusão de dados</a>
+    </nav>
+  </header>
+  <main class="bg-white rounded-2xl border border-rosa/50 p-6 shadow-sm space-y-5 text-sm leading-relaxed">
+    <section>
+      <h2 class="font-bold text-lg mb-2">O que é este site</h2>
+      <p>O anime-season-ml é um projeto pessoal de estudo que analisa lançamentos de anime por estúdio, gênero, faixa etária, tamanho e temporada, com dados públicos da AniList. Não é um serviço comercial, não exibe anúncios e não vende dados de ninguém.</p>
+    </section>
+    <section>
+      <h2 class="font-bold text-lg mb-2">Dados que guardamos</h2>
+      <p>Só guardamos dados de quem cria conta ou usa os recursos com login:</p>
+      <ul class="list-disc pl-5 mt-2 space-y-1">
+        <li><strong>Conta:</strong> e-mail e nome de exibição, quando você entra com e-mail e senha ou com um provedor social (Google, GitHub, Facebook ou Discord). A senha nunca fica visível para nós, quem cuida dela é o Supabase Auth.</li>
+        <li><strong>Conta de visitante:</strong> um identificador anônimo, sem e-mail nem senha, criado só para salvar seus favoritos.</li>
+        <li><strong>Favoritos e assistidos:</strong> os animes que você marca, ligados à sua conta, usados para gerar suas recomendações.</li>
+        <li><strong>Chat global:</strong> o nome de exibição e as mensagens que você envia. Mensagem de chat é pública para quem abrir a página, então não envie dados pessoais nela.</li>
+      </ul>
+      <p class="mt-2">Quem só navega pelas páginas de análise, sem login, não tem dado pessoal guardado por nós.</p>
+    </section>
+    <section>
+      <h2 class="font-bold text-lg mb-2">Onde os dados ficam</h2>
+      <p>Conta, favoritos, assistidos e mensagens ficam no Supabase, com regras de acesso por usuário (Row Level Security): cada pessoa só vê e altera os próprios favoritos e assistidos. O site é hospedado no GitHub Pages. O navegador guarda a sessão de login no armazenamento local do seu próprio aparelho, para você não precisar entrar toda vez.</p>
+    </section>
+    <section>
+      <h2 class="font-bold text-lg mb-2">Login social</h2>
+      <p>Quando você entra com Google, GitHub, Facebook ou Discord, recebemos do provedor apenas o básico para criar sua conta aqui: identificador, nome de exibição e e-mail, quando o provedor o compartilha. Não pedimos acesso às suas publicações, amigos, fotos ou qualquer outra coisa, e não publicamos nada em seu nome.</p>
+    </section>
+    <section>
+      <h2 class="font-bold text-lg mb-2">O que não fazemos</h2>
+      <ul class="list-disc pl-5 mt-2 space-y-1">
+        <li>Não vendemos nem alugamos dados pessoais.</li>
+        <li>Não usamos os dados para anúncios.</li>
+        <li>Não rastreamos sua navegação em outros sites.</li>
+      </ul>
+    </section>
+    <section>
+      <h2 class="font-bold text-lg mb-2">Seus direitos e exclusão</h2>
+      <p>Você pode pedir a exclusão da sua conta e dos dados ligados a ela a qualquer momento. O passo a passo está na página de <a class="text-rosaforte font-semibold" href="exclusao-de-dados.html">exclusão de dados</a>. Favoritos e assistidos você também apaga direto na página de Recomendação, desmarcando os títulos.</p>
+    </section>
+    <section>
+      <h2 class="font-bold text-lg mb-2">Contato</h2>
+      <p>Dúvidas sobre privacidade podem ser abertas como issue no repositório do projeto: <a class="text-rosaforte font-semibold" href="https://github.com/lynnq-tan/anime-season-ml">github.com/lynnq-tan/anime-season-ml</a>.</p>
+    </section>
+  </main>
+  <footer class="mt-10 pt-5 border-t border-rosa/50 text-sm flex flex-wrap gap-2 justify-between">
+    <span>Lynnq-tan com Mateus, doki doki.</span>
+    <a class="text-rosaforte font-semibold" href="https://github.com/lynnq-tan/anime-season-ml">Código no GitHub</a>
+  </footer>
+</div>
+</body>
+</html>
