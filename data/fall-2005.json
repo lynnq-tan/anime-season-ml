@@ -1,0 +1,6448 @@
+{
+  "collected_at": "2026-12-21",
+  "season": "FALL",
+  "season_year": 2005,
+  "count": 81,
+  "items": [
+    {
+      "id": 457,
+      "title_romaji": "Mushishi",
+      "title_english": "MUSHI-SHI",
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "TV",
+      "episodes": 26,
+      "duration_min": 25,
+      "genres": [
+        "Adventure",
+        "Fantasy",
+        "Mystery",
+        "Psychological",
+        "Slice of Life",
+        "Supernatural"
+      ],
+      "tags": [
+        {
+          "name": "Environmental",
+          "rank": 98,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Iyashikei",
+          "rank": 96,
+          "category": "Theme-Slice of Life"
+        },
+        {
+          "name": "Youkai",
+          "rank": 94,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Mythology",
+          "rank": 91,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Episodic",
+          "rank": 89,
+          "category": "Technical"
+        },
+        {
+          "name": "Philosophy",
+          "rank": 88,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Travel",
+          "rank": 85,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Rural",
+          "rank": 83,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 80,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Outdoor Activities",
+          "rank": 77,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Exorcism",
+          "rank": 75,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Seinen",
+          "rank": 70,
+          "category": "Demographic"
+        },
+        {
+          "name": "Tragedy",
+          "rank": 70,
+          "category": "Theme-Drama"
+        },
+        {
+          "name": "Eco-Horror",
+          "rank": 70,
+          "category": "Theme-Drama"
+        },
+        {
+          "name": "Historical",
+          "rank": 61,
+          "category": "Setting-Time"
+        },
+        {
+          "name": "Urban Fantasy",
+          "rank": 60,
+          "category": "Setting-Universe"
+        },
+        {
+          "name": "Animals",
+          "rank": 60,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Wilderness",
+          "rank": 60,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Snowscape",
+          "rank": 53,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Primarily Adult Cast",
+          "rank": 50,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Coastal",
+          "rank": 48,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Cult",
+          "rank": 43,
+          "category": "Theme-Other-Organisations"
+        },
+        {
+          "name": "Monster Girl",
+          "rank": 20,
+          "category": "Cast-Traits"
+        }
+      ],
+      "relations": [
+        {
+          "id": 20526,
+          "relation": "SEQUEL",
+          "title_romaji": "Mushishi: Hihamukage",
+          "format": "SPECIAL",
+          "season": "WINTER",
+          "season_year": 2014
+        }
+      ],
+      "is_adult": false,
+      "average_score": 85,
+      "popularity": 199879,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 10,
+        "day": 23
+      },
+      "studios": [
+        "Artland"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 355,
+      "title_romaji": "Shakugan no Shana",
+      "title_english": "Shakugan no Shana",
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "TV",
+      "episodes": 24,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Fantasy",
+        "Romance",
+        "Supernatural"
+      ],
+      "tags": [
+        {
+          "name": "Super Power",
+          "rank": 97,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Urban Fantasy",
+          "rank": 92,
+          "category": "Setting-Universe"
+        },
+        {
+          "name": "Tsundere",
+          "rank": 85,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Love Triangle",
+          "rank": 78,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 74,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Religion",
+          "rank": 70,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "School",
+          "rank": 68,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Kuudere",
+          "rank": 60,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Primarily Teen Cast",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Swordplay",
+          "rank": 55,
+          "category": "Theme-Action"
+        },
+        {
+          "name": "Kaiju",
+          "rank": 40,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Heterosexual",
+          "rank": 20,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Primarily Adult Cast",
+          "rank": 10,
+          "category": "Cast-Main Cast"
+        }
+      ],
+      "relations": [
+        {
+          "id": 2787,
+          "relation": "SEQUEL",
+          "title_romaji": "Shakugan no Shana II (Second)",
+          "format": "TV",
+          "season": "FALL",
+          "season_year": 2007
+        },
+        {
+          "id": 1531,
+          "relation": "SIDE_STORY",
+          "title_romaji": "Shakugan no Shana Special: Koi to Onsen no Kougai Gakushuu!",
+          "format": "SPECIAL",
+          "season": "WINTER",
+          "season_year": 2006
+        },
+        {
+          "id": 6330,
+          "relation": "SIDE_STORY",
+          "title_romaji": "Shakugan no Shana: Naze Nani Shana",
+          "format": "SPECIAL",
+          "season": "WINTER",
+          "season_year": 2006
+        },
+        {
+          "id": 6628,
+          "relation": "CHARACTER",
+          "title_romaji": "Dengeki Bunko MOVIE FESTIVAL - Special Opening Animation (2007)",
+          "format": "SPECIAL",
+          "season": "SPRING",
+          "season_year": 2007
+        },
+        {
+          "id": 1066,
+          "relation": "SIDE_STORY",
+          "title_romaji": "Shakugan no Shana Specials",
+          "format": "SPECIAL",
+          "season": "WINTER",
+          "season_year": 2006
+        },
+        {
+          "id": 1815,
+          "relation": "ALTERNATIVE",
+          "title_romaji": "Shakugan no Shana Movie",
+          "format": "MOVIE",
+          "season": "SPRING",
+          "season_year": 2007
+        }
+      ],
+      "is_adult": false,
+      "average_score": 70,
+      "popularity": 98784,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 10,
+        "day": 6
+      },
+      "studios": [
+        "J.C.STAFF"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 228,
+      "title_romaji": "Jigoku Shoujo",
+      "title_english": "Hell Girl",
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "TV",
+      "episodes": 26,
+      "duration_min": 25,
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery",
+        "Psychological",
+        "Supernatural"
+      ],
+      "tags": [
+        {
+          "name": "Revenge",
+          "rank": 96,
+          "category": "Theme-Drama"
+        },
+        {
+          "name": "Tragedy",
+          "rank": 82,
+          "category": "Theme-Drama"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 82,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Bullying",
+          "rank": 82,
+          "category": "Theme-Drama"
+        },
+        {
+          "name": "Episodic",
+          "rank": 82,
+          "category": "Technical"
+        },
+        {
+          "name": "Afterlife",
+          "rank": 80,
+          "category": "Setting-Universe"
+        },
+        {
+          "name": "Ghost",
+          "rank": 79,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Urban",
+          "rank": 79,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Curses",
+          "rank": 79,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Oiran",
+          "rank": 77,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Detective",
+          "rank": 76,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Crime",
+          "rank": 72,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Conspiracy",
+          "rank": 66,
+          "category": "Theme-Drama"
+        },
+        {
+          "name": "Cosmic Horror",
+          "rank": 63,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "School",
+          "rank": 60,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Gore",
+          "rank": 60,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Rural",
+          "rank": 60,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Aliens",
+          "rank": 46,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Circus",
+          "rank": 40,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Kuudere",
+          "rank": 36,
+          "category": "Cast-Traits"
+        }
+      ],
+      "relations": [
+        {
+          "id": 1594,
+          "relation": "SEQUEL",
+          "title_romaji": "Jigoku Shoujo: Futakomori",
+          "format": "TV",
+          "season": "FALL",
+          "season_year": 2006
+        }
+      ],
+      "is_adult": false,
+      "average_score": 72,
+      "popularity": 78804,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 10,
+        "day": 5
+      },
+      "studios": [
+        "Studio DEEN"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 150,
+      "title_romaji": "BLOOD+",
+      "title_english": "Blood+",
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "TV",
+      "episodes": 50,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Drama",
+        "Horror",
+        "Mystery",
+        "Supernatural"
+      ],
+      "tags": [
+        {
+          "name": "Vampire",
+          "rank": 97,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 92,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Swordplay",
+          "rank": 83,
+          "category": "Theme-Action"
+        },
+        {
+          "name": "Demons",
+          "rank": 80,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Found Family",
+          "rank": 80,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Foreign",
+          "rank": 79,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Urban Fantasy",
+          "rank": 79,
+          "category": "Setting-Universe"
+        },
+        {
+          "name": "Gore",
+          "rank": 77,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Super Power",
+          "rank": 72,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Amnesia",
+          "rank": 70,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Military",
+          "rank": 60,
+          "category": "Theme-Other-Organisations"
+        },
+        {
+          "name": "Ensemble Cast",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Primarily Adult Cast",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Guns",
+          "rank": 60,
+          "category": "Theme-Action"
+        },
+        {
+          "name": "Shapeshifting",
+          "rank": 60,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Travel",
+          "rank": 60,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Heterosexual",
+          "rank": 53,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "War",
+          "rank": 46,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "School",
+          "rank": 40,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Time Skip",
+          "rank": 40,
+          "category": "Setting-Time"
+        }
+      ],
+      "relations": [
+        {
+          "id": 405,
+          "relation": "ALTERNATIVE",
+          "title_romaji": "BLOOD THE LAST VAMPIRE",
+          "format": "MOVIE",
+          "season": "FALL",
+          "season_year": 2000
+        },
+        {
+          "id": 10490,
+          "relation": "OTHER",
+          "title_romaji": "BLOOD-C",
+          "format": "TV",
+          "season": "SUMMER",
+          "season_year": 2011
+        },
+        {
+          "id": 10681,
+          "relation": "OTHER",
+          "title_romaji": "BLOOD-C: The Last Dark",
+          "format": "MOVIE",
+          "season": "SPRING",
+          "season_year": 2012
+        }
+      ],
+      "is_adult": false,
+      "average_score": 74,
+      "popularity": 69703,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 10,
+        "day": 8
+      },
+      "studios": [
+        "Production I.G"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 322,
+      "title_romaji": "Paradise Kiss",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance",
+        "Slice of Life"
+      ],
+      "tags": [
+        {
+          "name": "Coming of Age",
+          "rank": 95,
+          "category": "Theme-Drama"
+        },
+        {
+          "name": "Fashion",
+          "rank": 94,
+          "category": "Theme-Arts"
+        },
+        {
+          "name": "Josei",
+          "rank": 86,
+          "category": "Demographic"
+        },
+        {
+          "name": "Makeup",
+          "rank": 86,
+          "category": "Theme-Arts"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 83,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Ensemble Cast",
+          "rank": 81,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Modeling",
+          "rank": 77,
+          "category": "Theme-Arts"
+        },
+        {
+          "name": "Heterosexual",
+          "rank": 67,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "School",
+          "rank": 62,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "School Club",
+          "rank": 58,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Transgender",
+          "rank": 57,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "LGBTQ+ Themes",
+          "rank": 56,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Bisexual",
+          "rank": 46,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Mixed Media",
+          "rank": 46,
+          "category": "Technical"
+        },
+        {
+          "name": "Crafts",
+          "rank": 20,
+          "category": "Theme-Arts"
+        }
+      ],
+      "relations": [
+        {
+          "id": 852,
+          "relation": "CHARACTER",
+          "title_romaji": "Gokinjo Monogatari",
+          "format": "TV",
+          "season": "FALL",
+          "season_year": 1995
+        }
+      ],
+      "is_adult": false,
+      "average_score": 78,
+      "popularity": 65431,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 10,
+        "day": 13
+      },
+      "studios": [
+        "MADHOUSE"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 477,
+      "title_romaji": "ARIA The ANIMATION",
+      "title_english": "ARIA The ANIMATION",
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "TV",
+      "episodes": 13,
+      "duration_min": 24,
+      "genres": [
+        "Fantasy",
+        "Sci-Fi",
+        "Slice of Life"
+      ],
+      "tags": [
+        {
+          "name": "Ships",
+          "rank": 98,
+          "category": "Theme-Other-Vehicle"
+        },
+        {
+          "name": "Iyashikei",
+          "rank": 97,
+          "category": "Theme-Slice of Life"
+        },
+        {
+          "name": "Work",
+          "rank": 91,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Philosophy",
+          "rank": 86,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 84,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Primarily Female Cast",
+          "rank": 83,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Foreign",
+          "rank": 81,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Ensemble Cast",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Environmental",
+          "rank": 79,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Episodic",
+          "rank": 77,
+          "category": "Technical"
+        },
+        {
+          "name": "Urban Fantasy",
+          "rank": 76,
+          "category": "Setting-Universe"
+        },
+        {
+          "name": "Coastal",
+          "rank": 73,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Urban",
+          "rank": 70,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Primarily Teen Cast",
+          "rank": 65,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Cute Girls Doing Cute Things",
+          "rank": 61,
+          "category": "Theme-Slice of Life"
+        },
+        {
+          "name": "Space",
+          "rank": 58,
+          "category": "Setting-Universe"
+        },
+        {
+          "name": "Animals",
+          "rank": 56,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Kuudere",
+          "rank": 56,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Chibi",
+          "rank": 46,
+          "category": "Theme-Other"
+        }
+      ],
+      "relations": [
+        {
+          "id": 962,
+          "relation": "SEQUEL",
+          "title_romaji": "ARIA The NATURAL",
+          "format": "TV",
+          "season": "SPRING",
+          "season_year": 2006
+        }
+      ],
+      "is_adult": false,
+      "average_score": 76,
+      "popularity": 57728,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 10,
+        "day": 6
+      },
+      "studios": [
+        "Hal Film Maker"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 68,
+      "title_romaji": "Black Cat",
+      "title_english": "Black Cat",
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "TV",
+      "episodes": 23,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Sci-Fi"
+      ],
+      "tags": [
+        {
+          "name": "Super Power",
+          "rank": 95,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Assassins",
+          "rank": 92,
+          "category": "Theme-Other-Organisations"
+        },
+        {
+          "name": "Guns",
+          "rank": 90,
+          "category": "Theme-Action"
+        },
+        {
+          "name": "Revenge",
+          "rank": 90,
+          "category": "Theme-Drama"
+        },
+        {
+          "name": "Primarily Adult Cast",
+          "rank": 65,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Shounen",
+          "rank": 60,
+          "category": "Demographic"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Kuudere",
+          "rank": 50,
+          "category": "Cast-Traits"
+        }
+      ],
+      "relations": [
+        {
+          "id": 2589,
+          "relation": "SIDE_STORY",
+          "title_romaji": "Black Cat: Toozakaru Neko",
+          "format": "OVA",
+          "season": "SUMMER",
+          "season_year": 2006
+        }
+      ],
+      "is_adult": false,
+      "average_score": 71,
+      "popularity": 44210,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 10,
+        "day": 6
+      },
+      "studios": [
+        "GONZO"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 658,
+      "title_romaji": "Touhai Densetsu Akagi: Yami ni Maiorita Tensai",
+      "title_english": "Akagi",
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "TV",
+      "episodes": 26,
+      "duration_min": 23,
+      "genres": [
+        "Psychological",
+        "Sports",
+        "Thriller"
+      ],
+      "tags": [
+        {
+          "name": "Gambling",
+          "rank": 100,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Mahjong",
+          "rank": 99,
+          "category": "Theme-Game-Card & Board Game"
+        },
+        {
+          "name": "Noir",
+          "rank": 84,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Seinen",
+          "rank": 78,
+          "category": "Demographic"
+        },
+        {
+          "name": "Anti-Hero",
+          "rank": 72,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Historical",
+          "rank": 66,
+          "category": "Setting-Time"
+        },
+        {
+          "name": "Time Skip",
+          "rank": 65,
+          "category": "Setting-Time"
+        },
+        {
+          "name": "Crime",
+          "rank": 65,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Police",
+          "rank": 60,
+          "category": "Theme-Other-Organisations"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Primarily Adult Cast",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Yakuza",
+          "rank": 60,
+          "category": "Theme-Other-Organisations"
+        }
+      ],
+      "relations": [
+        {
+          "id": 139044,
+          "relation": "CHARACTER",
+          "title_romaji": "Jongtama PV",
+          "format": "SPECIAL",
+          "season": null,
+          "season_year": null
+        }
+      ],
+      "is_adult": false,
+      "average_score": 77,
+      "popularity": 31738,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 10,
+        "day": 4
+      },
+      "studios": [
+        "MADHOUSE",
+        "DR Movie"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 317,
+      "title_romaji": "Final Fantasy VII: Advent Children",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 101,
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Sci-Fi"
+      ],
+      "tags": [
+        {
+          "name": "Super Power",
+          "rank": 79,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Full CGI",
+          "rank": 79,
+          "category": "Technical"
+        },
+        {
+          "name": "CGI",
+          "rank": 79,
+          "category": "Technical"
+        },
+        {
+          "name": "Cyberpunk",
+          "rank": 79,
+          "category": "Theme-Sci-Fi"
+        },
+        {
+          "name": "Guns",
+          "rank": 79,
+          "category": "Theme-Action"
+        },
+        {
+          "name": "Swordplay",
+          "rank": 70,
+          "category": "Theme-Action"
+        },
+        {
+          "name": "Dragons",
+          "rank": 60,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Video Games",
+          "rank": 54,
+          "category": "Theme-Game"
+        },
+        {
+          "name": "Motorcycles",
+          "rank": 40,
+          "category": "Theme-Other-Vehicle"
+        }
+      ],
+      "relations": [
+        {
+          "id": 408,
+          "relation": "PREQUEL",
+          "title_romaji": "Final Fantasy VII: Last Order",
+          "format": "OVA",
+          "season": "FALL",
+          "season_year": 2005
+        },
+        {
+          "id": 6151,
+          "relation": "SIDE_STORY",
+          "title_romaji": "Final Fantasy VII: On the Way to a Smile - Episode: Denzel",
+          "format": "OVA",
+          "season": "SPRING",
+          "season_year": 2009
+        },
+        {
+          "id": 6152,
+          "relation": "SUMMARY",
+          "title_romaji": "Final Fantasy VII: Advent Children - Venice Film Festival Footage",
+          "format": "SPECIAL",
+          "season": "FALL",
+          "season_year": 2005
+        },
+        {
+          "id": 2952,
+          "relation": "ALTERNATIVE",
+          "title_romaji": "Final Fantasy VII: Advent Children Complete",
+          "format": "MOVIE",
+          "season": "SPRING",
+          "season_year": 2009
+        },
+        {
+          "id": 156571,
+          "relation": "CHARACTER",
+          "title_romaji": "Dongitsune Season 2",
+          "format": "SPECIAL",
+          "season": null,
+          "season_year": null
+        }
+      ],
+      "is_adult": false,
+      "average_score": 72,
+      "popularity": 29502,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 9,
+        "day": 14
+      },
+      "studios": [],
+      "source": "VIDEO_GAME",
+      "country": "JP"
+    },
+    {
+      "id": 469,
+      "title_romaji": "Karin",
+      "title_english": "Karin: Chibi Vampire",
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "TV",
+      "episodes": 24,
+      "duration_min": 23,
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Supernatural"
+      ],
+      "tags": [
+        {
+          "name": "Vampire",
+          "rank": 100,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "School",
+          "rank": 85,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Heterosexual",
+          "rank": 79,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Shounen",
+          "rank": 66,
+          "category": "Demographic"
+        },
+        {
+          "name": "Memory Manipulation",
+          "rank": 60,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Kuudere",
+          "rank": 33,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Love Triangle",
+          "rank": 20,
+          "category": "Theme-Romance"
+        }
+      ],
+      "relations": [],
+      "is_adult": false,
+      "average_score": 67,
+      "popularity": 28206,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 11,
+        "day": 3
+      },
+      "studios": [
+        "J.C.STAFF"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 584,
+      "title_romaji": "Noein: Mou Hitori no Kimi e",
+      "title_english": "Noein: To Your Other Self",
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "TV",
+      "episodes": 24,
+      "duration_min": 25,
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Psychological",
+        "Sci-Fi",
+        "Slice of Life"
+      ],
+      "tags": [
+        {
+          "name": "Time Manipulation",
+          "rank": 100,
+          "category": "Theme-Sci-Fi"
+        },
+        {
+          "name": "Alternate Universe",
+          "rank": 88,
+          "category": "Setting-Universe"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 84,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Coming of Age",
+          "rank": 80,
+          "category": "Theme-Drama"
+        },
+        {
+          "name": "Super Power",
+          "rank": 70,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Post-Apocalyptic",
+          "rank": 70,
+          "category": "Setting-Universe"
+        },
+        {
+          "name": "Lost Civilization",
+          "rank": 66,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "CGI",
+          "rank": 63,
+          "category": "Technical"
+        }
+      ],
+      "relations": [],
+      "is_adult": false,
+      "average_score": 71,
+      "popularity": 25471,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 10,
+        "day": 12
+      },
+      "studios": [
+        "Satelight"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 65,
+      "title_romaji": "Rozen Maiden: Träumend",
+      "title_english": "Rozen Maiden: Dreaming",
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Supernatural"
+      ],
+      "tags": [
+        {
+          "name": "Battle Royale",
+          "rank": 88,
+          "category": "Theme-Action"
+        },
+        {
+          "name": "Magic",
+          "rank": 85,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Family Life",
+          "rank": 79,
+          "category": "Theme-Slice of Life"
+        },
+        {
+          "name": "Ensemble Cast",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Urban Fantasy",
+          "rank": 79,
+          "category": "Setting-Universe"
+        },
+        {
+          "name": "Urban",
+          "rank": 79,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Found Family",
+          "rank": 79,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Anthropomorphism",
+          "rank": 79,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Seinen",
+          "rank": 73,
+          "category": "Demographic"
+        },
+        {
+          "name": "Primarily Female Cast",
+          "rank": 70,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Hikikomori",
+          "rank": 60,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Rehabilitation",
+          "rank": 60,
+          "category": "Theme-Drama"
+        },
+        {
+          "name": "Ojou-sama",
+          "rank": 60,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "School",
+          "rank": 50,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Tsundere",
+          "rank": 44,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Kuudere",
+          "rank": 40,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Super Power",
+          "rank": 33,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Cute Girls Doing Cute Things",
+          "rank": 20,
+          "category": "Theme-Slice of Life"
+        }
+      ],
+      "relations": [
+        {
+          "id": 64,
+          "relation": "PREQUEL",
+          "title_romaji": "Rozen Maiden",
+          "format": "TV",
+          "season": "FALL",
+          "season_year": 2004
+        },
+        {
+          "id": 18041,
+          "relation": "SEQUEL",
+          "title_romaji": "Rozen Maiden (2013)",
+          "format": "TV",
+          "season": "SUMMER",
+          "season_year": 2013
+        },
+        {
+          "id": 1719,
+          "relation": "SIDE_STORY",
+          "title_romaji": "Rozen Maiden: Ouvertüre",
+          "format": "SPECIAL",
+          "season": "WINTER",
+          "season_year": 2006
+        }
+      ],
+      "is_adult": false,
+      "average_score": 73,
+      "popularity": 17774,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 10,
+        "day": 21
+      },
+      "studios": [
+        "Nomad"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 77,
+      "title_romaji": "Mahou Shoujo Lyrical Nanoha A's",
+      "title_english": "Magical Girl Lyrical Nanoha A's",
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "TV",
+      "episodes": 13,
+      "duration_min": 25,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Fantasy",
+        "Mahou Shoujo"
+      ],
+      "tags": [
+        {
+          "name": "Magic",
+          "rank": 97,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 96,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Henshin",
+          "rank": 95,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Urban Fantasy",
+          "rank": 94,
+          "category": "Setting-Universe"
+        },
+        {
+          "name": "Primarily Female Cast",
+          "rank": 90,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Primarily Child Cast",
+          "rank": 88,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Super Power",
+          "rank": 85,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Swordplay",
+          "rank": 79,
+          "category": "Theme-Action"
+        },
+        {
+          "name": "Space",
+          "rank": 79,
+          "category": "Setting-Universe"
+        },
+        {
+          "name": "Kemonomimi",
+          "rank": 79,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Animals",
+          "rank": 79,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Urban",
+          "rank": 79,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Shapeshifting",
+          "rank": 79,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Spearplay",
+          "rank": 79,
+          "category": "Theme-Action"
+        },
+        {
+          "name": "Orphan",
+          "rank": 79,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Coastal",
+          "rank": 79,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Military",
+          "rank": 73,
+          "category": "Theme-Other-Organisations"
+        },
+        {
+          "name": "Archery",
+          "rank": 70,
+          "category": "Theme-Action"
+        },
+        {
+          "name": "Desert",
+          "rank": 70,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Tragedy",
+          "rank": 64,
+          "category": "Theme-Drama"
+        },
+        {
+          "name": "Yuri",
+          "rank": 62,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Ships",
+          "rank": 56,
+          "category": "Theme-Other-Vehicle"
+        },
+        {
+          "name": "Kuudere",
+          "rank": 55,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Adoption",
+          "rank": 52,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Nudity",
+          "rank": 50,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Ojou-sama",
+          "rank": 45,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Politics",
+          "rank": 40,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Heterosexual",
+          "rank": 33,
+          "category": "Theme-Romance"
+        }
+      ],
+      "relations": [
+        {
+          "id": 76,
+          "relation": "PREQUEL",
+          "title_romaji": "Mahou Shoujo Lyrical Nanoha",
+          "format": "TV",
+          "season": "FALL",
+          "season_year": 2004
+        },
+        {
+          "id": 1915,
+          "relation": "SEQUEL",
+          "title_romaji": "Mahou Shoujo Lyrical Nanoha StrikerS",
+          "format": "TV",
+          "season": "SPRING",
+          "season_year": 2007
+        },
+        {
+          "id": 10153,
+          "relation": "ALTERNATIVE",
+          "title_romaji": "Mahou Shoujo Lyrical Nanoha: The MOVIE 2nd A's",
+          "format": "MOVIE",
+          "season": "SUMMER",
+          "season_year": 2012
+        },
+        {
+          "id": 108729,
+          "relation": "SIDE_STORY",
+          "title_romaji": "Mahou Shoujo Lyrical Nanoha A's: Picture Drama - Iryou Shoujo Medical Shamal Second Cour",
+          "format": "SPECIAL",
+          "season": "FALL",
+          "season_year": 2014
+        }
+      ],
+      "is_adult": false,
+      "average_score": 78,
+      "popularity": 16427,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 10,
+        "day": 2
+      },
+      "studios": [
+        "Seven Arcs"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 2951,
+      "title_romaji": "Gintama: Jump Festa 2005 Special",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "SPECIAL",
+      "episodes": 1,
+      "duration_min": 32,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Sci-Fi"
+      ],
+      "tags": [
+        {
+          "name": "Parody",
+          "rank": 79,
+          "category": "Theme-Comedy"
+        },
+        {
+          "name": "Swordplay",
+          "rank": 79,
+          "category": "Theme-Action"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Ensemble Cast",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Samurai",
+          "rank": 79,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Anachronism",
+          "rank": 79,
+          "category": "Setting-Time"
+        },
+        {
+          "name": "Historical",
+          "rank": 50,
+          "category": "Setting-Time"
+        },
+        {
+          "name": "Shounen",
+          "rank": 20,
+          "category": "Demographic"
+        },
+        {
+          "name": "Kuudere",
+          "rank": 20,
+          "category": "Cast-Traits"
+        }
+      ],
+      "relations": [
+        {
+          "id": 918,
+          "relation": "PARENT",
+          "title_romaji": "Gintama",
+          "format": "TV",
+          "season": "SPRING",
+          "season_year": 2006
+        }
+      ],
+      "is_adult": false,
+      "average_score": 77,
+      "popularity": 13512,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 9,
+        "day": 24
+      },
+      "studios": [],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 3466,
+      "title_romaji": "Kino no Tabi: the Beautiful World - Tou no Kuni: Free Lance",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "OVA",
+      "episodes": 1,
+      "duration_min": 14,
+      "genres": [
+        "Adventure",
+        "Fantasy",
+        "Psychological"
+      ],
+      "tags": [
+        {
+          "name": "Foreign",
+          "rank": 79,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Philosophy",
+          "rank": 79,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Urban",
+          "rank": 79,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 73,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Agender",
+          "rank": 66,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Motorcycles",
+          "rank": 64,
+          "category": "Theme-Other-Vehicle"
+        },
+        {
+          "name": "Kuudere",
+          "rank": 60,
+          "category": "Cast-Traits"
+        }
+      ],
+      "relations": [
+        {
+          "id": 486,
+          "relation": "PARENT",
+          "title_romaji": "Kino no Tabi: the Beautiful World",
+          "format": "TV",
+          "season": "SPRING",
+          "season_year": 2003
+        }
+      ],
+      "is_adult": false,
+      "average_score": 73,
+      "popularity": 13279,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 10,
+        "day": 19
+      },
+      "studios": [
+        "A.C.G.T."
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 408,
+      "title_romaji": "Final Fantasy VII: Last Order",
+      "title_english": "Final Fantasy VII: Last Order",
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "OVA",
+      "episodes": 1,
+      "duration_min": 25,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Sci-Fi"
+      ],
+      "tags": [
+        {
+          "name": "Swordplay",
+          "rank": 79,
+          "category": "Theme-Action"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Primarily Male Cast",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Cyberpunk",
+          "rank": 79,
+          "category": "Theme-Sci-Fi"
+        },
+        {
+          "name": "Guns",
+          "rank": 60,
+          "category": "Theme-Action"
+        },
+        {
+          "name": "Motorcycles",
+          "rank": 60,
+          "category": "Theme-Other-Vehicle"
+        },
+        {
+          "name": "Fugitive",
+          "rank": 60,
+          "category": "Theme-Action"
+        },
+        {
+          "name": "Military",
+          "rank": 40,
+          "category": "Theme-Other-Organisations"
+        }
+      ],
+      "relations": [
+        {
+          "id": 317,
+          "relation": "SEQUEL",
+          "title_romaji": "Final Fantasy VII: Advent Children",
+          "format": "MOVIE",
+          "season": "FALL",
+          "season_year": 2005
+        }
+      ],
+      "is_adult": false,
+      "average_score": 68,
+      "popularity": 9980,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 9,
+        "day": 14
+      },
+      "studios": [
+        "MADHOUSE"
+      ],
+      "source": "VIDEO_GAME",
+      "country": "JP"
+    },
+    {
+      "id": 99,
+      "title_romaji": "Mai-Otome",
+      "title_english": "My-Otome",
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "TV",
+      "episodes": 26,
+      "duration_min": 24,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Fantasy"
+      ],
+      "tags": [
+        {
+          "name": "Female Protagonist",
+          "rank": 80,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Magic",
+          "rank": 79,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Henshin",
+          "rank": 75,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Primarily Female Cast",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Kuudere",
+          "rank": 60,
+          "category": "Cast-Traits"
+        }
+      ],
+      "relations": [
+        {
+          "id": 3268,
+          "relation": "PREQUEL",
+          "title_romaji": "Mai-Otome 0: S.ifr",
+          "format": "OVA",
+          "season": "WINTER",
+          "season_year": 2008
+        },
+        {
+          "id": 1609,
+          "relation": "SEQUEL",
+          "title_romaji": "Mai-Otome ZWEI",
+          "format": "OVA",
+          "season": "FALL",
+          "season_year": 2006
+        },
+        {
+          "id": 1659,
+          "relation": "SIDE_STORY",
+          "title_romaji": "Mai-Otome Specials",
+          "format": "SPECIAL",
+          "season": "WINTER",
+          "season_year": 2006
+        },
+        {
+          "id": 8518,
+          "relation": "SIDE_STORY",
+          "title_romaji": "Mai-Otome Special: Otome no Inori",
+          "format": "SPECIAL",
+          "season": "SPRING",
+          "season_year": 2010
+        },
+        {
+          "id": 98,
+          "relation": "ALTERNATIVE",
+          "title_romaji": "Mai-HiME",
+          "format": "TV",
+          "season": "FALL",
+          "season_year": 2004
+        }
+      ],
+      "is_adult": false,
+      "average_score": 69,
+      "popularity": 9131,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 10,
+        "day": 7
+      },
+      "studios": [
+        "Sunrise"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 476,
+      "title_romaji": "Ginban Kaleidoscope",
+      "title_english": "Skating Rink Kaleidoscope",
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Drama",
+        "Romance",
+        "Sports",
+        "Supernatural"
+      ],
+      "tags": [
+        {
+          "name": "Ghost",
+          "rank": 90,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Ice Sports",
+          "rank": 87,
+          "category": "Theme-Game-Sport"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Urban Fantasy",
+          "rank": 79,
+          "category": "Setting-Universe"
+        },
+        {
+          "name": "Dissociative Identities",
+          "rank": 79,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Primarily Teen Cast",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 53,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Aviation",
+          "rank": 33,
+          "category": "Theme-Other-Vehicle"
+        },
+        {
+          "name": "Conspiracy",
+          "rank": 25,
+          "category": "Theme-Drama"
+        },
+        {
+          "name": "School",
+          "rank": 20,
+          "category": "Setting-Scene"
+        }
+      ],
+      "relations": [],
+      "is_adult": false,
+      "average_score": 69,
+      "popularity": 8593,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 10,
+        "day": 9
+      },
+      "studios": [
+        "Karaku"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 2449,
+      "title_romaji": "Koukaku Kidoutai: Stand Alone Complex - The Laughing Man",
+      "title_english": "Ghost in the Shell: Stand Alone Complex - The Laughing Man",
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "OVA",
+      "episodes": 1,
+      "duration_min": 160,
+      "genres": [
+        "Action",
+        "Mecha",
+        "Mystery",
+        "Psychological",
+        "Sci-Fi"
+      ],
+      "tags": [
+        {
+          "name": "Police",
+          "rank": 79,
+          "category": "Theme-Other-Organisations"
+        },
+        {
+          "name": "Cyberpunk",
+          "rank": 79,
+          "category": "Theme-Sci-Fi"
+        },
+        {
+          "name": "Guns",
+          "rank": 79,
+          "category": "Theme-Action"
+        },
+        {
+          "name": "Real Robot",
+          "rank": 79,
+          "category": "Theme-Sci-Fi-Mecha"
+        },
+        {
+          "name": "Philosophy",
+          "rank": 79,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Artificial Intelligence",
+          "rank": 79,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 73,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Seinen",
+          "rank": 66,
+          "category": "Demographic"
+        },
+        {
+          "name": "Primarily Adult Cast",
+          "rank": 66,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Kuudere",
+          "rank": 60,
+          "category": "Cast-Traits"
+        }
+      ],
+      "relations": [
+        {
+          "id": 2448,
+          "relation": "SEQUEL",
+          "title_romaji": "Koukaku Kidoutai S.A.C. 2nd GIG Individual Eleven",
+          "format": "OVA",
+          "season": "WINTER",
+          "season_year": 2006
+        },
+        {
+          "id": 10947,
+          "relation": "SIDE_STORY",
+          "title_romaji": "Koukaku Kidoutai: Stand Alone Complex - The Laughing Man - Tachikoma no Hibi",
+          "format": "SPECIAL",
+          "season": "FALL",
+          "season_year": 2005
+        }
+      ],
+      "is_adult": false,
+      "average_score": 76,
+      "popularity": 8409,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 9,
+        "day": 23
+      },
+      "studios": [
+        "Production I.G"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 2020,
+      "title_romaji": "ONE PIECE: Nenmatsu Tokubetsu Kikaku! Mugiwara no Luffy Oyabun Torimonochou",
+      "title_english": "One Piece Special: The Detective Memoirs of Chief Straw Hat Luffy",
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "SPECIAL",
+      "episodes": 1,
+      "duration_min": 44,
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "tags": [
+        {
+          "name": "Shounen",
+          "rank": 79,
+          "category": "Demographic"
+        },
+        {
+          "name": "Ensemble Cast",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Crime",
+          "rank": 79,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Super Power",
+          "rank": 60,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Alternate Universe",
+          "rank": 60,
+          "category": "Setting-Universe"
+        },
+        {
+          "name": "Detective",
+          "rank": 60,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Anthropomorphism",
+          "rank": 60,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Pirates",
+          "rank": 50,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Swordplay",
+          "rank": 40,
+          "category": "Theme-Action"
+        },
+        {
+          "name": "Samurai",
+          "rank": 10,
+          "category": "Cast-Traits"
+        }
+      ],
+      "relations": [
+        {
+          "id": 21,
+          "relation": "PARENT",
+          "title_romaji": "ONE PIECE",
+          "format": "TV",
+          "season": "FALL",
+          "season_year": 1999
+        }
+      ],
+      "is_adult": false,
+      "average_score": 68,
+      "popularity": 7816,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 12,
+        "day": 18
+      },
+      "studios": [],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 670,
+      "title_romaji": "Lamune",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Drama",
+        "Romance",
+        "Slice of Life"
+      ],
+      "tags": [
+        {
+          "name": "Iyashikei",
+          "rank": 80,
+          "category": "Theme-Slice of Life"
+        },
+        {
+          "name": "Coastal",
+          "rank": 70,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Rural",
+          "rank": 66,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 50,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Primarily Female Cast",
+          "rank": 30,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Shrine Maiden",
+          "rank": 20,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Heterosexual",
+          "rank": 20,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Primarily Teen Cast",
+          "rank": 20,
+          "category": "Cast-Main Cast"
+        }
+      ],
+      "relations": [],
+      "is_adult": false,
+      "average_score": 63,
+      "popularity": 7697,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 10,
+        "day": 11
+      },
+      "studios": [
+        "Trinet Entertainment",
+        "Picture Magic"
+      ],
+      "source": "VISUAL_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 388,
+      "title_romaji": "capeta",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "TV",
+      "episodes": 52,
+      "duration_min": 23,
+      "genres": [
+        "Drama",
+        "Sports"
+      ],
+      "tags": [
+        {
+          "name": "Cars",
+          "rank": 100,
+          "category": "Theme-Other-Vehicle"
+        },
+        {
+          "name": "Shounen",
+          "rank": 79,
+          "category": "Demographic"
+        },
+        {
+          "name": "Coming of Age",
+          "rank": 79,
+          "category": "Theme-Drama"
+        },
+        {
+          "name": "Primarily Child Cast",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Time Skip",
+          "rank": 53,
+          "category": "Setting-Time"
+        },
+        {
+          "name": "CGI",
+          "rank": 40,
+          "category": "Technical"
+        },
+        {
+          "name": "School",
+          "rank": 20,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Idol",
+          "rank": 20,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Work",
+          "rank": 20,
+          "category": "Setting-Scene"
+        }
+      ],
+      "relations": [],
+      "is_adult": false,
+      "average_score": 76,
+      "popularity": 7526,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 10,
+        "day": 4
+      },
+      "studios": [
+        "Studio Comet"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 1316,
+      "title_romaji": "Idaten Jump",
+      "title_english": "Idaten Jump",
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "TV",
+      "episodes": 52,
+      "duration_min": 24,
+      "genres": [
+        "Adventure",
+        "Mystery",
+        "Sports",
+        "Supernatural"
+      ],
+      "tags": [
+        {
+          "name": "Cycling",
+          "rank": 98,
+          "category": "Theme-Game-Sport"
+        },
+        {
+          "name": "Kids",
+          "rank": 95,
+          "category": "Demographic"
+        },
+        {
+          "name": "Isekai",
+          "rank": 83,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "CGI",
+          "rank": 79,
+          "category": "Technical"
+        },
+        {
+          "name": "Henshin",
+          "rank": 79,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Primarily Child Cast",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Criminal Organization",
+          "rank": 60,
+          "category": "Theme-Other-Organisations"
+        },
+        {
+          "name": "School",
+          "rank": 45,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Tsundere",
+          "rank": 40,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Crossdressing",
+          "rank": 20,
+          "category": "Cast-Traits"
+        }
+      ],
+      "relations": [],
+      "is_adult": false,
+      "average_score": 74,
+      "popularity": 6883,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 10,
+        "day": 1
+      },
+      "studios": [],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 152,
+      "title_romaji": "Solty Rei",
+      "title_english": "Solty Rei",
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "TV",
+      "episodes": 24,
+      "duration_min": 23,
+      "genres": [
+        "Action",
+        "Sci-Fi"
+      ],
+      "tags": [
+        {
+          "name": "Male Protagonist",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 70,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Amnesia",
+          "rank": 60,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Super Power",
+          "rank": 50,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Adoption",
+          "rank": 40,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "CGI",
+          "rank": 20,
+          "category": "Technical"
+        },
+        {
+          "name": "Nudity",
+          "rank": 20,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Cyberpunk",
+          "rank": 20,
+          "category": "Theme-Sci-Fi"
+        },
+        {
+          "name": "Guns",
+          "rank": 20,
+          "category": "Theme-Action"
+        },
+        {
+          "name": "Dystopian",
+          "rank": 20,
+          "category": "Setting-Time"
+        },
+        {
+          "name": "Urban",
+          "rank": 20,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Cyborg",
+          "rank": 20,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Found Family",
+          "rank": 20,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Class Struggle",
+          "rank": 20,
+          "category": "Theme-Drama"
+        },
+        {
+          "name": "Desert",
+          "rank": 20,
+          "category": "Setting-Scene"
+        }
+      ],
+      "relations": [
+        {
+          "id": 3138,
+          "relation": "SIDE_STORY",
+          "title_romaji": "Solty Rei: Surechigau Kimochi de, Omoi Au Kokoro de.",
+          "format": "SPECIAL",
+          "season": "SUMMER",
+          "season_year": 2006
+        }
+      ],
+      "is_adult": false,
+      "average_score": 70,
+      "popularity": 6877,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 10,
+        "day": 6
+      },
+      "studios": [],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 746,
+      "title_romaji": "Papa to♥KISS IN THE DARK",
+      "title_english": "Papa to Kiss in the Dark",
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "OVA",
+      "episodes": 2,
+      "duration_min": 30,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "tags": [
+        {
+          "name": "Boys' Love",
+          "rank": 80,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Age Gap",
+          "rank": 79,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "School",
+          "rank": 70,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Primarily Male Cast",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Anti-Hero",
+          "rank": 20,
+          "category": "Cast-Main Cast"
+        }
+      ],
+      "relations": [],
+      "is_adult": false,
+      "average_score": 46,
+      "popularity": 6430,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 11,
+        "day": 23
+      },
+      "studios": [
+        "TNK"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 1961,
+      "title_romaji": "Arashi no Yoru ni",
+      "title_english": "One Stormy Night",
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 107,
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Drama",
+        "Fantasy"
+      ],
+      "tags": [
+        {
+          "name": "Animals",
+          "rank": 92,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 80,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Primarily Animal Cast",
+          "rank": 80,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Rural",
+          "rank": 68,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Boys' Love",
+          "rank": 67,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Anthropomorphism",
+          "rank": 60,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Kids",
+          "rank": 46,
+          "category": "Demographic"
+        },
+        {
+          "name": "Fairy Tale",
+          "rank": 45,
+          "category": "Theme-Fantasy"
+        }
+      ],
+      "relations": [
+        {
+          "id": 13029,
+          "relation": "ALTERNATIVE",
+          "title_romaji": "Arashi no Yoru ni: Himitsu no Tomodachi",
+          "format": "TV",
+          "season": "SPRING",
+          "season_year": 2012
+        }
+      ],
+      "is_adult": false,
+      "average_score": 72,
+      "popularity": 6117,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 12,
+        "day": 10
+      },
+      "studios": [
+        "Group TAC"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 3270,
+      "title_romaji": "IGPX Immortal Grand Prix",
+      "title_english": "IGPX",
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "TV",
+      "episodes": 13,
+      "duration_min": 23,
+      "genres": [
+        "Drama",
+        "Mecha",
+        "Sci-Fi",
+        "Sports"
+      ],
+      "tags": [
+        {
+          "name": "Super Robot",
+          "rank": 96,
+          "category": "Theme-Sci-Fi-Mecha"
+        },
+        {
+          "name": "Cars",
+          "rank": 92,
+          "category": "Theme-Other-Vehicle"
+        },
+        {
+          "name": "CGI",
+          "rank": 79,
+          "category": "Technical"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Primarily Adult Cast",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Urban",
+          "rank": 79,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Ensemble Cast",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Animals",
+          "rank": 60,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Office Lady",
+          "rank": 60,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Heterosexual",
+          "rank": 60,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Delinquents",
+          "rank": 53,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Robots",
+          "rank": 44,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Tsundere",
+          "rank": 40,
+          "category": "Cast-Traits"
+        }
+      ],
+      "relations": [
+        {
+          "id": 1410,
+          "relation": "SEQUEL",
+          "title_romaji": "IGPX Immortal Grand Prix 2",
+          "format": "TV",
+          "season": "SPRING",
+          "season_year": 2006
+        },
+        {
+          "id": 1409,
+          "relation": "ALTERNATIVE",
+          "title_romaji": "IGPX Immortal Grand Prix (2003)",
+          "format": "TV_SHORT",
+          "season": "FALL",
+          "season_year": 2003
+        }
+      ],
+      "is_adult": false,
+      "average_score": 66,
+      "popularity": 5241,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 10,
+        "day": 6
+      },
+      "studios": [
+        "Bee Train"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 471,
+      "title_romaji": "ToHeart2",
+      "title_english": "To Heart 2",
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "TV",
+      "episodes": 13,
+      "duration_min": 24,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance",
+        "Slice of Life"
+      ],
+      "tags": [
+        {
+          "name": "School",
+          "rank": 79,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Female Harem",
+          "rank": 50,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Kuudere",
+          "rank": 20,
+          "category": "Cast-Traits"
+        }
+      ],
+      "relations": [
+        {
+          "id": 1720,
+          "relation": "SEQUEL",
+          "title_romaji": "ToHeart2 OVA",
+          "format": "OVA",
+          "season": "WINTER",
+          "season_year": 2007
+        },
+        {
+          "id": 472,
+          "relation": "PARENT",
+          "title_romaji": "ToHeart",
+          "format": "TV",
+          "season": "SPRING",
+          "season_year": 1999
+        }
+      ],
+      "is_adult": false,
+      "average_score": 60,
+      "popularity": 4876,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 10,
+        "day": 3
+      },
+      "studios": [],
+      "source": "VISUAL_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 694,
+      "title_romaji": "Canvas 2: Niji-iro no Sketch",
+      "title_english": "Canvas 2: Rainbow Colored Sketch",
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "TV",
+      "episodes": 24,
+      "duration_min": 24,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance",
+        "Slice of Life"
+      ],
+      "tags": [
+        {
+          "name": "Female Harem",
+          "rank": 79,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "School",
+          "rank": 79,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Heterosexual",
+          "rank": 79,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "School Club",
+          "rank": 60,
+          "category": "Setting-Scene"
+        }
+      ],
+      "relations": [
+        {
+          "id": 695,
+          "relation": "PARENT",
+          "title_romaji": "Canvas: Sepia-iro no Motif",
+          "format": "OVA",
+          "season": "WINTER",
+          "season_year": 2001
+        }
+      ],
+      "is_adult": false,
+      "average_score": 63,
+      "popularity": 4817,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 10,
+        "day": 2
+      },
+      "studios": [],
+      "source": "VISUAL_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 1003,
+      "title_romaji": "Aa! Megami-sama! Specials",
+      "title_english": "Oh! My Goddess Specials",
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "SPECIAL",
+      "episodes": 2,
+      "duration_min": 24,
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Supernatural"
+      ],
+      "tags": [
+        {
+          "name": "Seinen",
+          "rank": 79,
+          "category": "Demographic"
+        },
+        {
+          "name": "Gods",
+          "rank": 79,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Urban Fantasy",
+          "rank": 79,
+          "category": "Setting-Universe"
+        },
+        {
+          "name": "Primarily Adult Cast",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Magic",
+          "rank": 50,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "College",
+          "rank": 40,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Age Regression",
+          "rank": 20,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Kuudere",
+          "rank": 20,
+          "category": "Cast-Traits"
+        }
+      ],
+      "relations": [
+        {
+          "id": 50,
+          "relation": "PARENT",
+          "title_romaji": "Aa! Megami-sama! (TV)",
+          "format": "TV",
+          "season": "WINTER",
+          "season_year": 2005
+        }
+      ],
+      "is_adult": false,
+      "average_score": 72,
+      "popularity": 4631,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 9,
+        "day": 22
+      },
+      "studios": [
+        "AIC"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 282,
+      "title_romaji": "Angel Heart",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "TV",
+      "episodes": 50,
+      "duration_min": 23,
+      "genres": [
+        "Action",
+        "Romance"
+      ],
+      "tags": [
+        {
+          "name": "Police",
+          "rank": 79,
+          "category": "Theme-Other-Organisations"
+        },
+        {
+          "name": "Shounen",
+          "rank": 79,
+          "category": "Demographic"
+        },
+        {
+          "name": "Alternate Universe",
+          "rank": 79,
+          "category": "Setting-Universe"
+        },
+        {
+          "name": "Guns",
+          "rank": 79,
+          "category": "Theme-Action"
+        },
+        {
+          "name": "Age Gap",
+          "rank": 66,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Assassins",
+          "rank": 60,
+          "category": "Theme-Other-Organisations"
+        },
+        {
+          "name": "Primarily Adult Cast",
+          "rank": 50,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 20,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Ensemble Cast",
+          "rank": 20,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Gangs",
+          "rank": 20,
+          "category": "Theme-Other-Organisations"
+        }
+      ],
+      "relations": [],
+      "is_adult": false,
+      "average_score": 67,
+      "popularity": 4428,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 10,
+        "day": 4
+      },
+      "studios": [],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 129610,
+      "title_romaji": "Sonic X Season 2",
+      "title_english": "Sonic X: The Metarex Saga",
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "TV",
+      "episodes": 26,
+      "duration_min": 25,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Mecha",
+        "Sci-Fi"
+      ],
+      "tags": [
+        {
+          "name": "Space",
+          "rank": 85,
+          "category": "Setting-Universe"
+        },
+        {
+          "name": "Robots",
+          "rank": 80,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Isekai",
+          "rank": 80,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Animals",
+          "rank": 73,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Age Regression",
+          "rank": 48,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Anthropomorphism",
+          "rank": 40,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Super Power",
+          "rank": 20,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Alternate Universe",
+          "rank": 20,
+          "category": "Setting-Universe"
+        },
+        {
+          "name": "Reverse Isekai",
+          "rank": 20,
+          "category": "Theme-Fantasy"
+        }
+      ],
+      "relations": [
+        {
+          "id": 1816,
+          "relation": "PREQUEL",
+          "title_romaji": "Sonic X",
+          "format": "TV",
+          "season": "SPRING",
+          "season_year": 2003
+        }
+      ],
+      "is_adult": false,
+      "average_score": 70,
+      "popularity": 4414,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 9,
+        "day": 10
+      },
+      "studios": [
+        "TMS Entertainment"
+      ],
+      "source": "VIDEO_GAME",
+      "country": "JP"
+    },
+    {
+      "id": 1968,
+      "title_romaji": "Kidou Senshi Ζ Gundam: A New Translation II - Koibito-tachi",
+      "title_english": "Mobile Suit Zeta Gundam: A New Translation II - Lovers",
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 97,
+      "genres": [
+        "Drama",
+        "Mecha",
+        "Romance",
+        "Sci-Fi"
+      ],
+      "tags": [
+        {
+          "name": "Military",
+          "rank": 79,
+          "category": "Theme-Other-Organisations"
+        },
+        {
+          "name": "Real Robot",
+          "rank": 79,
+          "category": "Theme-Sci-Fi-Mecha"
+        },
+        {
+          "name": "War",
+          "rank": 60,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Love Triangle",
+          "rank": 40,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Space Opera",
+          "rank": 20,
+          "category": "Theme-Sci-Fi"
+        }
+      ],
+      "relations": [
+        {
+          "id": 1967,
+          "relation": "PREQUEL",
+          "title_romaji": "Kidou Senshi Ζ Gundam: A New Translation - Hoshi wo Tsugu Mono",
+          "format": "MOVIE",
+          "season": "SPRING",
+          "season_year": 2005
+        },
+        {
+          "id": 1969,
+          "relation": "SEQUEL",
+          "title_romaji": "Kidou Senshi Ζ Gundam: A New Translation III - Hoshi no Kodou wa Ai",
+          "format": "MOVIE",
+          "season": "SPRING",
+          "season_year": 2006
+        },
+        {
+          "id": 85,
+          "relation": "ALTERNATIVE",
+          "title_romaji": "Kidou Senshi Ζ Gundam",
+          "format": "TV",
+          "season": "SPRING",
+          "season_year": 1985
+        }
+      ],
+      "is_adult": false,
+      "average_score": 66,
+      "popularity": 4130,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 10,
+        "day": 29
+      },
+      "studios": [
+        "Sunrise"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 588,
+      "title_romaji": "Itsudatte My Santa!",
+      "title_english": "Itsudatte My Santa!",
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "OVA",
+      "episodes": 2,
+      "duration_min": 30,
+      "genres": [
+        "Comedy",
+        "Ecchi",
+        "Fantasy",
+        "Romance"
+      ],
+      "tags": [
+        {
+          "name": "Parody",
+          "rank": 80,
+          "category": "Theme-Comedy"
+        },
+        {
+          "name": "Urban Fantasy",
+          "rank": 79,
+          "category": "Setting-Universe"
+        },
+        {
+          "name": "Snowscape",
+          "rank": 79,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Magic",
+          "rank": 72,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Henshin",
+          "rank": 72,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Heterosexual",
+          "rank": 70,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Shounen",
+          "rank": 68,
+          "category": "Demographic"
+        },
+        {
+          "name": "Primarily Female Cast",
+          "rank": 66,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Nudity",
+          "rank": 65,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Gangs",
+          "rank": 60,
+          "category": "Theme-Other-Organisations"
+        }
+      ],
+      "relations": [],
+      "is_adult": false,
+      "average_score": 53,
+      "popularity": 4055,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 12,
+        "day": 7
+      },
+      "studios": [
+        "TNK"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 3449,
+      "title_romaji": "Kamichu! OVA",
+      "title_english": "Kamichu! OVA",
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "OVA",
+      "episodes": 4,
+      "duration_min": 26,
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life",
+        "Supernatural"
+      ],
+      "tags": [
+        {
+          "name": "Iyashikei",
+          "rank": 80,
+          "category": "Theme-Slice of Life"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Mythology",
+          "rank": 79,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Gods",
+          "rank": 79,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Urban Fantasy",
+          "rank": 79,
+          "category": "Setting-Universe"
+        },
+        {
+          "name": "Religion",
+          "rank": 79,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Primarily Teen Cast",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Coastal",
+          "rank": 79,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Primarily Female Cast",
+          "rank": 66,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Episodic",
+          "rank": 66,
+          "category": "Technical"
+        },
+        {
+          "name": "School",
+          "rank": 60,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Animals",
+          "rank": 60,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Primarily Child Cast",
+          "rank": 53,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Shrine Maiden",
+          "rank": 52,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Calligraphy",
+          "rank": 40,
+          "category": "Theme-Arts"
+        }
+      ],
+      "relations": [
+        {
+          "id": 489,
+          "relation": "PARENT",
+          "title_romaji": "Kamichu!",
+          "format": "TV",
+          "season": "SUMMER",
+          "season_year": 2005
+        }
+      ],
+      "is_adult": false,
+      "average_score": 73,
+      "popularity": 3797,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 11,
+        "day": 23
+      },
+      "studios": [
+        "Brain's Base"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 1931,
+      "title_romaji": "Futari wa Precure: Max Heart 2 - Yukizora no Tomodachi",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 71,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Mahou Shoujo"
+      ],
+      "tags": [
+        {
+          "name": "Magic",
+          "rank": 79,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Superhero",
+          "rank": 79,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Mythology",
+          "rank": 79,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Isekai",
+          "rank": 79,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Snowscape",
+          "rank": 79,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Henshin",
+          "rank": 75,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Cute Girls Doing Cute Things",
+          "rank": 73,
+          "category": "Theme-Slice of Life"
+        },
+        {
+          "name": "Primarily Female Cast",
+          "rank": 66,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Kids",
+          "rank": 60,
+          "category": "Demographic"
+        },
+        {
+          "name": "Super Power",
+          "rank": 60,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Fairy",
+          "rank": 60,
+          "category": "Cast-Traits"
+        }
+      ],
+      "relations": [
+        {
+          "id": 1929,
+          "relation": "PARENT",
+          "title_romaji": "Futari wa Precure: Max Heart",
+          "format": "TV",
+          "season": "WINTER",
+          "season_year": 2005
+        }
+      ],
+      "is_adult": false,
+      "average_score": 70,
+      "popularity": 3422,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 12,
+        "day": 10
+      },
+      "studios": [
+        "Toei Animation"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 2808,
+      "title_romaji": "Irregular Hunter X: The Day of Sigma",
+      "title_english": "Mega Man X - The Day of Sigma",
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "OVA",
+      "episodes": 1,
+      "duration_min": 30,
+      "genres": [
+        "Action",
+        "Mecha",
+        "Sci-Fi"
+      ],
+      "tags": [
+        {
+          "name": "Male Protagonist",
+          "rank": 20,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Primarily Male Cast",
+          "rank": 20,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "CGI",
+          "rank": 20,
+          "category": "Technical"
+        },
+        {
+          "name": "Robots",
+          "rank": 20,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Artificial Intelligence",
+          "rank": 20,
+          "category": "Cast-Traits"
+        }
+      ],
+      "relations": [
+        {
+          "id": 1710,
+          "relation": "ALTERNATIVE",
+          "title_romaji": "Rockman.EXE",
+          "format": "TV",
+          "season": "SPRING",
+          "season_year": 2002
+        },
+        {
+          "id": 2110,
+          "relation": "ALTERNATIVE",
+          "title_romaji": "Rockman.EXE BEAST",
+          "format": "TV",
+          "season": "FALL",
+          "season_year": 2005
+        },
+        {
+          "id": 2108,
+          "relation": "ALTERNATIVE",
+          "title_romaji": "Rockman.EXE AXESS",
+          "format": "TV",
+          "season": "FALL",
+          "season_year": 2003
+        },
+        {
+          "id": 2109,
+          "relation": "ALTERNATIVE",
+          "title_romaji": "Rockman.EXE Stream",
+          "format": "TV",
+          "season": "FALL",
+          "season_year": 2004
+        },
+        {
+          "id": 2713,
+          "relation": "ALTERNATIVE",
+          "title_romaji": "Rockman.EXE Beast+",
+          "format": "TV_SHORT",
+          "season": "SPRING",
+          "season_year": 2006
+        },
+        {
+          "id": 3493,
+          "relation": "ALTERNATIVE",
+          "title_romaji": "Ryuusei no Rockman Tribe",
+          "format": "TV_SHORT",
+          "season": "FALL",
+          "season_year": 2007
+        },
+        {
+          "id": 2111,
+          "relation": "ALTERNATIVE",
+          "title_romaji": "Rockman.EXE Movie: Hikari to Yami no Program",
+          "format": "MOVIE",
+          "season": "SPRING",
+          "season_year": 2005
+        },
+        {
+          "id": 1854,
+          "relation": "OTHER",
+          "title_romaji": "Rockman Hoshi ni Negai wo",
+          "format": "OVA",
+          "season": "FALL",
+          "season_year": 2002
+        },
+        {
+          "id": 1835,
+          "relation": "ALTERNATIVE",
+          "title_romaji": "Ryuusei no Rockman",
+          "format": "TV_SHORT",
+          "season": "FALL",
+          "season_year": 2006
+        }
+      ],
+      "is_adult": false,
+      "average_score": 68,
+      "popularity": 3144,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 12,
+        "day": 15
+      },
+      "studios": [
+        "Xebec"
+      ],
+      "source": "VIDEO_GAME",
+      "country": "JP"
+    },
+    {
+      "id": 950,
+      "title_romaji": "Street Fighter ZERO: Generations",
+      "title_english": "Street Fighter Alpha: Generations",
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "OVA",
+      "episodes": 1,
+      "duration_min": 42,
+      "genres": [
+        "Adventure"
+      ],
+      "tags": [],
+      "relations": [
+        {
+          "id": 979,
+          "relation": "SEQUEL",
+          "title_romaji": "Street Fighter ZERO: THE ANIMATION",
+          "format": "OVA",
+          "season": "FALL",
+          "season_year": 1999
+        }
+      ],
+      "is_adult": false,
+      "average_score": 61,
+      "popularity": 3039,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 10,
+        "day": 25
+      },
+      "studios": [
+        "APPP"
+      ],
+      "source": "VIDEO_GAME",
+      "country": "JP"
+    },
+    {
+      "id": 915,
+      "title_romaji": "Ginga Densetsu Weed",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "TV",
+      "episodes": 26,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "tags": [
+        {
+          "name": "Shounen",
+          "rank": 79,
+          "category": "Demographic"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Primarily Male Cast",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Gore",
+          "rank": 79,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Coming of Age",
+          "rank": 79,
+          "category": "Theme-Drama"
+        },
+        {
+          "name": "Ensemble Cast",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "War",
+          "rank": 79,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Rural",
+          "rank": 79,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Revenge",
+          "rank": 79,
+          "category": "Theme-Drama"
+        },
+        {
+          "name": "Ninja",
+          "rank": 79,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Assassins",
+          "rank": 79,
+          "category": "Theme-Other-Organisations"
+        },
+        {
+          "name": "Animals",
+          "rank": 79,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Chimera",
+          "rank": 79,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Torture",
+          "rank": 79,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Primarily Animal Cast",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Snowscape",
+          "rank": 79,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Cannibalism",
+          "rank": 60,
+          "category": "Theme-Other"
+        }
+      ],
+      "relations": [
+        {
+          "id": 589,
+          "relation": "PREQUEL",
+          "title_romaji": "Ginga: Nagareboshi Gin",
+          "format": "TV",
+          "season": "SPRING",
+          "season_year": 1986
+        }
+      ],
+      "is_adult": false,
+      "average_score": 69,
+      "popularity": 3026,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 11,
+        "day": 3
+      },
+      "studios": [],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 1147,
+      "title_romaji": "Tenchi Muyou! Ryououki Dai 3-ki Plus 1",
+      "title_english": "Tenchi Muyo! Ryo-Ohki: Final Confrontations",
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "OVA",
+      "episodes": 1,
+      "duration_min": 30,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Sci-Fi"
+      ],
+      "tags": [
+        {
+          "name": "Female Harem",
+          "rank": 79,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Space",
+          "rank": 20,
+          "category": "Setting-Universe"
+        }
+      ],
+      "relations": [
+        {
+          "id": 541,
+          "relation": "PREQUEL",
+          "title_romaji": "Tenchi Muyou! Ryououki Dai 3-ki",
+          "format": "OVA",
+          "season": "FALL",
+          "season_year": 2003
+        }
+      ],
+      "is_adult": false,
+      "average_score": 68,
+      "popularity": 3014,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 9,
+        "day": 14
+      },
+      "studios": [
+        "AIC"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 429,
+      "title_romaji": "Kaleido Star: Legend of Phoenix - Layla Hamilton Monogatari",
+      "title_english": "Kaleido Star: Legend of Phoenix",
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "OVA",
+      "episodes": 1,
+      "duration_min": 50,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Fantasy",
+        "Sports"
+      ],
+      "tags": [
+        {
+          "name": "Female Protagonist",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Foreign",
+          "rank": 79,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Circus",
+          "rank": 79,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Acrobatics",
+          "rank": 79,
+          "category": "Theme-Game-Sport"
+        }
+      ],
+      "relations": [
+        {
+          "id": 428,
+          "relation": "PREQUEL",
+          "title_romaji": "Kaleido Star: Arata Naru Tsubasa EXTRA STAGE",
+          "format": "OVA",
+          "season": "FALL",
+          "season_year": 2004
+        }
+      ],
+      "is_adult": false,
+      "average_score": 75,
+      "popularity": 2840,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 12,
+        "day": 11
+      },
+      "studios": [],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 3771,
+      "title_romaji": "Nee, Chanto Shiyou Yo!",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "OVA",
+      "episodes": 5,
+      "duration_min": 29,
+      "genres": [
+        "Hentai"
+      ],
+      "tags": [
+        {
+          "name": "Nudity",
+          "rank": 100,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Defloration",
+          "rank": 79,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Large Breasts",
+          "rank": 79,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Inseki",
+          "rank": 79,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Femdom",
+          "rank": 79,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Female Harem",
+          "rank": 73,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Rape",
+          "rank": 70,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Sadism",
+          "rank": 70,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Primarily Female Cast",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Incest",
+          "rank": 60,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Threesome",
+          "rank": 60,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Bondage",
+          "rank": 60,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Bisexual",
+          "rank": 60,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Shimaidon",
+          "rank": 60,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Nakadashi",
+          "rank": 53,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Cunnilingus",
+          "rank": 50,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Yuri",
+          "rank": 40,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Boobjob",
+          "rank": 40,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Fellatio",
+          "rank": 40,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Facial",
+          "rank": 30,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Handjob",
+          "rank": 30,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Masturbation",
+          "rank": 20,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "POV",
+          "rank": 20,
+          "category": "Technical"
+        },
+        {
+          "name": "Ashikoki",
+          "rank": 20,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "LGBTQ+ Themes",
+          "rank": 20,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Group Sex",
+          "rank": 20,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Rimjob",
+          "rank": 20,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Scissoring",
+          "rank": 20,
+          "category": "Sexual Content"
+        }
+      ],
+      "relations": [],
+      "is_adult": true,
+      "average_score": 63,
+      "popularity": 2809,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 11,
+        "day": 25
+      },
+      "studios": [],
+      "source": "VISUAL_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 3057,
+      "title_romaji": "LOVELESS Ohayou! Loveless-kun",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "SPECIAL",
+      "episodes": 6,
+      "duration_min": 2,
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Supernatural"
+      ],
+      "tags": [
+        {
+          "name": "Boys' Love",
+          "rank": 50,
+          "category": "Theme-Romance"
+        }
+      ],
+      "relations": [
+        {
+          "id": 149,
+          "relation": "PARENT",
+          "title_romaji": "LOVELESS",
+          "format": "TV",
+          "season": "SPRING",
+          "season_year": 2005
+        }
+      ],
+      "is_adult": false,
+      "average_score": 57,
+      "popularity": 2635,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 11,
+        "day": 1
+      },
+      "studios": [],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 2110,
+      "title_romaji": "Rockman.EXE BEAST",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "TV",
+      "episodes": 25,
+      "duration_min": 25,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Mecha",
+        "Sci-Fi"
+      ],
+      "tags": [
+        {
+          "name": "Kids",
+          "rank": 79,
+          "category": "Demographic"
+        },
+        {
+          "name": "Virtual World",
+          "rank": 79,
+          "category": "Setting-Universe"
+        },
+        {
+          "name": "Artificial Intelligence",
+          "rank": 79,
+          "category": "Cast-Traits"
+        }
+      ],
+      "relations": [
+        {
+          "id": 2109,
+          "relation": "PREQUEL",
+          "title_romaji": "Rockman.EXE Stream",
+          "format": "TV",
+          "season": "FALL",
+          "season_year": 2004
+        },
+        {
+          "id": 2713,
+          "relation": "SEQUEL",
+          "title_romaji": "Rockman.EXE Beast+",
+          "format": "TV_SHORT",
+          "season": "SPRING",
+          "season_year": 2006
+        },
+        {
+          "id": 2808,
+          "relation": "ALTERNATIVE",
+          "title_romaji": "Irregular Hunter X: The Day of Sigma",
+          "format": "OVA",
+          "season": "FALL",
+          "season_year": 2005
+        }
+      ],
+      "is_adult": false,
+      "average_score": 67,
+      "popularity": 2395,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 10,
+        "day": 1
+      },
+      "studios": [],
+      "source": "VIDEO_GAME",
+      "country": "JP"
+    },
+    {
+      "id": 69,
+      "title_romaji": "CLUSTER EDGE",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "TV",
+      "episodes": 25,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Sci-Fi"
+      ],
+      "tags": [
+        {
+          "name": "Primarily Male Cast",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Cute Boys Doing Cute Things",
+          "rank": 79,
+          "category": "Theme-Slice of Life"
+        },
+        {
+          "name": "School",
+          "rank": 60,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Ensemble Cast",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Military",
+          "rank": 50,
+          "category": "Theme-Other-Organisations"
+        },
+        {
+          "name": "Aviation",
+          "rank": 50,
+          "category": "Theme-Other-Vehicle"
+        },
+        {
+          "name": "Politics",
+          "rank": 40,
+          "category": "Theme-Other"
+        }
+      ],
+      "relations": [
+        {
+          "id": 3028,
+          "relation": "SIDE_STORY",
+          "title_romaji": "CLUSTER EDGE: Secret Episode",
+          "format": "OVA",
+          "season": "FALL",
+          "season_year": 2006
+        }
+      ],
+      "is_adult": false,
+      "average_score": 56,
+      "popularity": 2385,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 10,
+        "day": 4
+      },
+      "studios": [
+        "Sunrise"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 2447,
+      "title_romaji": "Chibo",
+      "title_english": "Mother Knows Breast",
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "OVA",
+      "episodes": 2,
+      "duration_min": 30,
+      "genres": [
+        "Hentai"
+      ],
+      "tags": [
+        {
+          "name": "MILF",
+          "rank": 92,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Female Harem",
+          "rank": 79,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Nudity",
+          "rank": 79,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Large Breasts",
+          "rank": 79,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Inseki",
+          "rank": 79,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Boobjob",
+          "rank": 60,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Facial",
+          "rank": 60,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Fellatio",
+          "rank": 60,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Cunnilingus",
+          "rank": 60,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Group Sex",
+          "rank": 50,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Nakadashi",
+          "rank": 40,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Defloration",
+          "rank": 40,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Masturbation",
+          "rank": 40,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Ahegao",
+          "rank": 40,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Handjob",
+          "rank": 40,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Irrumatio",
+          "rank": 40,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Rape",
+          "rank": 33,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Incest",
+          "rank": 20,
+          "category": "Theme-Romance"
+        }
+      ],
+      "relations": [],
+      "is_adult": true,
+      "average_score": 55,
+      "popularity": 2303,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 10,
+        "day": 14
+      },
+      "studios": [],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 6152,
+      "title_romaji": "Final Fantasy VII: Advent Children - Venice Film Festival Footage",
+      "title_english": "Final Fantasy VII: Advent Children - Venice Film Festival Footage",
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "SPECIAL",
+      "episodes": 1,
+      "duration_min": 23,
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Sci-Fi"
+      ],
+      "tags": [],
+      "relations": [
+        {
+          "id": 317,
+          "relation": "PARENT",
+          "title_romaji": "Final Fantasy VII: Advent Children",
+          "format": "MOVIE",
+          "season": "FALL",
+          "season_year": 2005
+        }
+      ],
+      "is_adult": false,
+      "average_score": 70,
+      "popularity": 2153,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 9,
+        "day": 14
+      },
+      "studios": [],
+      "source": "VIDEO_GAME",
+      "country": "JP"
+    },
+    {
+      "id": 2188,
+      "title_romaji": "MAID iN HEAVEN SuperS",
+      "title_english": "Maid in Heaven",
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "OVA",
+      "episodes": 2,
+      "duration_min": 30,
+      "genres": [
+        "Hentai"
+      ],
+      "tags": [
+        {
+          "name": "Maids",
+          "rank": 86,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Heterosexual",
+          "rank": 79,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 70,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Human Pet",
+          "rank": 70,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Bondage",
+          "rank": 70,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Public Sex",
+          "rank": 64,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Sex Toys",
+          "rank": 64,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Fellatio",
+          "rank": 55,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Facial",
+          "rank": 40,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Masturbation",
+          "rank": 40,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Watersports",
+          "rank": 40,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Anal Sex",
+          "rank": 40,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Squirting",
+          "rank": 40,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Handjob",
+          "rank": 33,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Irrumatio",
+          "rank": 33,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Scat",
+          "rank": 26,
+          "category": "Sexual Content"
+        }
+      ],
+      "relations": [],
+      "is_adult": true,
+      "average_score": 59,
+      "popularity": 2086,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 10,
+        "day": 28
+      },
+      "studios": [],
+      "source": "VISUAL_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 10947,
+      "title_romaji": "Koukaku Kidoutai: Stand Alone Complex - The Laughing Man - Tachikoma no Hibi",
+      "title_english": "Ghost in the Shell: Stand Alone Complex - The Laughing Man - Tachikomatic Days",
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "SPECIAL",
+      "episodes": 1,
+      "duration_min": 2,
+      "genres": [
+        "Comedy",
+        "Mecha",
+        "Sci-Fi"
+      ],
+      "tags": [
+        {
+          "name": "Robots",
+          "rank": 20,
+          "category": "Cast-Traits"
+        }
+      ],
+      "relations": [
+        {
+          "id": 2449,
+          "relation": "PARENT",
+          "title_romaji": "Koukaku Kidoutai: Stand Alone Complex - The Laughing Man",
+          "format": "OVA",
+          "season": "FALL",
+          "season_year": 2005
+        }
+      ],
+      "is_adult": false,
+      "average_score": 60,
+      "popularity": 1968,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 9,
+        "day": 23
+      },
+      "studios": [],
+      "source": null,
+      "country": "JP"
+    },
+    {
+      "id": 1845,
+      "title_romaji": "Gaiking: Legend of Daiku-Maryu",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "TV",
+      "episodes": 39,
+      "duration_min": 25,
+      "genres": [
+        "Action",
+        "Mecha",
+        "Sci-Fi"
+      ],
+      "tags": [
+        {
+          "name": "Kids",
+          "rank": 79,
+          "category": "Demographic"
+        },
+        {
+          "name": "Super Robot",
+          "rank": 79,
+          "category": "Theme-Sci-Fi-Mecha"
+        },
+        {
+          "name": "Isekai",
+          "rank": 60,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Ensemble Cast",
+          "rank": 20,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Alternate Universe",
+          "rank": 10,
+          "category": "Setting-Universe"
+        }
+      ],
+      "relations": [
+        {
+          "id": 956,
+          "relation": "ALTERNATIVE",
+          "title_romaji": "Daikuu Maryuu Gaiking",
+          "format": "TV",
+          "season": "SPRING",
+          "season_year": 1976
+        },
+        {
+          "id": 168580,
+          "relation": "ALTERNATIVE",
+          "title_romaji": "Daikuu Maryuu Gaiking NEO",
+          "format": "SPECIAL",
+          "season": null,
+          "season_year": null
+        }
+      ],
+      "is_adult": false,
+      "average_score": 70,
+      "popularity": 1888,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 11,
+        "day": 12
+      },
+      "studios": [],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 913,
+      "title_romaji": "Fighting Beauty Wulong",
+      "title_english": "Fighting Beauty Wulong",
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "TV",
+      "episodes": 25,
+      "duration_min": 25,
+      "genres": [
+        "Action",
+        "Ecchi"
+      ],
+      "tags": [
+        {
+          "name": "Martial Arts",
+          "rank": 20,
+          "category": "Theme-Action"
+        },
+        {
+          "name": "Seinen",
+          "rank": 20,
+          "category": "Demographic"
+        }
+      ],
+      "relations": [
+        {
+          "id": 968,
+          "relation": "SEQUEL",
+          "title_romaji": "Fighting Beauty Wulong REBIRTH",
+          "format": "TV",
+          "season": "SPRING",
+          "season_year": 2006
+        }
+      ],
+      "is_adult": false,
+      "average_score": 60,
+      "popularity": 1701,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 10,
+        "day": 10
+      },
+      "studios": [
+        "TMS Entertainment"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 4508,
+      "title_romaji": "Da Capo Second Season Omake",
+      "title_english": "D.C.S.S: Da Capo Second Season Omake",
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "SPECIAL",
+      "episodes": 7,
+      "duration_min": 7,
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "tags": [
+        {
+          "name": "Female Harem",
+          "rank": 50,
+          "category": "Theme-Romance"
+        }
+      ],
+      "relations": [
+        {
+          "id": 291,
+          "relation": "PARENT",
+          "title_romaji": "D.C.S.S.: Da Capo Second Season",
+          "format": "TV",
+          "season": "SUMMER",
+          "season_year": 2005
+        }
+      ],
+      "is_adult": false,
+      "average_score": 59,
+      "popularity": 1644,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 10,
+        "day": 5
+      },
+      "studios": [],
+      "source": "VISUAL_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 858,
+      "title_romaji": "Gunparade Orchestra",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "TV",
+      "episodes": 24,
+      "duration_min": 25,
+      "genres": [
+        "Drama",
+        "Mecha",
+        "Romance",
+        "Sci-Fi",
+        "Slice of Life"
+      ],
+      "tags": [
+        {
+          "name": "Military",
+          "rank": 50,
+          "category": "Theme-Other-Organisations"
+        }
+      ],
+      "relations": [
+        {
+          "id": 9445,
+          "relation": "SIDE_STORY",
+          "title_romaji": "Gunparade Orchestra OVA",
+          "format": "OVA",
+          "season": "WINTER",
+          "season_year": 2006
+        },
+        {
+          "id": 266,
+          "relation": "PARENT",
+          "title_romaji": "Gunparade March: Arata Naru Kougunka",
+          "format": "TV",
+          "season": "WINTER",
+          "season_year": 2003
+        }
+      ],
+      "is_adult": false,
+      "average_score": 59,
+      "popularity": 1607,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 10,
+        "day": 4
+      },
+      "studios": [
+        "Brain's Base"
+      ],
+      "source": "VIDEO_GAME",
+      "country": "JP"
+    },
+    {
+      "id": 1983,
+      "title_romaji": "Black Jack: Futari no Kuroi Isha",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 97,
+      "genres": [
+        "Drama"
+      ],
+      "tags": [
+        {
+          "name": "Shounen",
+          "rank": 79,
+          "category": "Demographic"
+        },
+        {
+          "name": "Work",
+          "rank": 79,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Medicine",
+          "rank": 79,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 20,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Primarily Adult Cast",
+          "rank": 20,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Foreign",
+          "rank": 20,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Terrorism",
+          "rank": 20,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Philosophy",
+          "rank": 20,
+          "category": "Theme-Other"
+        }
+      ],
+      "relations": [
+        {
+          "id": 4070,
+          "relation": "SIDE_STORY",
+          "title_romaji": "Black Jack: Dr. Pinoko no Mori no Bouken",
+          "format": "SPECIAL",
+          "season": "WINTER",
+          "season_year": 2005
+        },
+        {
+          "id": 4071,
+          "relation": "PARENT",
+          "title_romaji": "Black Jack (TV): Hizouban Specials",
+          "format": "SPECIAL",
+          "season": "SUMMER",
+          "season_year": 2006
+        }
+      ],
+      "is_adult": false,
+      "average_score": 69,
+      "popularity": 1556,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 12,
+        "day": 17
+      },
+      "studios": [],
+      "source": null,
+      "country": "JP"
+    },
+    {
+      "id": 1123,
+      "title_romaji": "Bouken Ou Beet Excellion",
+      "title_english": "Beet the Vandel Buster Excellion",
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "TV",
+      "episodes": 25,
+      "duration_min": 24,
+      "genres": [
+        "Adventure",
+        "Fantasy",
+        "Supernatural"
+      ],
+      "tags": [
+        {
+          "name": "Shounen",
+          "rank": 79,
+          "category": "Demographic"
+        }
+      ],
+      "relations": [
+        {
+          "id": 8,
+          "relation": "PREQUEL",
+          "title_romaji": "Bouken Ou Beet",
+          "format": "TV",
+          "season": "FALL",
+          "season_year": 2004
+        }
+      ],
+      "is_adult": false,
+      "average_score": 65,
+      "popularity": 1529,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 10,
+        "day": 6
+      },
+      "studios": [],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 1193,
+      "title_romaji": "Happy Seven: The TV Manga",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "TV",
+      "episodes": 13,
+      "duration_min": 24,
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Mahou Shoujo"
+      ],
+      "tags": [
+        {
+          "name": "Magic",
+          "rank": 79,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "School",
+          "rank": 79,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Primarily Female Cast",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Mythology",
+          "rank": 79,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Gods",
+          "rank": 79,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Female Harem",
+          "rank": 60,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "School Club",
+          "rank": 60,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Animals",
+          "rank": 60,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Twins",
+          "rank": 60,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Shapeshifting",
+          "rank": 40,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Henshin",
+          "rank": 20,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Kemonomimi",
+          "rank": 20,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Shrine Maiden",
+          "rank": 20,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Kuudere",
+          "rank": 20,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Anthropomorphism",
+          "rank": 20,
+          "category": "Cast-Traits"
+        }
+      ],
+      "relations": [
+        {
+          "id": 129867,
+          "relation": "SIDE_STORY",
+          "title_romaji": "Happy Seven: The TV Manga - Chibi Chara Moshimo Gekijou",
+          "format": "SPECIAL",
+          "season": "WINTER",
+          "season_year": 2006
+        }
+      ],
+      "is_adult": false,
+      "average_score": 59,
+      "popularity": 1453,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 10,
+        "day": 2
+      },
+      "studios": [],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 280,
+      "title_romaji": "Animal Yokochou",
+      "title_english": "Animal Lane",
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "TV",
+      "episodes": 51,
+      "duration_min": 23,
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "tags": [
+        {
+          "name": "Shoujo",
+          "rank": 50,
+          "category": "Demographic"
+        },
+        {
+          "name": "Surreal Comedy",
+          "rank": 20,
+          "category": "Theme-Comedy"
+        },
+        {
+          "name": "Animals",
+          "rank": 20,
+          "category": "Theme-Other"
+        }
+      ],
+      "relations": [],
+      "is_adult": false,
+      "average_score": 65,
+      "popularity": 1166,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 10,
+        "day": 4
+      },
+      "studios": [
+        "Studio Gallop",
+        "Dongwoo Animation"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 3171,
+      "title_romaji": "Ryoujoku Hitozuma Onsen",
+      "title_english": "Spa of Love",
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "OVA",
+      "episodes": 2,
+      "duration_min": 30,
+      "genres": [
+        "Hentai"
+      ],
+      "tags": [
+        {
+          "name": "Public Sex",
+          "rank": 79,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Large Breasts",
+          "rank": 79,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "MILF",
+          "rank": 79,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Yuri",
+          "rank": 40,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Fellatio",
+          "rank": 40,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "LGBTQ+ Themes",
+          "rank": 40,
+          "category": "Theme-Other"
+        }
+      ],
+      "relations": [],
+      "is_adult": true,
+      "average_score": 59,
+      "popularity": 1161,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 10,
+        "day": 25
+      },
+      "studios": [],
+      "source": "VISUAL_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 1778,
+      "title_romaji": "Janggeumiui kkum",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "TV",
+      "episodes": 26,
+      "duration_min": 24,
+      "genres": [
+        "Adventure",
+        "Comedy"
+      ],
+      "tags": [
+        {
+          "name": "Historical",
+          "rank": 79,
+          "category": "Setting-Time"
+        },
+        {
+          "name": "Swordplay",
+          "rank": 79,
+          "category": "Theme-Action"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Love Triangle",
+          "rank": 79,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Biographical",
+          "rank": 79,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Heterosexual",
+          "rank": 79,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Travel",
+          "rank": 79,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Food",
+          "rank": 70,
+          "category": "Theme-Arts"
+        },
+        {
+          "name": "Coming of Age",
+          "rank": 60,
+          "category": "Theme-Drama"
+        },
+        {
+          "name": "Politics",
+          "rank": 60,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Work",
+          "rank": 60,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Ninja",
+          "rank": 60,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Assassins",
+          "rank": 60,
+          "category": "Theme-Other-Organisations"
+        },
+        {
+          "name": "Medicine",
+          "rank": 60,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Adoption",
+          "rank": 60,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Educational",
+          "rank": 40,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Pirates",
+          "rank": 40,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Maids",
+          "rank": 40,
+          "category": "Cast-Traits"
+        }
+      ],
+      "relations": [
+        {
+          "id": 9200,
+          "relation": "SEQUEL",
+          "title_romaji": "Janggeumiui kkum 2",
+          "format": "TV",
+          "season": "SPRING",
+          "season_year": 2007
+        }
+      ],
+      "is_adult": false,
+      "average_score": 67,
+      "popularity": 1142,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 10,
+        "day": 29
+      },
+      "studios": [],
+      "source": "OTHER",
+      "country": "KR"
+    },
+    {
+      "id": 4158,
+      "title_romaji": "Dore Dore no Uta",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "MUSIC",
+      "episodes": 1,
+      "duration_min": 3,
+      "genres": [
+        "Music"
+      ],
+      "tags": [
+        {
+          "name": "Female Protagonist",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        }
+      ],
+      "relations": [],
+      "is_adult": false,
+      "average_score": 54,
+      "popularity": 1091,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 11,
+        "day": 16
+      },
+      "studios": [
+        "Studio Ghibli"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 2285,
+      "title_romaji": "D.I.C.E.",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "TV",
+      "episodes": 40,
+      "duration_min": 25,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Mecha",
+        "Sci-Fi"
+      ],
+      "tags": [
+        {
+          "name": "Kids",
+          "rank": 79,
+          "category": "Demographic"
+        }
+      ],
+      "relations": [],
+      "is_adult": false,
+      "average_score": 56,
+      "popularity": 1020,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 12,
+        "day": 6
+      },
+      "studios": [
+        "Xebec"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 3646,
+      "title_romaji": "Glass no Usagi",
+      "title_english": "Glass Rabbit",
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 84,
+      "genres": [
+        "Drama"
+      ],
+      "tags": [
+        {
+          "name": "Historical",
+          "rank": 79,
+          "category": "Setting-Time"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 66,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Coming of Age",
+          "rank": 50,
+          "category": "Theme-Drama"
+        }
+      ],
+      "relations": [],
+      "is_adult": false,
+      "average_score": 58,
+      "popularity": 1006,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 9,
+        "day": 9
+      },
+      "studios": [],
+      "source": null,
+      "country": "JP"
+    },
+    {
+      "id": 4356,
+      "title_romaji": "Innocent Blue",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "OVA",
+      "episodes": 2,
+      "duration_min": 29,
+      "genres": [
+        "Hentai"
+      ],
+      "tags": [
+        {
+          "name": "Primarily Adult Cast",
+          "rank": 20,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Incest",
+          "rank": 20,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Large Breasts",
+          "rank": 20,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Voyeur",
+          "rank": 20,
+          "category": "Sexual Content"
+        }
+      ],
+      "relations": [
+        {
+          "id": 3728,
+          "relation": "ALTERNATIVE",
+          "title_romaji": "True Blue",
+          "format": "OVA",
+          "season": "WINTER",
+          "season_year": 2005
+        }
+      ],
+      "is_adult": true,
+      "average_score": 51,
+      "popularity": 961,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 11,
+        "day": 25
+      },
+      "studios": [],
+      "source": "VISUAL_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 5501,
+      "title_romaji": "Gun × Sword-san",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "SPECIAL",
+      "episodes": 13,
+      "duration_min": 4,
+      "genres": [
+        "Comedy"
+      ],
+      "tags": [
+        {
+          "name": "Full CGI",
+          "rank": 79,
+          "category": "Technical"
+        },
+        {
+          "name": "Parody",
+          "rank": 50,
+          "category": "Theme-Comedy"
+        },
+        {
+          "name": "Guns",
+          "rank": 20,
+          "category": "Theme-Action"
+        },
+        {
+          "name": "Chibi",
+          "rank": 20,
+          "category": "Theme-Other"
+        }
+      ],
+      "relations": [
+        {
+          "id": 411,
+          "relation": "PARENT",
+          "title_romaji": "Gun × Sword",
+          "format": "TV",
+          "season": "SUMMER",
+          "season_year": 2005
+        }
+      ],
+      "is_adult": false,
+      "average_score": 49,
+      "popularity": 910,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 10,
+        "day": 21
+      },
+      "studios": [],
+      "source": null,
+      "country": "JP"
+    },
+    {
+      "id": 2412,
+      "title_romaji": "Cambrian",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "OVA",
+      "episodes": 2,
+      "duration_min": 30,
+      "genres": [
+        "Hentai"
+      ],
+      "tags": [
+        {
+          "name": "Rape",
+          "rank": 60,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Body Horror",
+          "rank": 50,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Tentacles",
+          "rank": 20,
+          "category": "Sexual Content"
+        }
+      ],
+      "relations": [],
+      "is_adult": true,
+      "average_score": 52,
+      "popularity": 843,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 11,
+        "day": 25
+      },
+      "studios": [],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 15159,
+      "title_romaji": "Fantastic Children Special",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "SPECIAL",
+      "episodes": 1,
+      "duration_min": 6,
+      "genres": [
+        "Slice of Life"
+      ],
+      "tags": [],
+      "relations": [
+        {
+          "id": 455,
+          "relation": "PREQUEL",
+          "title_romaji": "Fantastic Children",
+          "format": "TV",
+          "season": "FALL",
+          "season_year": 2004
+        }
+      ],
+      "is_adult": false,
+      "average_score": 63,
+      "popularity": 793,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 9,
+        "day": 23
+      },
+      "studios": [],
+      "source": null,
+      "country": "JP"
+    },
+    {
+      "id": 7395,
+      "title_romaji": "Card Wang: Mix Master",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "TV",
+      "episodes": 39,
+      "duration_min": 25,
+      "genres": [
+        "Adventure",
+        "Fantasy"
+      ],
+      "tags": [
+        {
+          "name": "Kids",
+          "rank": 20,
+          "category": "Demographic"
+        },
+        {
+          "name": "Card Battle",
+          "rank": 20,
+          "category": "Theme-Game-Card & Board Game"
+        },
+        {
+          "name": "Primarily Child Cast",
+          "rank": 20,
+          "category": "Cast-Main Cast"
+        }
+      ],
+      "relations": [
+        {
+          "id": 104106,
+          "relation": "SEQUEL",
+          "title_romaji": "Choegang Habche: Mix Master",
+          "format": "TV",
+          "season": "SPRING",
+          "season_year": 2010
+        }
+      ],
+      "is_adult": false,
+      "average_score": 56,
+      "popularity": 636,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 10,
+        "day": 4
+      },
+      "studios": [],
+      "source": "VIDEO_GAME",
+      "country": "KR"
+    },
+    {
+      "id": 1905,
+      "title_romaji": "Harukanaru Toki no Naka de: Hachiyou Shou Specials",
+      "title_english": "In a Distant Time: Character Endings",
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "SPECIAL",
+      "episodes": 8,
+      "duration_min": 5,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "tags": [
+        {
+          "name": "Historical",
+          "rank": 60,
+          "category": "Setting-Time"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Male Harem",
+          "rank": 60,
+          "category": "Theme-Romance"
+        }
+      ],
+      "relations": [
+        {
+          "id": 247,
+          "relation": "PARENT",
+          "title_romaji": "Harukanaru Toki no Naka de: Hachiyou Shou",
+          "format": "TV",
+          "season": "FALL",
+          "season_year": 2004
+        }
+      ],
+      "is_adult": false,
+      "average_score": 56,
+      "popularity": 614,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 9,
+        "day": 23
+      },
+      "studios": [],
+      "source": "VISUAL_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 3070,
+      "title_romaji": "Wakusei Daikaiju Negadon",
+      "title_english": "Negadon: The Monster from Mars",
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 26,
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Mecha",
+        "Sci-Fi"
+      ],
+      "tags": [
+        {
+          "name": "Super Robot",
+          "rank": 79,
+          "category": "Theme-Sci-Fi-Mecha"
+        },
+        {
+          "name": "Kaiju",
+          "rank": 79,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Tokusatsu",
+          "rank": 79,
+          "category": "Theme-Sci-Fi"
+        },
+        {
+          "name": "Full CGI",
+          "rank": 60,
+          "category": "Technical"
+        },
+        {
+          "name": "Military",
+          "rank": 50,
+          "category": "Theme-Other-Organisations"
+        },
+        {
+          "name": "Space",
+          "rank": 20,
+          "category": "Setting-Universe"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 20,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Tragedy",
+          "rank": 20,
+          "category": "Theme-Drama"
+        },
+        {
+          "name": "CGI",
+          "rank": 20,
+          "category": "Technical"
+        },
+        {
+          "name": "Cyberpunk",
+          "rank": 20,
+          "category": "Theme-Sci-Fi"
+        },
+        {
+          "name": "Primarily Adult Cast",
+          "rank": 20,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Robots",
+          "rank": 20,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Aliens",
+          "rank": 20,
+          "category": "Cast-Traits"
+        }
+      ],
+      "relations": [],
+      "is_adult": false,
+      "average_score": 47,
+      "popularity": 600,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 10,
+        "day": 16
+      },
+      "studios": [
+        "Studio Magara"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 8928,
+      "title_romaji": "Visions of Frank: Short Films by Japan's Most Audacious Animators",
+      "title_english": "Visions of Frank",
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "OVA",
+      "episodes": 9,
+      "duration_min": 5,
+      "genres": [],
+      "tags": [
+        {
+          "name": "Stop Motion",
+          "rank": 20,
+          "category": "Technical"
+        },
+        {
+          "name": "No Dialogue",
+          "rank": 20,
+          "category": "Technical"
+        }
+      ],
+      "relations": [],
+      "is_adult": false,
+      "average_score": 54,
+      "popularity": 504,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 11,
+        "day": 25
+      },
+      "studios": [],
+      "source": null,
+      "country": "JP"
+    },
+    {
+      "id": 13793,
+      "title_romaji": "Fashion no Hajimari",
+      "title_english": "Beginning of fashion",
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "ONA",
+      "episodes": 1,
+      "duration_min": 1,
+      "genres": [
+        "Comedy"
+      ],
+      "tags": [
+        {
+          "name": "Fashion",
+          "rank": 20,
+          "category": "Theme-Arts"
+        },
+        {
+          "name": "Animals",
+          "rank": 20,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Anthropomorphism",
+          "rank": 20,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Primarily Animal Cast",
+          "rank": 20,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Wilderness",
+          "rank": 20,
+          "category": "Setting-Scene"
+        }
+      ],
+      "relations": [],
+      "is_adult": false,
+      "average_score": 43,
+      "popularity": 465,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 11,
+        "day": 16
+      },
+      "studios": [],
+      "source": null,
+      "country": "JP"
+    },
+    {
+      "id": 19479,
+      "title_romaji": "Monkey Punch Manga Katsudou Dai Shashin: Crime Mate Special",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "SPECIAL",
+      "episodes": 1,
+      "duration_min": 15,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Ecchi"
+      ],
+      "tags": [
+        {
+          "name": "Parody",
+          "rank": 50,
+          "category": "Theme-Comedy"
+        }
+      ],
+      "relations": [
+        {
+          "id": 5343,
+          "relation": "PARENT",
+          "title_romaji": "Monkey Punch Manga Katsudou Dai Shashin",
+          "format": "TV",
+          "season": "SUMMER",
+          "season_year": 2004
+        },
+        {
+          "id": 15399,
+          "relation": "CHARACTER",
+          "title_romaji": "The Siamese: First Mission",
+          "format": "MOVIE",
+          "season": "FALL",
+          "season_year": 2001
+        }
+      ],
+      "is_adult": false,
+      "average_score": 47,
+      "popularity": 364,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 9,
+        "day": 14
+      },
+      "studios": [
+        "TMS Entertainment"
+      ],
+      "source": null,
+      "country": "JP"
+    },
+    {
+      "id": 8595,
+      "title_romaji": "Kotencotenco",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "TV",
+      "episodes": 52,
+      "duration_min": 25,
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "tags": [
+        {
+          "name": "Kids",
+          "rank": 50,
+          "category": "Demographic"
+        },
+        {
+          "name": "Magic",
+          "rank": 50,
+          "category": "Theme-Fantasy"
+        }
+      ],
+      "relations": [],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 339,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 10,
+        "day": 6
+      },
+      "studios": [],
+      "source": null,
+      "country": "JP"
+    },
+    {
+      "id": 15937,
+      "title_romaji": "Monster Farm 5: Circus Caravan OVA - Kessei!! Orcoro Circus",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "OVA",
+      "episodes": 1,
+      "duration_min": 8,
+      "genres": [
+        "Adventure"
+      ],
+      "tags": [],
+      "relations": [
+        {
+          "id": 13201,
+          "relation": "PREQUEL",
+          "title_romaji": "Monster Farm: Legend e no Michi",
+          "format": "TV",
+          "season": "SPRING",
+          "season_year": 2000
+        }
+      ],
+      "is_adult": false,
+      "average_score": 50,
+      "popularity": 324,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 11,
+        "day": 16
+      },
+      "studios": [],
+      "source": "VIDEO_GAME",
+      "country": "JP"
+    },
+    {
+      "id": 3832,
+      "title_romaji": "Rebirth Moon Divergence",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "OVA",
+      "episodes": 1,
+      "duration_min": 17,
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "tags": [],
+      "relations": [],
+      "is_adult": false,
+      "average_score": 31,
+      "popularity": 283,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 11,
+        "day": 23
+      },
+      "studios": [],
+      "source": null,
+      "country": "JP"
+    },
+    {
+      "id": 17469,
+      "title_romaji": "Kouchuu Ouja Mushiking: Greatest Champion e no Michi",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 50,
+      "genres": [
+        "Adventure",
+        "Fantasy"
+      ],
+      "tags": [],
+      "relations": [
+        {
+          "id": 4050,
+          "relation": "PARENT",
+          "title_romaji": "Kouchuu Ouja Mushiking: Mori no Tami no Densetsu",
+          "format": "TV",
+          "season": "SPRING",
+          "season_year": 2005
+        }
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 225,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 12,
+        "day": 17
+      },
+      "studios": [],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 5602,
+      "title_romaji": "NAVIA DRATP",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "ONA",
+      "episodes": 5,
+      "duration_min": 3,
+      "genres": [
+        "Fantasy",
+        "Music"
+      ],
+      "tags": [
+        {
+          "name": "Advertisement",
+          "rank": 20,
+          "category": "Technical"
+        }
+      ],
+      "relations": [],
+      "is_adult": false,
+      "average_score": 43,
+      "popularity": 222,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 9,
+        "day": 2
+      },
+      "studios": [],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 129320,
+      "title_romaji": "Meng Li Ren",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "TV",
+      "episodes": 26,
+      "duration_min": 23,
+      "genres": [
+        "Fantasy",
+        "Slice of Life"
+      ],
+      "tags": [],
+      "relations": [],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 153,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 12,
+        "day": 12
+      },
+      "studios": [
+        "CCTV Animation"
+      ],
+      "source": "MANGA",
+      "country": "CN"
+    },
+    {
+      "id": 145778,
+      "title_romaji": "Kochira Katsushikaku Kameari Kouenmae Hashutsujo Special: Ryou-san to Chuuken Lucky Monogatari - Kameari Dai Houimou wo Kawase!!",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "SPECIAL",
+      "episodes": 1,
+      "duration_min": 42,
+      "genres": [
+        "Comedy"
+      ],
+      "tags": [],
+      "relations": [
+        {
+          "id": 3545,
+          "relation": "PARENT",
+          "title_romaji": "Kochira Katsushikaku Kameari Kouenmae Hashutsujo (TV)",
+          "format": "TV",
+          "season": "SUMMER",
+          "season_year": 1996
+        }
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 147,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 10,
+        "day": 23
+      },
+      "studios": [],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 145795,
+      "title_romaji": "Wonder Beat Daisakusen: Pilot Film",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "SPECIAL",
+      "episodes": 1,
+      "duration_min": 26,
+      "genres": [
+        "Action",
+        "Sci-Fi"
+      ],
+      "tags": [
+        {
+          "name": "Male Protagonist",
+          "rank": 20,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Medicine",
+          "rank": 20,
+          "category": "Theme-Other"
+        }
+      ],
+      "relations": [
+        {
+          "id": 4083,
+          "relation": "ALTERNATIVE",
+          "title_romaji": "Wonder Beat Scramble",
+          "format": "TV",
+          "season": "SPRING",
+          "season_year": 1986
+        },
+        {
+          "id": 145796,
+          "relation": "CHARACTER",
+          "title_romaji": "Wonder Beat Daisakusen Profile",
+          "format": "SPECIAL",
+          "season": null,
+          "season_year": null
+        }
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 44,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 11,
+        "day": 30
+      },
+      "studios": [
+        "Mushi Production"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 193472,
+      "title_romaji": "Tian Jiang Xiaozi",
+      "title_english": null,
+      "season": "FALL",
+      "season_year": 2005,
+      "format": "TV_SHORT",
+      "episodes": 52,
+      "duration_min": 14,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "tags": [],
+      "relations": [],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 23,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2005,
+        "month": 11,
+        "day": 12
+      },
+      "studios": [],
+      "source": "ORIGINAL",
+      "country": "CN"
+    }
+  ]
+}

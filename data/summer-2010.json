@@ -1,0 +1,7450 @@
+{
+  "collected_at": "2026-12-21",
+  "season": "SUMMER",
+  "season_year": 2010,
+  "count": 101,
+  "items": [
+    {
+      "id": 8074,
+      "title_romaji": "Gakuen Mokushiroku: HIGHSCHOOL OF THE DEAD",
+      "title_english": "High School of the Dead",
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Drama",
+        "Ecchi",
+        "Horror",
+        "Romance",
+        "Supernatural"
+      ],
+      "tags": [
+        {
+          "name": "Survival",
+          "rank": 98,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Zombie",
+          "rank": 98,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Pandemic",
+          "rank": 94,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Gore",
+          "rank": 88,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Urban Fantasy",
+          "rank": 79,
+          "category": "Setting-Universe"
+        },
+        {
+          "name": "Primarily Teen Cast",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Ensemble Cast",
+          "rank": 78,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 76,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Nudity",
+          "rank": 76,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Body Horror",
+          "rank": 76,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Female Harem",
+          "rank": 74,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Guns",
+          "rank": 73,
+          "category": "Theme-Action"
+        },
+        {
+          "name": "Heterosexual",
+          "rank": 62,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Swordplay",
+          "rank": 60,
+          "category": "Theme-Action"
+        },
+        {
+          "name": "Love Triangle",
+          "rank": 60,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Ojou-sama",
+          "rank": 60,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Tsundere",
+          "rank": 57,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Shounen",
+          "rank": 52,
+          "category": "Demographic"
+        },
+        {
+          "name": "School",
+          "rank": 50,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Military",
+          "rank": 46,
+          "category": "Theme-Other-Organisations"
+        },
+        {
+          "name": "Assassins",
+          "rank": 40,
+          "category": "Theme-Other-Organisations"
+        },
+        {
+          "name": "Police",
+          "rank": 33,
+          "category": "Theme-Other-Organisations"
+        },
+        {
+          "name": "Unrequited Love",
+          "rank": 30,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 28,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Animals",
+          "rank": 25,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Suicide",
+          "rank": 20,
+          "category": "Theme-Drama"
+        }
+      ],
+      "relations": [
+        {
+          "id": 9515,
+          "relation": "SEQUEL",
+          "title_romaji": "Gakuen Mokushiroku: HIGHSCHOOL OF THE DEAD - Drifters of the Dead",
+          "format": "OVA",
+          "season": "SPRING",
+          "season_year": 2011
+        }
+      ],
+      "is_adult": false,
+      "average_score": 67,
+      "popularity": 294890,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 7,
+        "day": 5
+      },
+      "studios": [
+        "MADHOUSE"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 7724,
+      "title_romaji": "Shiki",
+      "title_english": "Shiki",
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "TV",
+      "episodes": 22,
+      "duration_min": 23,
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Supernatural",
+        "Thriller"
+      ],
+      "tags": [
+        {
+          "name": "Survival",
+          "rank": 96,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Rural",
+          "rank": 89,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Ensemble Cast",
+          "rank": 81,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Philosophy",
+          "rank": 78,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Gore",
+          "rank": 76,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Denpa",
+          "rank": 76,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Urban Fantasy",
+          "rank": 68,
+          "category": "Setting-Universe"
+        },
+        {
+          "name": "Pandemic",
+          "rank": 67,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Medicine",
+          "rank": 61,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Achronological Order",
+          "rank": 60,
+          "category": "Setting-Time"
+        },
+        {
+          "name": "Yandere",
+          "rank": 57,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Revenge",
+          "rank": 54,
+          "category": "Theme-Drama"
+        },
+        {
+          "name": "Religion",
+          "rank": 53,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Writing",
+          "rank": 46,
+          "category": "Theme-Arts"
+        },
+        {
+          "name": "Guns",
+          "rank": 40,
+          "category": "Theme-Action"
+        },
+        {
+          "name": "Primarily Teen Cast",
+          "rank": 30,
+          "category": "Cast-Main Cast"
+        }
+      ],
+      "relations": [
+        {
+          "id": 10083,
+          "relation": "SIDE_STORY",
+          "title_romaji": "Shiki Specials",
+          "format": "SPECIAL",
+          "season": "SPRING",
+          "season_year": 2011
+        }
+      ],
+      "is_adult": false,
+      "average_score": 75,
+      "popularity": 134915,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 7,
+        "day": 9
+      },
+      "studios": [
+        "Daume"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 8675,
+      "title_romaji": "Seitokai Yakuindomo",
+      "title_english": "Seitokai Yakuindomo",
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "TV",
+      "episodes": 13,
+      "duration_min": 24,
+      "genres": [
+        "Comedy",
+        "Slice of Life"
+      ],
+      "tags": [
+        {
+          "name": "School",
+          "rank": 99,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Heterosexual",
+          "rank": 92,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "School Club",
+          "rank": 90,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Primarily Female Cast",
+          "rank": 88,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Parody",
+          "rank": 87,
+          "category": "Theme-Comedy"
+        },
+        {
+          "name": "Ensemble Cast",
+          "rank": 81,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Episodic",
+          "rank": 74,
+          "category": "Technical"
+        },
+        {
+          "name": "Shounen",
+          "rank": 73,
+          "category": "Demographic"
+        },
+        {
+          "name": "Primarily Teen Cast",
+          "rank": 68,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Female Harem",
+          "rank": 60,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Meta",
+          "rank": 60,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Kuudere",
+          "rank": 44,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Chibi",
+          "rank": 40,
+          "category": "Theme-Other"
+        }
+      ],
+      "relations": [
+        {
+          "id": 10119,
+          "relation": "SEQUEL",
+          "title_romaji": "Seitokai Yakuindomo OVA",
+          "format": "OVA",
+          "season": "SPRING",
+          "season_year": 2011
+        }
+      ],
+      "is_adult": false,
+      "average_score": 73,
+      "popularity": 112568,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 7,
+        "day": 4
+      },
+      "studios": [
+        "GoHands"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 7711,
+      "title_romaji": "Karigurashi no Arrietty",
+      "title_english": "The Secret World of Arrietty",
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 94,
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Fantasy"
+      ],
+      "tags": [
+        {
+          "name": "Rural",
+          "rank": 90,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 85,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Classic Literature",
+          "rank": 84,
+          "category": "Theme-Arts"
+        },
+        {
+          "name": "Family Life",
+          "rank": 83,
+          "category": "Theme-Slice of Life"
+        },
+        {
+          "name": "Coming of Age",
+          "rank": 76,
+          "category": "Theme-Drama"
+        },
+        {
+          "name": "Work",
+          "rank": 48,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Iyashikei",
+          "rank": 33,
+          "category": "Theme-Slice of Life"
+        },
+        {
+          "name": "Horticulture",
+          "rank": 20,
+          "category": "Theme-Slice of Life"
+        },
+        {
+          "name": "Interspecies",
+          "rank": 20,
+          "category": "Theme-Romance"
+        }
+      ],
+      "relations": [],
+      "is_adult": false,
+      "average_score": 78,
+      "popularity": 111273,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 7,
+        "day": 17
+      },
+      "studios": [
+        "Studio Ghibli"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 6707,
+      "title_romaji": "Kuroshitsuji II",
+      "title_english": "Black Butler II",
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Fantasy",
+        "Mystery",
+        "Supernatural"
+      ],
+      "tags": [
+        {
+          "name": "Demons",
+          "rank": 95,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Butler",
+          "rank": 84,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Historical",
+          "rank": 79,
+          "category": "Setting-Time"
+        },
+        {
+          "name": "Shounen",
+          "rank": 79,
+          "category": "Demographic"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Alternate Universe",
+          "rank": 79,
+          "category": "Setting-Universe"
+        },
+        {
+          "name": "Urban Fantasy",
+          "rank": 79,
+          "category": "Setting-Universe"
+        },
+        {
+          "name": "Primarily Male Cast",
+          "rank": 76,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Anti-Hero",
+          "rank": 75,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Foreign",
+          "rank": 75,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Crossdressing",
+          "rank": 73,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Kuudere",
+          "rank": 73,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Gender Bending",
+          "rank": 46,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Urban",
+          "rank": 40,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Transgender",
+          "rank": 40,
+          "category": "Cast-Traits"
+        }
+      ],
+      "relations": [
+        {
+          "id": 4898,
+          "relation": "PREQUEL",
+          "title_romaji": "Kuroshitsuji",
+          "format": "TV",
+          "season": "FALL",
+          "season_year": 2008
+        },
+        {
+          "id": 9136,
+          "relation": "SIDE_STORY",
+          "title_romaji": "Kuroshitsuji II OVA",
+          "format": "OVA",
+          "season": "FALL",
+          "season_year": 2010
+        },
+        {
+          "id": 20606,
+          "relation": "ALTERNATIVE",
+          "title_romaji": "Kuroshitsuji: Book of Circus",
+          "format": "TV",
+          "season": "SUMMER",
+          "season_year": 2014
+        }
+      ],
+      "is_adult": false,
+      "average_score": 67,
+      "popularity": 104947,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 7,
+        "day": 2
+      },
+      "studios": [
+        "A-1 Pictures"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 8676,
+      "title_romaji": "Amagami SS",
+      "title_english": "Amagami SS",
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "TV",
+      "episodes": 25,
+      "duration_min": 24,
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life"
+      ],
+      "tags": [
+        {
+          "name": "School",
+          "rank": 88,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Ensemble Cast",
+          "rank": 86,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 84,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Heterosexual",
+          "rank": 79,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Primarily Female Cast",
+          "rank": 72,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Alternate Universe",
+          "rank": 64,
+          "category": "Setting-Universe"
+        },
+        {
+          "name": "Female Harem",
+          "rank": 60,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Kuudere",
+          "rank": 60,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "School Club",
+          "rank": 40,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Time Manipulation",
+          "rank": 40,
+          "category": "Theme-Sci-Fi"
+        },
+        {
+          "name": "Swimming",
+          "rank": 36,
+          "category": "Theme-Game-Sport"
+        },
+        {
+          "name": "Tokusatsu",
+          "rank": 20,
+          "category": "Theme-Sci-Fi"
+        }
+      ],
+      "relations": [
+        {
+          "id": 11235,
+          "relation": "SEQUEL",
+          "title_romaji": "Amagami SS+ plus",
+          "format": "TV",
+          "season": "WINTER",
+          "season_year": 2012
+        },
+        {
+          "id": 9117,
+          "relation": "SIDE_STORY",
+          "title_romaji": "Amagami SS OVA",
+          "format": "OVA",
+          "season": "SUMMER",
+          "season_year": 2011
+        },
+        {
+          "id": 9925,
+          "relation": "SIDE_STORY",
+          "title_romaji": "Amagami SS: Imouto",
+          "format": "OVA",
+          "season": "SPRING",
+          "season_year": 2011
+        }
+      ],
+      "is_adult": false,
+      "average_score": 69,
+      "popularity": 91440,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 7,
+        "day": 2
+      },
+      "studios": [
+        "AIC"
+      ],
+      "source": "VISUAL_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 4901,
+      "title_romaji": "BLACK LAGOON: Roberta's Blood Trail",
+      "title_english": "Black Lagoon: Roberta's Blood Trail",
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "OVA",
+      "episodes": 5,
+      "duration_min": 33,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Thriller"
+      ],
+      "tags": [
+        {
+          "name": "Guns",
+          "rank": 96,
+          "category": "Theme-Action"
+        },
+        {
+          "name": "Gore",
+          "rank": 94,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Noir",
+          "rank": 90,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Revenge",
+          "rank": 88,
+          "category": "Theme-Drama"
+        },
+        {
+          "name": "Seinen",
+          "rank": 86,
+          "category": "Demographic"
+        },
+        {
+          "name": "Crime",
+          "rank": 85,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Primarily Adult Cast",
+          "rank": 83,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Anti-Hero",
+          "rank": 82,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Mafia",
+          "rank": 80,
+          "category": "Theme-Other-Organisations"
+        },
+        {
+          "name": "Ensemble Cast",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Tomboy",
+          "rank": 79,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Military",
+          "rank": 75,
+          "category": "Theme-Other-Organisations"
+        },
+        {
+          "name": "War",
+          "rank": 73,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Foreign",
+          "rank": 71,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Maids",
+          "rank": 71,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 66,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 66,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Gangs",
+          "rank": 62,
+          "category": "Theme-Other-Organisations"
+        },
+        {
+          "name": "Pirates",
+          "rank": 60,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Orphan",
+          "rank": 60,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Nudity",
+          "rank": 55,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Politics",
+          "rank": 50,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Triads",
+          "rank": 50,
+          "category": "Theme-Other-Organisations"
+        },
+        {
+          "name": "Rape",
+          "rank": 40,
+          "category": "Sexual Content"
+        }
+      ],
+      "relations": [
+        {
+          "id": 1519,
+          "relation": "PREQUEL",
+          "title_romaji": "BLACK LAGOON: The Second Barrage",
+          "format": "TV",
+          "season": "FALL",
+          "season_year": 2006
+        }
+      ],
+      "is_adult": false,
+      "average_score": 79,
+      "popularity": 68299,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 6,
+        "day": 27
+      },
+      "studios": [
+        "MADHOUSE"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 8086,
+      "title_romaji": "Densetsu no Yuusha no Densetsu",
+      "title_english": "The Legend of the Legendary Heroes",
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "TV",
+      "episodes": 24,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "tags": [
+        {
+          "name": "Magic",
+          "rank": 95,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "War",
+          "rank": 73,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Swordplay",
+          "rank": 60,
+          "category": "Theme-Action"
+        },
+        {
+          "name": "Politics",
+          "rank": 60,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Military",
+          "rank": 46,
+          "category": "Theme-Other-Organisations"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 20,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Slapstick",
+          "rank": 20,
+          "category": "Theme-Comedy"
+        },
+        {
+          "name": "Kuudere",
+          "rank": 20,
+          "category": "Cast-Traits"
+        }
+      ],
+      "relations": [
+        {
+          "id": 10934,
+          "relation": "CHARACTER",
+          "title_romaji": "Itsuka Tenma no Kuro Usagi OVA",
+          "format": "OVA",
+          "season": "FALL",
+          "season_year": 2011
+        }
+      ],
+      "is_adult": false,
+      "average_score": 71,
+      "popularity": 60634,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 7,
+        "day": 2
+      },
+      "studios": [
+        "ZEXCS"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 8246,
+      "title_romaji": "NARUTO: Shippuuden - The Lost Tower",
+      "title_english": "Naruto Shippuden the Movie: The Lost Tower",
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 85,
+      "genres": [
+        "Action",
+        "Comedy"
+      ],
+      "tags": [
+        {
+          "name": "Shounen",
+          "rank": 79,
+          "category": "Demographic"
+        },
+        {
+          "name": "Super Power",
+          "rank": 79,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Robots",
+          "rank": 79,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Ninja",
+          "rank": 79,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 66,
+          "category": "Cast-Main Cast"
+        }
+      ],
+      "relations": [
+        {
+          "id": 1735,
+          "relation": "PARENT",
+          "title_romaji": "NARUTO: Shippuuden",
+          "format": "TV",
+          "season": "WINTER",
+          "season_year": 2007
+        },
+        {
+          "id": 10659,
+          "relation": "OTHER",
+          "title_romaji": "NARUTO: Soyokazeden - Naruto to Mashin to Mitsu no Onegai Dattebayo!!",
+          "format": "SPECIAL",
+          "season": "SUMMER",
+          "season_year": 2010
+        }
+      ],
+      "is_adult": false,
+      "average_score": 71,
+      "popularity": 57042,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 7,
+        "day": 31
+      },
+      "studios": [
+        "Studio Pierrot"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 8142,
+      "title_romaji": "Colorful",
+      "title_english": "Colorful ~ The Motion Picture",
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 127,
+      "genres": [
+        "Drama",
+        "Slice of Life",
+        "Supernatural"
+      ],
+      "tags": [
+        {
+          "name": "Male Protagonist",
+          "rank": 98,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Suicide",
+          "rank": 92,
+          "category": "Theme-Drama"
+        },
+        {
+          "name": "Philosophy",
+          "rank": 91,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Family Life",
+          "rank": 90,
+          "category": "Theme-Slice of Life"
+        },
+        {
+          "name": "Rehabilitation",
+          "rank": 85,
+          "category": "Theme-Drama"
+        },
+        {
+          "name": "Urban",
+          "rank": 79,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Primarily Teen Cast",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "School",
+          "rank": 78,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Afterlife",
+          "rank": 78,
+          "category": "Setting-Universe"
+        },
+        {
+          "name": "Bullying",
+          "rank": 60,
+          "category": "Theme-Drama"
+        },
+        {
+          "name": "Drawing",
+          "rank": 58,
+          "category": "Theme-Arts"
+        },
+        {
+          "name": "POV",
+          "rank": 20,
+          "category": "Technical"
+        }
+      ],
+      "relations": [],
+      "is_adult": false,
+      "average_score": 75,
+      "popularity": 56197,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 8,
+        "day": 21
+      },
+      "studios": [
+        "Sunrise",
+        "Ascension"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 7769,
+      "title_romaji": "Ookami-san to Shichinin no Nakama-tachi",
+      "title_english": "Okami-san and Her Seven Companions",
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "tags": [
+        {
+          "name": "Parody",
+          "rank": 84,
+          "category": "Theme-Comedy"
+        },
+        {
+          "name": "School",
+          "rank": 79,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Tomboy",
+          "rank": 79,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Heterosexual",
+          "rank": 79,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Meta",
+          "rank": 76,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Tsundere",
+          "rank": 73,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "School Club",
+          "rank": 70,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Fairy Tale",
+          "rank": 60,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Boxing",
+          "rank": 30,
+          "category": "Theme-Game-Sport"
+        },
+        {
+          "name": "Crossdressing",
+          "rank": 20,
+          "category": "Cast-Traits"
+        }
+      ],
+      "relations": [
+        {
+          "id": 4224,
+          "relation": "CHARACTER",
+          "title_romaji": "Toradora!",
+          "format": "TV",
+          "season": "FALL",
+          "season_year": 2008
+        },
+        {
+          "id": 6213,
+          "relation": "CHARACTER",
+          "title_romaji": "Toaru Kagaku no Railgun",
+          "format": "TV",
+          "season": "FALL",
+          "season_year": 2009
+        }
+      ],
+      "is_adult": false,
+      "average_score": 68,
+      "popularity": 53340,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 7,
+        "day": 1
+      },
+      "studios": [
+        "J.C.STAFF"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 7592,
+      "title_romaji": "Nurarihyon no Mago",
+      "title_english": "Nura: Rise of the Yokai Clan",
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "TV",
+      "episodes": 24,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Supernatural"
+      ],
+      "tags": [
+        {
+          "name": "Male Protagonist",
+          "rank": 84,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Shounen",
+          "rank": 79,
+          "category": "Demographic"
+        },
+        {
+          "name": "Super Power",
+          "rank": 79,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Urban Fantasy",
+          "rank": 79,
+          "category": "Setting-Universe"
+        },
+        {
+          "name": "Demons",
+          "rank": 76,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Dissociative Identities",
+          "rank": 75,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Youkai",
+          "rank": 72,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Shapeshifting",
+          "rank": 53,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Politics",
+          "rank": 30,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Swordplay",
+          "rank": 20,
+          "category": "Theme-Action"
+        },
+        {
+          "name": "School",
+          "rank": 20,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "School Club",
+          "rank": 20,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Kuudere",
+          "rank": 20,
+          "category": "Cast-Traits"
+        }
+      ],
+      "relations": [
+        {
+          "id": 10049,
+          "relation": "SEQUEL",
+          "title_romaji": "Nurarihyon no Mago: Sennen Makyou",
+          "format": "TV",
+          "season": "SUMMER",
+          "season_year": 2011
+        },
+        {
+          "id": 10886,
+          "relation": "SIDE_STORY",
+          "title_romaji": "Nurarihyon no Mago: Gekitou Dai Futsal Taikai! Nuragumi W Cup!!",
+          "format": "SPECIAL",
+          "season": "FALL",
+          "season_year": 2010
+        }
+      ],
+      "is_adult": false,
+      "average_score": 73,
+      "popularity": 52554,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 7,
+        "day": 6
+      },
+      "studios": [
+        "Studio DEEN"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 6166,
+      "title_romaji": "Asobi ni Iku yo!",
+      "title_english": "Cat Planet Cuties",
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Comedy",
+        "Ecchi",
+        "Romance",
+        "Sci-Fi"
+      ],
+      "tags": [
+        {
+          "name": "Nekomimi",
+          "rank": 87,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Kemonomimi",
+          "rank": 86,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Female Harem",
+          "rank": 77,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Aliens",
+          "rank": 76,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Heterosexual",
+          "rank": 70,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Nudity",
+          "rank": 68,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Primarily Female Cast",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Love Triangle",
+          "rank": 60,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Episodic",
+          "rank": 60,
+          "category": "Technical"
+        },
+        {
+          "name": "Guns",
+          "rank": 56,
+          "category": "Theme-Action"
+        },
+        {
+          "name": "CGI",
+          "rank": 50,
+          "category": "Technical"
+        },
+        {
+          "name": "Maids",
+          "rank": 40,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Tomboy",
+          "rank": 20,
+          "category": "Cast-Traits"
+        }
+      ],
+      "relations": [
+        {
+          "id": 9618,
+          "relation": "SIDE_STORY",
+          "title_romaji": "Asobi ni Iku yo! Asobi ni Oide",
+          "format": "OVA",
+          "season": "SUMMER",
+          "season_year": 2011
+        },
+        {
+          "id": 1195,
+          "relation": "CHARACTER",
+          "title_romaji": "Zero no Tsukaima",
+          "format": "TV",
+          "season": "SUMMER",
+          "season_year": 2006
+        },
+        {
+          "id": 5940,
+          "relation": "CHARACTER",
+          "title_romaji": "Seiken no Blacksmith",
+          "format": "TV",
+          "season": "FALL",
+          "season_year": 2009
+        },
+        {
+          "id": 6205,
+          "relation": "CHARACTER",
+          "title_romaji": "Kämpfer",
+          "format": "TV",
+          "season": "FALL",
+          "season_year": 2009
+        }
+      ],
+      "is_adult": false,
+      "average_score": 61,
+      "popularity": 43972,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 7,
+        "day": 11
+      },
+      "studios": [
+        "AIC Plus+"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 5277,
+      "title_romaji": "Sekirei: Pure Engagement",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "TV",
+      "episodes": 13,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Ecchi"
+      ],
+      "tags": [
+        {
+          "name": "Nudity",
+          "rank": 90,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Female Harem",
+          "rank": 85,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Super Power",
+          "rank": 80,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 70,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Primarily Female Cast",
+          "rank": 70,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Seinen",
+          "rank": 60,
+          "category": "Demographic"
+        },
+        {
+          "name": "Battle Royale",
+          "rank": 60,
+          "category": "Theme-Action"
+        },
+        {
+          "name": "Tragedy",
+          "rank": 30,
+          "category": "Theme-Drama"
+        },
+        {
+          "name": "Polyamorous",
+          "rank": 20,
+          "category": "Theme-Romance"
+        }
+      ],
+      "relations": [
+        {
+          "id": 4063,
+          "relation": "PREQUEL",
+          "title_romaji": "Sekirei",
+          "format": "TV",
+          "season": "SUMMER",
+          "season_year": 2008
+        },
+        {
+          "id": 9355,
+          "relation": "SIDE_STORY",
+          "title_romaji": "Sekirei: Pure Engagement Special",
+          "format": "SPECIAL",
+          "season": "SUMMER",
+          "season_year": 2010
+        }
+      ],
+      "is_adult": false,
+      "average_score": 68,
+      "popularity": 43843,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 6,
+        "day": 13
+      },
+      "studios": [
+        "Seven Arcs"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 8408,
+      "title_romaji": "Durarara!! Specials",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "SPECIAL",
+      "episodes": 2,
+      "duration_min": 23,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Supernatural"
+      ],
+      "tags": [
+        {
+          "name": "Urban Fantasy",
+          "rank": 95,
+          "category": "Setting-Universe"
+        },
+        {
+          "name": "Mythology",
+          "rank": 79,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Achronological Order",
+          "rank": 73,
+          "category": "Setting-Time"
+        },
+        {
+          "name": "Gangs",
+          "rank": 66,
+          "category": "Theme-Other-Organisations"
+        },
+        {
+          "name": "Delinquents",
+          "rank": 66,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Ensemble Cast",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Twins",
+          "rank": 53,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Incest",
+          "rank": 20,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Kuudere",
+          "rank": 20,
+          "category": "Cast-Traits"
+        }
+      ],
+      "relations": [
+        {
+          "id": 6746,
+          "relation": "PARENT",
+          "title_romaji": "Durarara!!",
+          "format": "TV",
+          "season": "WINTER",
+          "season_year": 2010
+        }
+      ],
+      "is_adult": false,
+      "average_score": 75,
+      "popularity": 34658,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 8,
+        "day": 25
+      },
+      "studios": [
+        "Brain's Base"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 7059,
+      "title_romaji": "Black★Rock Shooter (OVA)",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "OVA",
+      "episodes": 1,
+      "duration_min": 52,
+      "genres": [
+        "Action",
+        "Drama",
+        "Slice of Life"
+      ],
+      "tags": [
+        {
+          "name": "School",
+          "rank": 85,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "School Club",
+          "rank": 79,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Guns",
+          "rank": 79,
+          "category": "Theme-Action"
+        },
+        {
+          "name": "Urban Fantasy",
+          "rank": 79,
+          "category": "Setting-Universe"
+        },
+        {
+          "name": "Urban",
+          "rank": 79,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 76,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Alternate Universe",
+          "rank": 68,
+          "category": "Setting-Universe"
+        },
+        {
+          "name": "Swordplay",
+          "rank": 60,
+          "category": "Theme-Action"
+        },
+        {
+          "name": "Primarily Female Cast",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Primarily Teen Cast",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Volleyball",
+          "rank": 50,
+          "category": "Theme-Game-Sport"
+        },
+        {
+          "name": "Basketball",
+          "rank": 50,
+          "category": "Theme-Game-Sport"
+        },
+        {
+          "name": "LGBTQ+ Themes",
+          "rank": 50,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Spearplay",
+          "rank": 50,
+          "category": "Theme-Action"
+        }
+      ],
+      "relations": [
+        {
+          "id": 11285,
+          "relation": "ALTERNATIVE",
+          "title_romaji": "Black★Rock Shooter (TV)",
+          "format": "TV",
+          "season": "WINTER",
+          "season_year": 2012
+        },
+        {
+          "id": 12079,
+          "relation": "CHARACTER",
+          "title_romaji": "Black★Rock Shooter",
+          "format": "MUSIC",
+          "season": null,
+          "season_year": null
+        }
+      ],
+      "is_adult": false,
+      "average_score": 67,
+      "popularity": 30634,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 7,
+        "day": 24
+      },
+      "studios": [
+        "Ordet"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 7627,
+      "title_romaji": "Mitsudomoe",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "TV",
+      "episodes": 13,
+      "duration_min": 24,
+      "genres": [
+        "Comedy",
+        "Ecchi",
+        "Slice of Life"
+      ],
+      "tags": [
+        {
+          "name": "Primarily Child Cast",
+          "rank": 95,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "School",
+          "rank": 86,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Teacher",
+          "rank": 68,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Meta",
+          "rank": 55,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Kuudere",
+          "rank": 55,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Bullying",
+          "rank": 53,
+          "category": "Theme-Drama"
+        },
+        {
+          "name": "Cute Girls Doing Cute Things",
+          "rank": 52,
+          "category": "Theme-Slice of Life"
+        },
+        {
+          "name": "Shounen",
+          "rank": 50,
+          "category": "Demographic"
+        },
+        {
+          "name": "Family Life",
+          "rank": 47,
+          "category": "Theme-Slice of Life"
+        }
+      ],
+      "relations": [
+        {
+          "id": 9510,
+          "relation": "SEQUEL",
+          "title_romaji": "Mitsudomoe Zouryouchuu!",
+          "format": "TV",
+          "season": "WINTER",
+          "season_year": 2011
+        },
+        {
+          "id": 9396,
+          "relation": "SIDE_STORY",
+          "title_romaji": "Mitsudomoe: OPPAI IPPAI Mama Genki",
+          "format": "SPECIAL",
+          "season": "WINTER",
+          "season_year": 2011
+        }
+      ],
+      "is_adult": false,
+      "average_score": 71,
+      "popularity": 26767,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 7,
+        "day": 3
+      },
+      "studios": [
+        "Bridge"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 7695,
+      "title_romaji": "Pocket Monsters Diamond & Pearl: Genei no Hasha Zoroark",
+      "title_english": "Pokémon: Zoroark—Master of Illusions",
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 96,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "tags": [
+        {
+          "name": "Environmental",
+          "rank": 79,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Animals",
+          "rank": 79,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Creature Taming",
+          "rank": 79,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Kids",
+          "rank": 60,
+          "category": "Demographic"
+        },
+        {
+          "name": "Conspiracy",
+          "rank": 60,
+          "category": "Theme-Drama"
+        },
+        {
+          "name": "Shapeshifting",
+          "rank": 40,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "CGI",
+          "rank": 20,
+          "category": "Technical"
+        },
+        {
+          "name": "Urban Fantasy",
+          "rank": 20,
+          "category": "Setting-Universe"
+        },
+        {
+          "name": "Proxy Battle",
+          "rank": 20,
+          "category": "Theme-Other"
+        }
+      ],
+      "relations": [
+        {
+          "id": 1565,
+          "relation": "PARENT",
+          "title_romaji": "Pocket Monsters Diamond & Pearl",
+          "format": "TV",
+          "season": "FALL",
+          "season_year": 2006
+        },
+        {
+          "id": 6178,
+          "relation": "PREQUEL",
+          "title_romaji": "Pocket Monsters Diamond & Pearl: Arceus Choukoku no Jikuu e",
+          "format": "MOVIE",
+          "season": "SUMMER",
+          "season_year": 2009
+        }
+      ],
+      "is_adult": false,
+      "average_score": 66,
+      "popularity": 23744,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 7,
+        "day": 10
+      },
+      "studios": [
+        "OLM"
+      ],
+      "source": "VIDEO_GAME",
+      "country": "JP"
+    },
+    {
+      "id": 10298,
+      "title_romaji": "Kaichou wa Maid-sama!: Goshujin-sama to Asonjao♥",
+      "title_english": "Maid-Sama! LaLa Special",
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "SPECIAL",
+      "episodes": 1,
+      "duration_min": 12,
+      "genres": [
+        "Comedy"
+      ],
+      "tags": [
+        {
+          "name": "Shoujo",
+          "rank": 79,
+          "category": "Demographic"
+        },
+        {
+          "name": "Parody",
+          "rank": 60,
+          "category": "Theme-Comedy"
+        },
+        {
+          "name": "Bar",
+          "rank": 60,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "School",
+          "rank": 50,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Work",
+          "rank": 20,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Maids",
+          "rank": 20,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Kuudere",
+          "rank": 20,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Restaurant",
+          "rank": 20,
+          "category": "Setting-Scene"
+        }
+      ],
+      "relations": [
+        {
+          "id": 7054,
+          "relation": "PARENT",
+          "title_romaji": "Kaichou wa Maid-sama!",
+          "format": "TV",
+          "season": "SPRING",
+          "season_year": 2010
+        }
+      ],
+      "is_adult": false,
+      "average_score": 71,
+      "popularity": 22233,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 7,
+        "day": 24
+      },
+      "studios": [
+        "J.C.STAFF"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 6974,
+      "title_romaji": "Seikimatsu Occult Gakuin",
+      "title_english": "Occult Academy",
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "TV",
+      "episodes": 13,
+      "duration_min": 24,
+      "genres": [
+        "Comedy",
+        "Mystery",
+        "Sci-Fi",
+        "Supernatural"
+      ],
+      "tags": [
+        {
+          "name": "School",
+          "rank": 79,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Primarily Teen Cast",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 66,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Tsundere",
+          "rank": 40,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Zombie",
+          "rank": 20,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Aliens",
+          "rank": 20,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Ghost",
+          "rank": 20,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Detective",
+          "rank": 20,
+          "category": "Cast-Traits"
+        }
+      ],
+      "relations": [
+        {
+          "id": 9220,
+          "relation": "SIDE_STORY",
+          "title_romaji": "Seikimatsu Occult Gakuin Specials",
+          "format": "SPECIAL",
+          "season": "FALL",
+          "season_year": 2010
+        }
+      ],
+      "is_adult": false,
+      "average_score": 66,
+      "popularity": 20636,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 7,
+        "day": 6
+      },
+      "studios": [
+        "A-1 Pictures"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 6381,
+      "title_romaji": "Strike Witches 2",
+      "title_english": "Strike Witches 2",
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Ecchi",
+        "Sci-Fi"
+      ],
+      "tags": [
+        {
+          "name": "Magic",
+          "rank": 100,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Aviation",
+          "rank": 92,
+          "category": "Theme-Other-Vehicle"
+        },
+        {
+          "name": "Primarily Female Cast",
+          "rank": 90,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 90,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Nudity",
+          "rank": 80,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Military",
+          "rank": 79,
+          "category": "Theme-Other-Organisations"
+        },
+        {
+          "name": "Ensemble Cast",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Kemonomimi",
+          "rank": 66,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Yuri",
+          "rank": 60,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Tsundere",
+          "rank": 20,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Card Battle",
+          "rank": 20,
+          "category": "Theme-Game-Card & Board Game"
+        },
+        {
+          "name": "Kuudere",
+          "rank": 20,
+          "category": "Cast-Traits"
+        }
+      ],
+      "relations": [
+        {
+          "id": 3667,
+          "relation": "PREQUEL",
+          "title_romaji": "Strike Witches",
+          "format": "TV",
+          "season": "SUMMER",
+          "season_year": 2008
+        },
+        {
+          "id": 20650,
+          "relation": "SEQUEL",
+          "title_romaji": "Strike Witches Operation Victory Arrow",
+          "format": "OVA",
+          "season": "FALL",
+          "season_year": 2014
+        }
+      ],
+      "is_adult": false,
+      "average_score": 71,
+      "popularity": 19133,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 7,
+        "day": 8
+      },
+      "studios": [
+        "AIC Spirits"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 8577,
+      "title_romaji": "Aki-Sora: Yume no Naka",
+      "title_english": "Aki Sora",
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "OVA",
+      "episodes": 2,
+      "duration_min": 25,
+      "genres": [
+        "Ecchi",
+        "Romance"
+      ],
+      "tags": [
+        {
+          "name": "Incest",
+          "rank": 89,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Seinen",
+          "rank": 88,
+          "category": "Demographic"
+        },
+        {
+          "name": "Nudity",
+          "rank": 87,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Female Harem",
+          "rank": 80,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Large Breasts",
+          "rank": 73,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Twins",
+          "rank": 66,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Primarily Female Cast",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Heterosexual",
+          "rank": 60,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Primarily Teen Cast",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Nekomimi",
+          "rank": 56,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Nakadashi",
+          "rank": 50,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Facial",
+          "rank": 50,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Masturbation",
+          "rank": 50,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Fellatio",
+          "rank": 50,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Cunnilingus",
+          "rank": 50,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Handjob",
+          "rank": 50,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Cosplay",
+          "rank": 50,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Boobjob",
+          "rank": 46,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Flat Chest",
+          "rank": 46,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Cute Girls Doing Cute Things",
+          "rank": 10,
+          "category": "Theme-Slice of Life"
+        }
+      ],
+      "relations": [
+        {
+          "id": 6987,
+          "relation": "PREQUEL",
+          "title_romaji": "Aki-Sora",
+          "format": "OVA",
+          "season": "WINTER",
+          "season_year": 2009
+        }
+      ],
+      "is_adult": true,
+      "average_score": 54,
+      "popularity": 17319,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 7,
+        "day": 30
+      },
+      "studios": [
+        "Hoods Entertainment"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 8768,
+      "title_romaji": "Hiyokoi",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "SPECIAL",
+      "episodes": 1,
+      "duration_min": 22,
+      "genres": [
+        "Romance"
+      ],
+      "tags": [
+        {
+          "name": "Shoujo",
+          "rank": 95,
+          "category": "Demographic"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 73,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 66,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "School",
+          "rank": 60,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Heterosexual",
+          "rank": 40,
+          "category": "Theme-Romance"
+        }
+      ],
+      "relations": [
+        {
+          "id": 15895,
+          "relation": "ALTERNATIVE",
+          "title_romaji": "Hiyokoi (2012)",
+          "format": "SPECIAL",
+          "season": "FALL",
+          "season_year": 2012
+        }
+      ],
+      "is_adult": false,
+      "average_score": 68,
+      "popularity": 16124,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 7,
+        "day": 30
+      },
+      "studios": [
+        "Production I.G"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 10659,
+      "title_romaji": "NARUTO: Soyokazeden - Naruto to Mashin to Mitsu no Onegai Dattebayo!!",
+      "title_english": "Naruto, the Genie, and the Three Wishes, Believe It!",
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "SPECIAL",
+      "episodes": 1,
+      "duration_min": 15,
+      "genres": [
+        "Action",
+        "Comedy"
+      ],
+      "tags": [
+        {
+          "name": "Shounen",
+          "rank": 79,
+          "category": "Demographic"
+        },
+        {
+          "name": "Super Power",
+          "rank": 60,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Orphan",
+          "rank": 40,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Magic",
+          "rank": 20,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Ensemble Cast",
+          "rank": 20,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Primarily Child Cast",
+          "rank": 20,
+          "category": "Cast-Main Cast"
+        }
+      ],
+      "relations": [
+        {
+          "id": 20,
+          "relation": "PARENT",
+          "title_romaji": "NARUTO",
+          "format": "TV",
+          "season": "FALL",
+          "season_year": 2002
+        },
+        {
+          "id": 8246,
+          "relation": "PARENT",
+          "title_romaji": "NARUTO: Shippuuden - The Lost Tower",
+          "format": "MOVIE",
+          "season": "SUMMER",
+          "season_year": 2010
+        }
+      ],
+      "is_adult": false,
+      "average_score": 65,
+      "popularity": 13791,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 7,
+        "day": 31
+      },
+      "studios": [],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 9063,
+      "title_romaji": "Toaru Kagaku no Railgun: Entenka no Satsuei Model mo Raku ja Arimasen wa ne.",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "OVA",
+      "episodes": 1,
+      "duration_min": 4,
+      "genres": [
+        "Comedy",
+        "Ecchi"
+      ],
+      "tags": [
+        {
+          "name": "Female Protagonist",
+          "rank": 75,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Primarily Female Cast",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Super Power",
+          "rank": 40,
+          "category": "Theme-Fantasy"
+        }
+      ],
+      "relations": [
+        {
+          "id": 6213,
+          "relation": "PARENT",
+          "title_romaji": "Toaru Kagaku no Railgun",
+          "format": "TV",
+          "season": "FALL",
+          "season_year": 2009
+        }
+      ],
+      "is_adult": false,
+      "average_score": 65,
+      "popularity": 13182,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 7,
+        "day": 24
+      },
+      "studios": [
+        "J.C.STAFF"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 9203,
+      "title_romaji": "K-ON!!: Ura-On!!",
+      "title_english": "K-ON! Season 2 Shorts",
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "SPECIAL",
+      "episodes": 9,
+      "duration_min": 3,
+      "genres": [
+        "Comedy"
+      ],
+      "tags": [
+        {
+          "name": "Chibi",
+          "rank": 84,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Cute Girls Doing Cute Things",
+          "rank": 79,
+          "category": "Theme-Slice of Life"
+        },
+        {
+          "name": "Primarily Female Cast",
+          "rank": 70,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 68,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Flash",
+          "rank": 66,
+          "category": "Technical"
+        },
+        {
+          "name": "Tragedy",
+          "rank": 50,
+          "category": "Theme-Drama"
+        },
+        {
+          "name": "Band",
+          "rank": 45,
+          "category": "Theme-Arts-Music"
+        },
+        {
+          "name": "Kuudere",
+          "rank": 20,
+          "category": "Cast-Traits"
+        }
+      ],
+      "relations": [
+        {
+          "id": 7017,
+          "relation": "PREQUEL",
+          "title_romaji": "K-ON!: Ura-On!",
+          "format": "SPECIAL",
+          "season": "SUMMER",
+          "season_year": 2009
+        },
+        {
+          "id": 7791,
+          "relation": "PARENT",
+          "title_romaji": "K-ON!!",
+          "format": "TV",
+          "season": "SPRING",
+          "season_year": 2010
+        }
+      ],
+      "is_adult": false,
+      "average_score": 62,
+      "popularity": 12552,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 7,
+        "day": 30
+      },
+      "studios": [
+        "Kyoto Animation"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 7748,
+      "title_romaji": "Sono Hanabira ni Kuchizuke wo: Anata to Koibito Tsunagi",
+      "title_english": "A Kiss For The Petals - Joined in Love with You",
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "OVA",
+      "episodes": 1,
+      "duration_min": 23,
+      "genres": [
+        "Hentai",
+        "Romance"
+      ],
+      "tags": [
+        {
+          "name": "Yuri",
+          "rank": 96,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 95,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Cute Girls Doing Cute Things",
+          "rank": 90,
+          "category": "Theme-Slice of Life"
+        },
+        {
+          "name": "Primarily Female Cast",
+          "rank": 86,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Tsundere",
+          "rank": 80,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Nudity",
+          "rank": 79,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Primarily Teen Cast",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Cunnilingus",
+          "rank": 60,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Flat Chest",
+          "rank": 60,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "LGBTQ+ Themes",
+          "rank": 60,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "School",
+          "rank": 55,
+          "category": "Setting-Scene"
+        }
+      ],
+      "relations": [
+        {
+          "id": 10384,
+          "relation": "PREQUEL",
+          "title_romaji": "Sono Hanabira ni Kuchizuke wo: Reo x Mai Diaries",
+          "format": "ONA",
+          "season": "FALL",
+          "season_year": 2009
+        }
+      ],
+      "is_adult": true,
+      "average_score": 70,
+      "popularity": 12526,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 7,
+        "day": 30
+      },
+      "studios": [],
+      "source": "VISUAL_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 8624,
+      "title_romaji": "Digimon Xros Wars",
+      "title_english": "Digimon Fusion",
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "TV",
+      "episodes": 30,
+      "duration_min": 25,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Sci-Fi"
+      ],
+      "tags": [
+        {
+          "name": "Isekai",
+          "rank": 95,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Virtual World",
+          "rank": 73,
+          "category": "Setting-Universe"
+        },
+        {
+          "name": "Kids",
+          "rank": 60,
+          "category": "Demographic"
+        },
+        {
+          "name": "Henshin",
+          "rank": 60,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 20,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Robots",
+          "rank": 20,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Monster Girl",
+          "rank": 20,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Primarily Child Cast",
+          "rank": 20,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Artificial Intelligence",
+          "rank": 20,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Anthropomorphism",
+          "rank": 20,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Proxy Battle",
+          "rank": 20,
+          "category": "Theme-Other"
+        }
+      ],
+      "relations": [
+        {
+          "id": 10444,
+          "relation": "SEQUEL",
+          "title_romaji": "Digimon Xros Wars: Aku no Death General to Nanatsu no Oukoku",
+          "format": "TV",
+          "season": "SPRING",
+          "season_year": 2011
+        },
+        {
+          "id": 552,
+          "relation": "PARENT",
+          "title_romaji": "Digimon Adventure",
+          "format": "TV",
+          "season": "SPRING",
+          "season_year": 1999
+        }
+      ],
+      "is_adult": false,
+      "average_score": 64,
+      "popularity": 12126,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 7,
+        "day": 6
+      },
+      "studios": [],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 9014,
+      "title_romaji": "Kuttsukiboshi",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "OVA",
+      "episodes": 2,
+      "duration_min": 22,
+      "genres": [
+        "Drama",
+        "Ecchi",
+        "Romance",
+        "Supernatural"
+      ],
+      "tags": [
+        {
+          "name": "Yuri",
+          "rank": 100,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 80,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Nudity",
+          "rank": 80,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Magic",
+          "rank": 72,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "School",
+          "rank": 66,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Primarily Female Cast",
+          "rank": 66,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Super Power",
+          "rank": 60,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "LGBTQ+ Themes",
+          "rank": 60,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Urban Fantasy",
+          "rank": 50,
+          "category": "Setting-Universe"
+        },
+        {
+          "name": "Bisexual",
+          "rank": 46,
+          "category": "Cast-Traits"
+        }
+      ],
+      "relations": [],
+      "is_adult": false,
+      "average_score": 54,
+      "popularity": 11851,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 8,
+        "day": 16
+      },
+      "studios": [],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 8985,
+      "title_romaji": "Yojouhan Shinwa Taikei Specials",
+      "title_english": "The Tatami Galaxy Specials",
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "SPECIAL",
+      "episodes": 3,
+      "duration_min": 7,
+      "genres": [
+        "Comedy"
+      ],
+      "tags": [
+        {
+          "name": "Male Protagonist",
+          "rank": 94,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Surreal Comedy",
+          "rank": 88,
+          "category": "Theme-Comedy"
+        },
+        {
+          "name": "Ships",
+          "rank": 80,
+          "category": "Theme-Other-Vehicle"
+        },
+        {
+          "name": "Achronological Order",
+          "rank": 79,
+          "category": "Setting-Time"
+        },
+        {
+          "name": "Episodic",
+          "rank": 79,
+          "category": "Technical"
+        },
+        {
+          "name": "College",
+          "rank": 50,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Fishing",
+          "rank": 20,
+          "category": "Theme-Game-Sport"
+        }
+      ],
+      "relations": [
+        {
+          "id": 7785,
+          "relation": "PARENT",
+          "title_romaji": "Yojouhan Shinwa Taikei",
+          "format": "TV",
+          "season": "SPRING",
+          "season_year": 2010
+        }
+      ],
+      "is_adult": false,
+      "average_score": 63,
+      "popularity": 11773,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 8,
+        "day": 20
+      },
+      "studios": [
+        "MADHOUSE"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 9355,
+      "title_romaji": "Sekirei: Pure Engagement Special",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "SPECIAL",
+      "episodes": 1,
+      "duration_min": 28,
+      "genres": [
+        "Comedy",
+        "Ecchi"
+      ],
+      "tags": [
+        {
+          "name": "Primarily Female Cast",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Nudity",
+          "rank": 60,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Female Harem",
+          "rank": 50,
+          "category": "Theme-Romance"
+        }
+      ],
+      "relations": [
+        {
+          "id": 5277,
+          "relation": "PARENT",
+          "title_romaji": "Sekirei: Pure Engagement",
+          "format": "TV",
+          "season": "SUMMER",
+          "season_year": 2010
+        }
+      ],
+      "is_adult": false,
+      "average_score": 67,
+      "popularity": 11638,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 8,
+        "day": 25
+      },
+      "studios": [],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 6634,
+      "title_romaji": "Sengoku BASARA Ni",
+      "title_english": "Sengoku Basara: Samurai Kings 2",
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy"
+      ],
+      "tags": [
+        {
+          "name": "Historical",
+          "rank": 79,
+          "category": "Setting-Time"
+        },
+        {
+          "name": "Swordplay",
+          "rank": 79,
+          "category": "Theme-Action"
+        },
+        {
+          "name": "Super Power",
+          "rank": 79,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Primarily Male Cast",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Samurai",
+          "rank": 60,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Primarily Adult Cast",
+          "rank": 40,
+          "category": "Cast-Main Cast"
+        }
+      ],
+      "relations": [
+        {
+          "id": 5355,
+          "relation": "PREQUEL",
+          "title_romaji": "Sengoku BASARA",
+          "format": "TV",
+          "season": "SPRING",
+          "season_year": 2009
+        },
+        {
+          "id": 9745,
+          "relation": "SEQUEL",
+          "title_romaji": "Sengoku BASARA: The Last Party",
+          "format": "MOVIE",
+          "season": "SPRING",
+          "season_year": 2011
+        },
+        {
+          "id": 9630,
+          "relation": "SIDE_STORY",
+          "title_romaji": "Mini Sengoku BASARA Two: Tsukiyo no Katakura-kun",
+          "format": "SPECIAL",
+          "season": "FALL",
+          "season_year": 2010
+        },
+        {
+          "id": 10483,
+          "relation": "SIDE_STORY",
+          "title_romaji": "Sengoku BASARA Two: Ryuko, Itadaki no Chikai! Atsuki Mirai e Kakeru Tamashii!!",
+          "format": "SPECIAL",
+          "season": "SPRING",
+          "season_year": 2011
+        }
+      ],
+      "is_adult": false,
+      "average_score": 72,
+      "popularity": 11385,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 7,
+        "day": 11
+      },
+      "studios": [],
+      "source": "VIDEO_GAME",
+      "country": "JP"
+    },
+    {
+      "id": 8514,
+      "title_romaji": "Break Blade 2: Ketsubetsu no Michi",
+      "title_english": "Broken Blade 2",
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 51,
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Mecha"
+      ],
+      "tags": [
+        {
+          "name": "Magic",
+          "rank": 79,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Military",
+          "rank": 79,
+          "category": "Theme-Other-Organisations"
+        },
+        {
+          "name": "Shounen",
+          "rank": 79,
+          "category": "Demographic"
+        },
+        {
+          "name": "War",
+          "rank": 79,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Real Robot",
+          "rank": 79,
+          "category": "Theme-Sci-Fi-Mecha"
+        },
+        {
+          "name": "Primarily Male Cast",
+          "rank": 40,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Swordplay",
+          "rank": 20,
+          "category": "Theme-Action"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 20,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Ensemble Cast",
+          "rank": 20,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Primarily Adult Cast",
+          "rank": 20,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Guns",
+          "rank": 20,
+          "category": "Theme-Action"
+        },
+        {
+          "name": "Lost Civilization",
+          "rank": 20,
+          "category": "Theme-Other"
+        }
+      ],
+      "relations": [
+        {
+          "id": 6772,
+          "relation": "PREQUEL",
+          "title_romaji": "Break Blade 1: Kakusei no Toki",
+          "format": "MOVIE",
+          "season": "SPRING",
+          "season_year": 2010
+        },
+        {
+          "id": 9252,
+          "relation": "SEQUEL",
+          "title_romaji": "Break Blade 3: Kyoujin no Ato",
+          "format": "MOVIE",
+          "season": "FALL",
+          "season_year": 2010
+        },
+        {
+          "id": 20618,
+          "relation": "ALTERNATIVE",
+          "title_romaji": "Break Blade",
+          "format": "TV",
+          "season": "SPRING",
+          "season_year": 2014
+        }
+      ],
+      "is_adult": false,
+      "average_score": 74,
+      "popularity": 11310,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 6,
+        "day": 26
+      },
+      "studios": [
+        "Production I.G",
+        "Xebec"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 8465,
+      "title_romaji": "Ichiban Ushiro no Daimaou Specials",
+      "title_english": "Demon King Daimaou Specials",
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "SPECIAL",
+      "episodes": 6,
+      "duration_min": 3,
+      "genres": [
+        "Comedy",
+        "Ecchi",
+        "Fantasy"
+      ],
+      "tags": [
+        {
+          "name": "Magic",
+          "rank": 50,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Shounen",
+          "rank": 50,
+          "category": "Demographic"
+        },
+        {
+          "name": "Nudity",
+          "rank": 50,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Kuudere",
+          "rank": 20,
+          "category": "Cast-Traits"
+        }
+      ],
+      "relations": [
+        {
+          "id": 7088,
+          "relation": "PARENT",
+          "title_romaji": "Ichiban Ushiro no Daimaou",
+          "format": "TV",
+          "season": "SPRING",
+          "season_year": 2010
+        }
+      ],
+      "is_adult": false,
+      "average_score": 62,
+      "popularity": 10957,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 6,
+        "day": 25
+      },
+      "studios": [],
+      "source": null,
+      "country": "JP"
+    },
+    {
+      "id": 8634,
+      "title_romaji": "Koi Suru Boukun",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "OVA",
+      "episodes": 2,
+      "duration_min": 29,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "tags": [
+        {
+          "name": "Boys' Love",
+          "rank": 98,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Rape",
+          "rank": 73,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Drugs",
+          "rank": 65,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "College",
+          "rank": 60,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "LGBTQ+ Themes",
+          "rank": 60,
+          "category": "Theme-Other"
+        }
+      ],
+      "relations": [],
+      "is_adult": true,
+      "average_score": 60,
+      "popularity": 9922,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 6,
+        "day": 25
+      },
+      "studios": [
+        "PrimeTime"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 8197,
+      "title_romaji": "So Ra No Wo To OVA",
+      "title_english": "Sound of the Sky OVA",
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "OVA",
+      "episodes": 2,
+      "duration_min": 27,
+      "genres": [
+        "Music",
+        "Sci-Fi",
+        "Slice of Life"
+      ],
+      "tags": [
+        {
+          "name": "Primarily Female Cast",
+          "rank": 90,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Military",
+          "rank": 88,
+          "category": "Theme-Other-Organisations"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 66,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Cute Girls Doing Cute Things",
+          "rank": 60,
+          "category": "Theme-Slice of Life"
+        },
+        {
+          "name": "Ensemble Cast",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Post-Apocalyptic",
+          "rank": 50,
+          "category": "Setting-Universe"
+        },
+        {
+          "name": "Episodic",
+          "rank": 50,
+          "category": "Technical"
+        },
+        {
+          "name": "Lost Civilization",
+          "rank": 50,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Kuudere",
+          "rank": 20,
+          "category": "Cast-Traits"
+        }
+      ],
+      "relations": [
+        {
+          "id": 6802,
+          "relation": "PARENT",
+          "title_romaji": "So Ra No Wo To",
+          "format": "TV",
+          "season": "WINTER",
+          "season_year": 2010
+        }
+      ],
+      "is_adult": false,
+      "average_score": 74,
+      "popularity": 9245,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 6,
+        "day": 23
+      },
+      "studios": [
+        "A-1 Pictures"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 7739,
+      "title_romaji": "11eyes OVA",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "OVA",
+      "episodes": 1,
+      "duration_min": 23,
+      "genres": [
+        "Comedy",
+        "Ecchi",
+        "Supernatural"
+      ],
+      "tags": [
+        {
+          "name": "Super Power",
+          "rank": 50,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Kuudere",
+          "rank": 20,
+          "category": "Cast-Traits"
+        }
+      ],
+      "relations": [
+        {
+          "id": 6682,
+          "relation": "PARENT",
+          "title_romaji": "11eyes",
+          "format": "TV",
+          "season": "FALL",
+          "season_year": 2009
+        }
+      ],
+      "is_adult": false,
+      "average_score": 54,
+      "popularity": 8031,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 6,
+        "day": 25
+      },
+      "studios": [],
+      "source": "VISUAL_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 8101,
+      "title_romaji": "Hen Zemi",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "OVA",
+      "episodes": 2,
+      "duration_min": 27,
+      "genres": [
+        "Comedy",
+        "Ecchi"
+      ],
+      "tags": [
+        {
+          "name": "Seinen",
+          "rank": 79,
+          "category": "Demographic"
+        },
+        {
+          "name": "School Club",
+          "rank": 60,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Nudity",
+          "rank": 60,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Primarily Adult Cast",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "College",
+          "rank": 60,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 50,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Primarily Male Cast",
+          "rank": 20,
+          "category": "Cast-Main Cast"
+        }
+      ],
+      "relations": [
+        {
+          "id": 10187,
+          "relation": "OTHER",
+          "title_romaji": "Hen Zemi (TV)",
+          "format": "TV_SHORT",
+          "season": "SPRING",
+          "season_year": 2011
+        }
+      ],
+      "is_adult": false,
+      "average_score": 61,
+      "popularity": 7554,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 7,
+        "day": 23
+      },
+      "studios": [
+        "Xebec"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 6280,
+      "title_romaji": "CAT SHIT ONE: THE ANIMATED SERIES",
+      "title_english": "CAT SHIT ONE: THE ANIMATED SERIES",
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "ONA",
+      "episodes": 1,
+      "duration_min": 24,
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "tags": [
+        {
+          "name": "Military",
+          "rank": 100,
+          "category": "Theme-Other-Organisations"
+        },
+        {
+          "name": "War",
+          "rank": 100,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Guns",
+          "rank": 98,
+          "category": "Theme-Action"
+        },
+        {
+          "name": "Full CGI",
+          "rank": 96,
+          "category": "Technical"
+        },
+        {
+          "name": "Animals",
+          "rank": 85,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Terrorism",
+          "rank": 80,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Anthropomorphism",
+          "rank": 72,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 66,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Politics",
+          "rank": 65,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Seinen",
+          "rank": 60,
+          "category": "Demographic"
+        },
+        {
+          "name": "Primarily Male Cast",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Work",
+          "rank": 60,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Foreign",
+          "rank": 60,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Isekai",
+          "rank": 20,
+          "category": "Theme-Fantasy"
+        }
+      ],
+      "relations": [],
+      "is_adult": false,
+      "average_score": 62,
+      "popularity": 7236,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 7,
+        "day": 17
+      },
+      "studios": [
+        "Studio Anima"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 8481,
+      "title_romaji": "Bungaku Shoujo: Memoire",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "OVA",
+      "episodes": 3,
+      "duration_min": 24,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Mystery",
+        "Psychological",
+        "Romance"
+      ],
+      "tags": [
+        {
+          "name": "Ensemble Cast",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Primarily Female Cast",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Classic Literature",
+          "rank": 60,
+          "category": "Theme-Arts"
+        },
+        {
+          "name": "School",
+          "rank": 50,
+          "category": "Setting-Scene"
+        }
+      ],
+      "relations": [
+        {
+          "id": 6408,
+          "relation": "SEQUEL",
+          "title_romaji": "Bungaku Shoujo",
+          "format": "MOVIE",
+          "season": "SPRING",
+          "season_year": 2010
+        }
+      ],
+      "is_adult": false,
+      "average_score": 69,
+      "popularity": 6743,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 6,
+        "day": 25
+      },
+      "studios": [
+        "Production I.G"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 6979,
+      "title_romaji": "Shukufuku no Campanella",
+      "title_english": "Blessing of the Campanella",
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "TV",
+      "episodes": 12,
+      "duration_min": 24,
+      "genres": [
+        "Adventure",
+        "Fantasy"
+      ],
+      "tags": [
+        {
+          "name": "Female Harem",
+          "rank": 79,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Magic",
+          "rank": 79,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Nudity",
+          "rank": 79,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Primarily Female Cast",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Kuudere",
+          "rank": 50,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Robots",
+          "rank": 30,
+          "category": "Cast-Traits"
+        }
+      ],
+      "relations": [
+        {
+          "id": 9167,
+          "relation": "SIDE_STORY",
+          "title_romaji": "Shukufuku no Campanella Issho ni Bath Time",
+          "format": "SPECIAL",
+          "season": "FALL",
+          "season_year": 2010
+        },
+        {
+          "id": 9924,
+          "relation": "SIDE_STORY",
+          "title_romaji": "Shukufuku no Campanella OVA",
+          "format": "OVA",
+          "season": "SPRING",
+          "season_year": 2011
+        }
+      ],
+      "is_adult": false,
+      "average_score": 58,
+      "popularity": 6639,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 7,
+        "day": 3
+      },
+      "studios": [
+        "AIC"
+      ],
+      "source": "VISUAL_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 8456,
+      "title_romaji": "Queen's Blade: Utsukushiki Toushi-tachi",
+      "title_english": "Queen's Blade: Beautiful Warriors",
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "OVA",
+      "episodes": 6,
+      "duration_min": 29,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Ecchi",
+        "Fantasy"
+      ],
+      "tags": [
+        {
+          "name": "Nudity",
+          "rank": 90,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Yuri",
+          "rank": 79,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Episodic",
+          "rank": 76,
+          "category": "Technical"
+        },
+        {
+          "name": "Primarily Female Cast",
+          "rank": 73,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Maids",
+          "rank": 73,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Elf",
+          "rank": 73,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Monster Girl",
+          "rank": 60,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "LGBTQ+ Themes",
+          "rank": 60,
+          "category": "Theme-Other"
+        }
+      ],
+      "relations": [
+        {
+          "id": 6633,
+          "relation": "PREQUEL",
+          "title_romaji": "Queen's Blade: Gyokuza wo Tsugu Mono",
+          "format": "TV",
+          "season": "FALL",
+          "season_year": 2009
+        },
+        {
+          "id": 10924,
+          "relation": "SEQUEL",
+          "title_romaji": "Queen's Blade OVA",
+          "format": "OVA",
+          "season": "FALL",
+          "season_year": 2011
+        },
+        {
+          "id": 16363,
+          "relation": "SEQUEL",
+          "title_romaji": "Vanquished Queens",
+          "format": "OVA",
+          "season": "SPRING",
+          "season_year": 2013
+        }
+      ],
+      "is_adult": false,
+      "average_score": 60,
+      "popularity": 6516,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 8,
+        "day": 8
+      },
+      "studios": [
+        "ARMS"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 8560,
+      "title_romaji": "Kyou, Koi wo Hajimemasu",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "OVA",
+      "episodes": 2,
+      "duration_min": 20,
+      "genres": [
+        "Drama",
+        "Romance",
+        "Slice of Life"
+      ],
+      "tags": [
+        {
+          "name": "Shoujo",
+          "rank": 79,
+          "category": "Demographic"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 73,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "School",
+          "rank": 70,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Primarily Teen Cast",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        }
+      ],
+      "relations": [],
+      "is_adult": false,
+      "average_score": 58,
+      "popularity": 5123,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 6,
+        "day": 25
+      },
+      "studios": [
+        "J.C.STAFF"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 8599,
+      "title_romaji": "Mayoi Neko Overrun! Specials",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "SPECIAL",
+      "episodes": 6,
+      "duration_min": 3,
+      "genres": [
+        "Comedy",
+        "Ecchi"
+      ],
+      "tags": [
+        {
+          "name": "Nudity",
+          "rank": 20,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Kemonomimi",
+          "rank": 20,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Kuudere",
+          "rank": 20,
+          "category": "Cast-Traits"
+        }
+      ],
+      "relations": [
+        {
+          "id": 7590,
+          "relation": "PARENT",
+          "title_romaji": "Mayoi Neko Overrun!",
+          "format": "TV",
+          "season": "SPRING",
+          "season_year": 2010
+        }
+      ],
+      "is_adult": false,
+      "average_score": 63,
+      "popularity": 4502,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 6,
+        "day": 25
+      },
+      "studios": [],
+      "source": null,
+      "country": "JP"
+    },
+    {
+      "id": 7598,
+      "title_romaji": "Loups=Garous",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 98,
+      "genres": [
+        "Mystery",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "tags": [
+        {
+          "name": "Dystopian",
+          "rank": 85,
+          "category": "Setting-Time"
+        },
+        {
+          "name": "Post-Apocalyptic",
+          "rank": 79,
+          "category": "Setting-Universe"
+        },
+        {
+          "name": "Pandemic",
+          "rank": 79,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Urban",
+          "rank": 75,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "LGBTQ+ Themes",
+          "rank": 73,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Primarily Female Cast",
+          "rank": 68,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Kuudere",
+          "rank": 65,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Martial Arts",
+          "rank": 60,
+          "category": "Theme-Action"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Werewolf",
+          "rank": 51,
+          "category": "Cast-Traits"
+        }
+      ],
+      "relations": [
+        {
+          "id": 10104,
+          "relation": "SIDE_STORY",
+          "title_romaji": "Loups=Garous Picture Drama",
+          "format": "SPECIAL",
+          "season": "WINTER",
+          "season_year": 2010
+        },
+        {
+          "id": 12723,
+          "relation": "ALTERNATIVE",
+          "title_romaji": "Loups=Garous Pilot",
+          "format": "MOVIE",
+          "season": "FALL",
+          "season_year": 2010
+        }
+      ],
+      "is_adult": false,
+      "average_score": 57,
+      "popularity": 4272,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 8,
+        "day": 28
+      },
+      "studios": [
+        "Production I.G"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 8507,
+      "title_romaji": "Ikkitousen: XTREME XECUTOR - Yume Rokkei",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "SPECIAL",
+      "episodes": 6,
+      "duration_min": 3,
+      "genres": [
+        "Comedy",
+        "Ecchi"
+      ],
+      "tags": [
+        {
+          "name": "Nudity",
+          "rank": 60,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Kuudere",
+          "rank": 20,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Tomboy",
+          "rank": 20,
+          "category": "Cast-Traits"
+        }
+      ],
+      "relations": [
+        {
+          "id": 7580,
+          "relation": "PARENT",
+          "title_romaji": "Ikkitousen: XTREME XECUTOR",
+          "format": "TV",
+          "season": "SPRING",
+          "season_year": 2010
+        }
+      ],
+      "is_adult": false,
+      "average_score": 59,
+      "popularity": 3408,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 6,
+        "day": 25
+      },
+      "studios": [
+        "ARMS",
+        "TNK"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 20569,
+      "title_romaji": "Je t'aime",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "OVA",
+      "episodes": 1,
+      "duration_min": 11,
+      "genres": [
+        "Sci-Fi"
+      ],
+      "tags": [
+        {
+          "name": "No Dialogue",
+          "rank": 97,
+          "category": "Technical"
+        },
+        {
+          "name": "Post-Apocalyptic",
+          "rank": 88,
+          "category": "Setting-Universe"
+        },
+        {
+          "name": "Animals",
+          "rank": 80,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Artificial Intelligence",
+          "rank": 80,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Lost Civilization",
+          "rank": 50,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Urban",
+          "rank": 20,
+          "category": "Setting-Scene"
+        }
+      ],
+      "relations": [],
+      "is_adult": false,
+      "average_score": 61,
+      "popularity": 3179,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 7,
+        "day": 6
+      },
+      "studios": [
+        "Production I.G"
+      ],
+      "source": null,
+      "country": "JP"
+    },
+    {
+      "id": 8245,
+      "title_romaji": "Metal Fight Beyblade VS Taiyou: Shakunetsu no Shinryakusha Sol Blaze",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 76,
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Sports"
+      ],
+      "tags": [
+        {
+          "name": "Proxy Battle",
+          "rank": 79,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Kids",
+          "rank": 20,
+          "category": "Demographic"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 20,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Primarily Child Cast",
+          "rank": 20,
+          "category": "Cast-Main Cast"
+        }
+      ],
+      "relations": [
+        {
+          "id": 8410,
+          "relation": "PARENT",
+          "title_romaji": "Metal Fight Beyblade: Baku",
+          "format": "TV",
+          "season": "SPRING",
+          "season_year": 2010
+        }
+      ],
+      "is_adult": false,
+      "average_score": 66,
+      "popularity": 3141,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 8,
+        "day": 21
+      },
+      "studios": [],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 12137,
+      "title_romaji": "Robotica * Robotics",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "OVA",
+      "episodes": 1,
+      "duration_min": 10,
+      "genres": [
+        "Psychological",
+        "Sci-Fi",
+        "Slice of Life"
+      ],
+      "tags": [
+        {
+          "name": "Robots",
+          "rank": 80,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "LGBTQ+ Themes",
+          "rank": 79,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Boys' Love",
+          "rank": 75,
+          "category": "Theme-Romance"
+        }
+      ],
+      "relations": [],
+      "is_adult": false,
+      "average_score": 62,
+      "popularity": 3070,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 8,
+        "day": 16
+      },
+      "studios": [],
+      "source": null,
+      "country": "JP"
+    },
+    {
+      "id": 8078,
+      "title_romaji": "Kure-nai OVA",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "OVA",
+      "episodes": 2,
+      "duration_min": 29,
+      "genres": [
+        "Action",
+        "Comedy"
+      ],
+      "tags": [],
+      "relations": [
+        {
+          "id": 3358,
+          "relation": "PARENT",
+          "title_romaji": "Kure-nai",
+          "format": "TV",
+          "season": "SPRING",
+          "season_year": 2008
+        }
+      ],
+      "is_adult": false,
+      "average_score": 64,
+      "popularity": 2960,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 7,
+        "day": 2
+      },
+      "studios": [],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 10391,
+      "title_romaji": "Kuragehime: Soreike! Amars Tankentai",
+      "title_english": "Princess Jellyfish: Go",
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "SPECIAL",
+      "episodes": 6,
+      "duration_min": 1,
+      "genres": [
+        "Adventure",
+        "Comedy"
+      ],
+      "tags": [
+        {
+          "name": "Parody",
+          "rank": 79,
+          "category": "Theme-Comedy"
+        },
+        {
+          "name": "Primarily Female Cast",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Primarily Adult Cast",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Outdoor Activities",
+          "rank": 79,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Josei",
+          "rank": 60,
+          "category": "Demographic"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        }
+      ],
+      "relations": [
+        {
+          "id": 8129,
+          "relation": "PARENT",
+          "title_romaji": "Kuragehime",
+          "format": "TV",
+          "season": "FALL",
+          "season_year": 2010
+        }
+      ],
+      "is_adult": false,
+      "average_score": 53,
+      "popularity": 2628,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 8,
+        "day": 12
+      },
+      "studios": [],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 9205,
+      "title_romaji": "Kaichuu!",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "ONA",
+      "episodes": 4,
+      "duration_min": 4,
+      "genres": [
+        "Comedy",
+        "Sports"
+      ],
+      "tags": [
+        {
+          "name": "Archery",
+          "rank": 83,
+          "category": "Theme-Action"
+        },
+        {
+          "name": "School Club",
+          "rank": 79,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Crossdressing",
+          "rank": 79,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Transgender",
+          "rank": 79,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Seinen",
+          "rank": 10,
+          "category": "Demographic"
+        }
+      ],
+      "relations": [],
+      "is_adult": false,
+      "average_score": 52,
+      "popularity": 2251,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 7,
+        "day": 16
+      },
+      "studios": [],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 8894,
+      "title_romaji": "Yumeiro Pâtissière: Mune Kyun Tropical Island!",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "SPECIAL",
+      "episodes": 1,
+      "duration_min": 7,
+      "genres": [],
+      "tags": [
+        {
+          "name": "Kids",
+          "rank": 50,
+          "category": "Demographic"
+        },
+        {
+          "name": "School",
+          "rank": 50,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Shoujo",
+          "rank": 50,
+          "category": "Demographic"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 20,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Food",
+          "rank": 20,
+          "category": "Theme-Arts"
+        }
+      ],
+      "relations": [
+        {
+          "id": 6586,
+          "relation": "PARENT",
+          "title_romaji": "Yumeiro Pâtissière",
+          "format": "TV",
+          "season": "FALL",
+          "season_year": 2009
+        }
+      ],
+      "is_adult": false,
+      "average_score": 65,
+      "popularity": 2221,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 7,
+        "day": 30
+      },
+      "studios": [],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 9040,
+      "title_romaji": "Mokei Senshi Gunpla Builders Beginning G",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "SPECIAL",
+      "episodes": 3,
+      "duration_min": 13,
+      "genres": [
+        "Action",
+        "Mecha",
+        "Sci-Fi"
+      ],
+      "tags": [
+        {
+          "name": "Male Protagonist",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Shounen",
+          "rank": 50,
+          "category": "Demographic"
+        },
+        {
+          "name": "Primarily Child Cast",
+          "rank": 40,
+          "category": "Cast-Main Cast"
+        }
+      ],
+      "relations": [
+        {
+          "id": 80,
+          "relation": "PARENT",
+          "title_romaji": "Kidou Senshi Gundam",
+          "format": "TV",
+          "season": "SPRING",
+          "season_year": 1979
+        }
+      ],
+      "is_adult": false,
+      "average_score": 61,
+      "popularity": 2118,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 8,
+        "day": 15
+      },
+      "studios": [],
+      "source": null,
+      "country": "JP"
+    },
+    {
+      "id": 7774,
+      "title_romaji": "Shin Koihime†Musou: Otome Ryouran☆Sangokushi Engi OVA",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "OVA",
+      "episodes": 1,
+      "duration_min": 25,
+      "genres": [
+        "Comedy",
+        "Ecchi",
+        "Fantasy"
+      ],
+      "tags": [
+        {
+          "name": "Slapstick",
+          "rank": 79,
+          "category": "Theme-Comedy"
+        },
+        {
+          "name": "Primarily Female Cast",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Nudity",
+          "rank": 79,
+          "category": "Cast-Traits"
+        }
+      ],
+      "relations": [
+        {
+          "id": 5305,
+          "relation": "PREQUEL",
+          "title_romaji": "Koihime†Musou OVA",
+          "format": "OVA",
+          "season": "SPRING",
+          "season_year": 2009
+        },
+        {
+          "id": 15095,
+          "relation": "SIDE_STORY",
+          "title_romaji": "Chibi Chibi Enki Shin Koihime Flash: Mukuwarenai Kumi, Mukuwaren to Suru no Koto",
+          "format": "SPECIAL",
+          "season": "SUMMER",
+          "season_year": 2010
+        },
+        {
+          "id": 6112,
+          "relation": "PARENT",
+          "title_romaji": "Shin Koihime†Musou: Otome Ryouran☆Sangokushi Engi",
+          "format": "TV",
+          "season": "FALL",
+          "season_year": 2009
+        }
+      ],
+      "is_adult": false,
+      "average_score": 62,
+      "popularity": 2055,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 7,
+        "day": 7
+      },
+      "studios": [
+        "Doga Kobo"
+      ],
+      "source": "VISUAL_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 7745,
+      "title_romaji": "Zettai Karen Children OVA: Aitazousei! Ubawareta Mirai?",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "OVA",
+      "episodes": 1,
+      "duration_min": 25,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Supernatural"
+      ],
+      "tags": [
+        {
+          "name": "Shounen",
+          "rank": 50,
+          "category": "Demographic"
+        }
+      ],
+      "relations": [
+        {
+          "id": 4038,
+          "relation": "PREQUEL",
+          "title_romaji": "Zettai Karen Children",
+          "format": "TV",
+          "season": "SPRING",
+          "season_year": 2008
+        }
+      ],
+      "is_adult": false,
+      "average_score": 67,
+      "popularity": 2023,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 7,
+        "day": 16
+      },
+      "studios": [],
+      "source": null,
+      "country": "JP"
+    },
+    {
+      "id": 8655,
+      "title_romaji": "Bijukubo",
+      "title_english": "Bijukubo",
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "OVA",
+      "episodes": 2,
+      "duration_min": 30,
+      "genres": [
+        "Hentai"
+      ],
+      "tags": [
+        {
+          "name": "Female Harem",
+          "rank": 60,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Incest",
+          "rank": 60,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "MILF",
+          "rank": 60,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Fellatio",
+          "rank": 50,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Boobjob",
+          "rank": 40,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Cunnilingus",
+          "rank": 40,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Watersports",
+          "rank": 30,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Rape",
+          "rank": 20,
+          "category": "Sexual Content"
+        }
+      ],
+      "relations": [],
+      "is_adult": true,
+      "average_score": 59,
+      "popularity": 1967,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 7,
+        "day": 9
+      },
+      "studios": [],
+      "source": "VISUAL_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 11069,
+      "title_romaji": "Pikachu no Fushigi na Fushigi na Daibouken",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "SPECIAL",
+      "episodes": 1,
+      "duration_min": 21,
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "tags": [
+        {
+          "name": "Kids",
+          "rank": 79,
+          "category": "Demographic"
+        },
+        {
+          "name": "Animals",
+          "rank": 79,
+          "category": "Theme-Other"
+        }
+      ],
+      "relations": [
+        {
+          "id": 1565,
+          "relation": "PARENT",
+          "title_romaji": "Pocket Monsters Diamond & Pearl",
+          "format": "TV",
+          "season": "FALL",
+          "season_year": 2006
+        }
+      ],
+      "is_adult": false,
+      "average_score": 58,
+      "popularity": 1884,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 8,
+        "day": 1
+      },
+      "studios": [],
+      "source": "VIDEO_GAME",
+      "country": "JP"
+    },
+    {
+      "id": 8654,
+      "title_romaji": "I☆Can",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "OVA",
+      "episodes": 3,
+      "duration_min": 30,
+      "genres": [
+        "Hentai"
+      ],
+      "tags": [
+        {
+          "name": "Rape",
+          "rank": 79,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Netorare",
+          "rank": 73,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Fellatio",
+          "rank": 20,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Achronological Order",
+          "rank": 20,
+          "category": "Setting-Time"
+        },
+        {
+          "name": "Anal Sex",
+          "rank": 20,
+          "category": "Sexual Content"
+        }
+      ],
+      "relations": [],
+      "is_adult": true,
+      "average_score": 53,
+      "popularity": 1760,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 6,
+        "day": 25
+      },
+      "studios": [],
+      "source": "VISUAL_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 8950,
+      "title_romaji": "Akage no Anne: Green Gables e no Michi",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 99,
+      "genres": [
+        "Adventure",
+        "Slice of Life"
+      ],
+      "tags": [
+        {
+          "name": "Historical",
+          "rank": 79,
+          "category": "Setting-Time"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Adoption",
+          "rank": 79,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Orphan",
+          "rank": 60,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Foreign",
+          "rank": 40,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Religion",
+          "rank": 20,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Primarily Child Cast",
+          "rank": 10,
+          "category": "Cast-Main Cast"
+        }
+      ],
+      "relations": [
+        {
+          "id": 283,
+          "relation": "ALTERNATIVE",
+          "title_romaji": "Akage no Anne",
+          "format": "TV",
+          "season": "WINTER",
+          "season_year": 1979
+        },
+        {
+          "id": 5494,
+          "relation": "PREQUEL",
+          "title_romaji": "Konnichiwa Anne: Before Green Gables",
+          "format": "TV",
+          "season": "SPRING",
+          "season_year": 2009
+        },
+        {
+          "id": 184639,
+          "relation": "ALTERNATIVE",
+          "title_romaji": "Anne Shirley",
+          "format": "TV",
+          "season": "SPRING",
+          "season_year": 2025
+        }
+      ],
+      "is_adult": false,
+      "average_score": 63,
+      "popularity": 1705,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 7,
+        "day": 17
+      },
+      "studios": [],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 9008,
+      "title_romaji": "Netorare Fighter Yaricchingu!",
+      "title_english": "THE LEWD BOAT",
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "OVA",
+      "episodes": 3,
+      "duration_min": 30,
+      "genres": [
+        "Hentai"
+      ],
+      "tags": [
+        {
+          "name": "Netorare",
+          "rank": 73,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Large Breasts",
+          "rank": 66,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Rape",
+          "rank": 60,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Nakadashi",
+          "rank": 40,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Fellatio",
+          "rank": 40,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Anal Sex",
+          "rank": 30,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Facial",
+          "rank": 20,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Threesome",
+          "rank": 20,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Sex Toys",
+          "rank": 20,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Lactation",
+          "rank": 20,
+          "category": "Sexual Content"
+        }
+      ],
+      "relations": [],
+      "is_adult": true,
+      "average_score": 58,
+      "popularity": 1555,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 7,
+        "day": 16
+      },
+      "studios": [],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 9006,
+      "title_romaji": "Rei ZERO",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "OVA",
+      "episodes": 2,
+      "duration_min": 27,
+      "genres": [
+        "Hentai"
+      ],
+      "tags": [
+        {
+          "name": "Female Protagonist",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Large Breasts",
+          "rank": 79,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Rape",
+          "rank": 79,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Drugs",
+          "rank": 79,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Nakadashi",
+          "rank": 60,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Trains",
+          "rank": 40,
+          "category": "Theme-Other-Vehicle"
+        },
+        {
+          "name": "Fellatio",
+          "rank": 40,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Irrumatio",
+          "rank": 40,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Facial",
+          "rank": 20,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Anal Sex",
+          "rank": 20,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Handjob",
+          "rank": 20,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Brainwashing",
+          "rank": 20,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Watersports",
+          "rank": 10,
+          "category": "Sexual Content"
+        }
+      ],
+      "relations": [
+        {
+          "id": 3998,
+          "relation": "SEQUEL",
+          "title_romaji": "Tokumu Sousakan Rei & Fuko",
+          "format": "OVA",
+          "season": "FALL",
+          "season_year": 2006
+        }
+      ],
+      "is_adult": true,
+      "average_score": 56,
+      "popularity": 1536,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 6,
+        "day": 26
+      },
+      "studios": [
+        "OZ Inc.",
+        "Anime Antenna Iinkai"
+      ],
+      "source": "VISUAL_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 8987,
+      "title_romaji": "Princess Knight☆Catue",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "OVA",
+      "episodes": 3,
+      "duration_min": 31,
+      "genres": [
+        "Hentai"
+      ],
+      "tags": [
+        {
+          "name": "Defloration",
+          "rank": 79,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Large Breasts",
+          "rank": 79,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Bondage",
+          "rank": 79,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Group Sex",
+          "rank": 79,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Oyakodon",
+          "rank": 79,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Rape",
+          "rank": 73,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Demons",
+          "rank": 66,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Tentacles",
+          "rank": 60,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Yuri",
+          "rank": 50,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Incest",
+          "rank": 50,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "MILF",
+          "rank": 50,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Futanari",
+          "rank": 50,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Cumflation",
+          "rank": 50,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Masturbation",
+          "rank": 40,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Anal Sex",
+          "rank": 40,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Dragons",
+          "rank": 40,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "LGBTQ+ Themes",
+          "rank": 40,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Lactation",
+          "rank": 40,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Facial",
+          "rank": 20,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Handjob",
+          "rank": 20,
+          "category": "Sexual Content"
+        }
+      ],
+      "relations": [
+        {
+          "id": 155740,
+          "relation": "SEQUEL",
+          "title_romaji": "Catue Aheri Iki Shussan-shin",
+          "format": "SPECIAL",
+          "season": "SUMMER",
+          "season_year": 2012
+        }
+      ],
+      "is_adult": true,
+      "average_score": 61,
+      "popularity": 1488,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 6,
+        "day": 11
+      },
+      "studios": [],
+      "source": "VISUAL_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 8800,
+      "title_romaji": "Senkou no Night Raid Specials",
+      "title_english": "Night Raid 1931 Specials",
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "SPECIAL",
+      "episodes": 3,
+      "duration_min": 23,
+      "genres": [
+        "Action"
+      ],
+      "tags": [
+        {
+          "name": "Historical",
+          "rank": 50,
+          "category": "Setting-Time"
+        },
+        {
+          "name": "Military",
+          "rank": 50,
+          "category": "Theme-Other-Organisations"
+        },
+        {
+          "name": "Super Power",
+          "rank": 50,
+          "category": "Theme-Fantasy"
+        }
+      ],
+      "relations": [
+        {
+          "id": 6973,
+          "relation": "PARENT",
+          "title_romaji": "Senkou no Night Raid",
+          "format": "TV",
+          "season": "SPRING",
+          "season_year": 2010
+        }
+      ],
+      "is_adult": false,
+      "average_score": 63,
+      "popularity": 1434,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 6,
+        "day": 23
+      },
+      "studios": [],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 9506,
+      "title_romaji": "Prism☆Magical: PRISM Generations!",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "OVA",
+      "episodes": 1,
+      "duration_min": 16,
+      "genres": [
+        "Comedy",
+        "Ecchi",
+        "Mahou Shoujo"
+      ],
+      "tags": [
+        {
+          "name": "Nudity",
+          "rank": 90,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Magic",
+          "rank": 40,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Crossdressing",
+          "rank": 40,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Photography",
+          "rank": 40,
+          "category": "Theme-Arts"
+        },
+        {
+          "name": "Henshin",
+          "rank": 20,
+          "category": "Theme-Fantasy"
+        }
+      ],
+      "relations": [
+        {
+          "id": 1807,
+          "relation": "ALTERNATIVE",
+          "title_romaji": "Prism Ark",
+          "format": "TV",
+          "season": "FALL",
+          "season_year": 2007
+        }
+      ],
+      "is_adult": false,
+      "average_score": 44,
+      "popularity": 1396,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 8,
+        "day": 27
+      },
+      "studios": [],
+      "source": "VISUAL_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 10869,
+      "title_romaji": "Scan2Go",
+      "title_english": "Scan2Go",
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "TV",
+      "episodes": 52,
+      "duration_min": 25,
+      "genres": [
+        "Sports"
+      ],
+      "tags": [
+        {
+          "name": "Cars",
+          "rank": 79,
+          "category": "Theme-Other-Vehicle"
+        },
+        {
+          "name": "Space",
+          "rank": 79,
+          "category": "Setting-Universe"
+        },
+        {
+          "name": "Proxy Battle",
+          "rank": 79,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Kids",
+          "rank": 70,
+          "category": "Demographic"
+        }
+      ],
+      "relations": [],
+      "is_adult": false,
+      "average_score": 58,
+      "popularity": 1378,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 8,
+        "day": 9
+      },
+      "studios": [
+        "SynergySP"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 10862,
+      "title_romaji": "Tennis no Ouji-sama: TV Anime-ban Pairpuri DVD",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "SPECIAL",
+      "episodes": 8,
+      "duration_min": 10,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Sports"
+      ],
+      "tags": [
+        {
+          "name": "Shounen",
+          "rank": 50,
+          "category": "Demographic"
+        }
+      ],
+      "relations": [
+        {
+          "id": 22,
+          "relation": "PARENT",
+          "title_romaji": "Tennis no Ouji-sama",
+          "format": "TV",
+          "season": "FALL",
+          "season_year": 2001
+        }
+      ],
+      "is_adult": false,
+      "average_score": 64,
+      "popularity": 1336,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 6,
+        "day": 25
+      },
+      "studios": [],
+      "source": null,
+      "country": "JP"
+    },
+    {
+      "id": 8648,
+      "title_romaji": "Break Blade Picture Drama",
+      "title_english": "Broken Blade Picture Drama",
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "SPECIAL",
+      "episodes": 6,
+      "duration_min": 2,
+      "genres": [
+        "Comedy",
+        "Fantasy"
+      ],
+      "tags": [],
+      "relations": [
+        {
+          "id": 6772,
+          "relation": "PARENT",
+          "title_romaji": "Break Blade 1: Kakusei no Toki",
+          "format": "MOVIE",
+          "season": "SPRING",
+          "season_year": 2010
+        }
+      ],
+      "is_adult": false,
+      "average_score": 58,
+      "popularity": 1289,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 7,
+        "day": 23
+      },
+      "studios": [],
+      "source": null,
+      "country": "JP"
+    },
+    {
+      "id": 9009,
+      "title_romaji": "Otome Juurin Yuugi: Maiden Infringement Play",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "OVA",
+      "episodes": 2,
+      "duration_min": 30,
+      "genres": [
+        "Hentai"
+      ],
+      "tags": [
+        {
+          "name": "Defloration",
+          "rank": 79,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Bondage",
+          "rank": 79,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Cosplay",
+          "rank": 79,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Group Sex",
+          "rank": 79,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Sex Toys",
+          "rank": 60,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Rape",
+          "rank": 60,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Maids",
+          "rank": 60,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Nakadashi",
+          "rank": 40,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Fellatio",
+          "rank": 40,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Anal Sex",
+          "rank": 40,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Facial",
+          "rank": 20,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Masturbation",
+          "rank": 20,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Squirting",
+          "rank": 20,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Double Penetration",
+          "rank": 20,
+          "category": "Sexual Content"
+        }
+      ],
+      "relations": [],
+      "is_adult": true,
+      "average_score": 57,
+      "popularity": 1130,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 8,
+        "day": 27
+      },
+      "studios": [],
+      "source": "VISUAL_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 16648,
+      "title_romaji": "Youchien Senshi: Hanamaru Girls",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "SPECIAL",
+      "episodes": 3,
+      "duration_min": 1,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Mahou Shoujo"
+      ],
+      "tags": [
+        {
+          "name": "CGI",
+          "rank": 79,
+          "category": "Technical"
+        },
+        {
+          "name": "Henshin",
+          "rank": 50,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Robots",
+          "rank": 20,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Primarily Child Cast",
+          "rank": 20,
+          "category": "Cast-Main Cast"
+        }
+      ],
+      "relations": [
+        {
+          "id": 6574,
+          "relation": "OTHER",
+          "title_romaji": "Hanamaru Youchien",
+          "format": "TV",
+          "season": "WINTER",
+          "season_year": 2010
+        }
+      ],
+      "is_adult": false,
+      "average_score": 53,
+      "popularity": 1105,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 8,
+        "day": 25
+      },
+      "studios": [
+        "SANZIGEN"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 9375,
+      "title_romaji": "Netorare: Tanabe Yuuka no Dokuhaku",
+      "title_english": "Yuka Tanabe's Inner Thoughts",
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "OVA",
+      "episodes": 1,
+      "duration_min": 18,
+      "genres": [
+        "Hentai"
+      ],
+      "tags": [
+        {
+          "name": "Netorare",
+          "rank": 79,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Large Breasts",
+          "rank": 70,
+          "category": "Sexual Content"
+        }
+      ],
+      "relations": [],
+      "is_adult": true,
+      "average_score": 49,
+      "popularity": 1009,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 8,
+        "day": 9
+      },
+      "studios": [],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 9287,
+      "title_romaji": "Inyouchuu Shoku: Ryoushokutou Taimaroku - Kanzenhan",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "OVA",
+      "episodes": 1,
+      "duration_min": 11,
+      "genres": [
+        "Fantasy",
+        "Hentai",
+        "Horror",
+        "Supernatural"
+      ],
+      "tags": [
+        {
+          "name": "Demons",
+          "rank": 79,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Rape",
+          "rank": 79,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Yuri",
+          "rank": 60,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Incest",
+          "rank": 60,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Large Breasts",
+          "rank": 60,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Tentacles",
+          "rank": 60,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Nakadashi",
+          "rank": 40,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Facial",
+          "rank": 40,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Pregnancy",
+          "rank": 40,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "LGBTQ+ Themes",
+          "rank": 40,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Cumflation",
+          "rank": 40,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Anal Sex",
+          "rank": 20,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Group Sex",
+          "rank": 20,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Scissoring",
+          "rank": 20,
+          "category": "Sexual Content"
+        }
+      ],
+      "relations": [
+        {
+          "id": 4057,
+          "relation": "PARENT",
+          "title_romaji": "Inyouchuu Shoku: Ryoushokutou Taimaroku",
+          "format": "OVA",
+          "season": "SPRING",
+          "season_year": 2008
+        }
+      ],
+      "is_adult": true,
+      "average_score": 54,
+      "popularity": 996,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 6,
+        "day": 18
+      },
+      "studios": [],
+      "source": "VISUAL_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 14007,
+      "title_romaji": "Akai Shouzou: Char, Soshite Frontal e",
+      "title_english": "Portrait of the Red",
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "SPECIAL",
+      "episodes": 1,
+      "duration_min": 105,
+      "genres": [
+        "Drama",
+        "Mecha",
+        "Sci-Fi"
+      ],
+      "tags": [
+        {
+          "name": "Military",
+          "rank": 50,
+          "category": "Theme-Other-Organisations"
+        },
+        {
+          "name": "Shounen",
+          "rank": 50,
+          "category": "Demographic"
+        },
+        {
+          "name": "Space",
+          "rank": 50,
+          "category": "Setting-Universe"
+        }
+      ],
+      "relations": [
+        {
+          "id": 6336,
+          "relation": "SEQUEL",
+          "title_romaji": "Kidou Senshi Gundam UC",
+          "format": "OVA",
+          "season": "WINTER",
+          "season_year": 2010
+        },
+        {
+          "id": 86,
+          "relation": "PARENT",
+          "title_romaji": "Kidou Senshi Gundam ZZ",
+          "format": "TV",
+          "season": "SPRING",
+          "season_year": 1986
+        },
+        {
+          "id": 80,
+          "relation": "PARENT",
+          "title_romaji": "Kidou Senshi Gundam",
+          "format": "TV",
+          "season": "SPRING",
+          "season_year": 1979
+        },
+        {
+          "id": 85,
+          "relation": "PARENT",
+          "title_romaji": "Kidou Senshi Ζ Gundam",
+          "format": "TV",
+          "season": "SPRING",
+          "season_year": 1985
+        },
+        {
+          "id": 87,
+          "relation": "PARENT",
+          "title_romaji": "Kidou Senshi Gundam: Gyakushuu no Char",
+          "format": "MOVIE",
+          "season": "SPRING",
+          "season_year": 1988
+        },
+        {
+          "id": 21658,
+          "relation": "SEQUEL",
+          "title_romaji": "Kidou Senshi Gundam Unicorn RE: 0096",
+          "format": "TV",
+          "season": "SPRING",
+          "season_year": 2016
+        }
+      ],
+      "is_adult": false,
+      "average_score": 52,
+      "popularity": 960,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 8,
+        "day": 13
+      },
+      "studios": [],
+      "source": null,
+      "country": "JP"
+    },
+    {
+      "id": 8964,
+      "title_romaji": "Stitch!: Zutto Saikou no Tomodachi",
+      "title_english": "Stitch! ~Best Friends Forever~",
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "TV",
+      "episodes": 29,
+      "duration_min": 25,
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Sci-Fi"
+      ],
+      "tags": [],
+      "relations": [
+        {
+          "id": 6899,
+          "relation": "PREQUEL",
+          "title_romaji": "Stitch!: Itazura Alien no Daibouken",
+          "format": "TV",
+          "season": "FALL",
+          "season_year": 2009
+        },
+        {
+          "id": 140340,
+          "relation": "PREQUEL",
+          "title_romaji": "Stitch!: Itazura Alien no Daibouken - Uchuu Ichi no Oniichan",
+          "format": "SPECIAL",
+          "season": "SUMMER",
+          "season_year": 2010
+        },
+        {
+          "id": 146171,
+          "relation": "SIDE_STORY",
+          "title_romaji": "Stitch!: Zutto Saikou no Tomodachi - Hero wa Tsurai yo",
+          "format": "SPECIAL",
+          "season": "SPRING",
+          "season_year": 2011
+        },
+        {
+          "id": 147814,
+          "relation": "SEQUEL",
+          "title_romaji": "Stitch to Suna no Wakusei",
+          "format": "SPECIAL",
+          "season": "SPRING",
+          "season_year": 2012
+        },
+        {
+          "id": 147815,
+          "relation": "SEQUEL",
+          "title_romaji": "Stitch! Perfect Memory",
+          "format": "SPECIAL",
+          "season": "SUMMER",
+          "season_year": 2015
+        }
+      ],
+      "is_adult": false,
+      "average_score": 56,
+      "popularity": 897,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 7,
+        "day": 6
+      },
+      "studios": [
+        "Shin-Ei Animation"
+      ],
+      "source": null,
+      "country": "JP"
+    },
+    {
+      "id": 11661,
+      "title_romaji": "Robo to Shoujo (Kari)",
+      "title_english": "BOMAHEAD",
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "ONA",
+      "episodes": 9,
+      "duration_min": 2,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Mecha",
+        "Sci-Fi"
+      ],
+      "tags": [
+        {
+          "name": "Full CGI",
+          "rank": 73,
+          "category": "Technical"
+        },
+        {
+          "name": "Robots",
+          "rank": 73,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Kids",
+          "rank": 50,
+          "category": "Demographic"
+        }
+      ],
+      "relations": [],
+      "is_adult": false,
+      "average_score": 49,
+      "popularity": 856,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 6,
+        "day": 16
+      },
+      "studios": [],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 8961,
+      "title_romaji": "Tono to Issho: Ippunkan Gekijou",
+      "title_english": "My Lord and Me",
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "TV_SHORT",
+      "episodes": 12,
+      "duration_min": 1,
+      "genres": [
+        "Comedy"
+      ],
+      "tags": [
+        {
+          "name": "Swordplay",
+          "rank": 50,
+          "category": "Theme-Action"
+        },
+        {
+          "name": "Seinen",
+          "rank": 50,
+          "category": "Demographic"
+        }
+      ],
+      "relations": [
+        {
+          "id": 7591,
+          "relation": "ALTERNATIVE",
+          "title_romaji": "Tono to Issho",
+          "format": "OVA",
+          "season": "SPRING",
+          "season_year": 2010
+        },
+        {
+          "id": 10324,
+          "relation": "SEQUEL",
+          "title_romaji": "Tono to Issho: Gantai no Yabou",
+          "format": "TV_SHORT",
+          "season": "SPRING",
+          "season_year": 2011
+        }
+      ],
+      "is_adult": false,
+      "average_score": 53,
+      "popularity": 850,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 7,
+        "day": 6
+      },
+      "studios": [
+        "Gathering"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 9211,
+      "title_romaji": "Shikatte Ingo: Misaki Shunin no Buka Kyouiku-hen",
+      "title_english": "Lecture and Dirty Talk Chief Misaki Trains Her Subordinates",
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "OVA",
+      "episodes": 1,
+      "duration_min": 20,
+      "genres": [
+        "Hentai"
+      ],
+      "tags": [
+        {
+          "name": "Office Lady",
+          "rank": 20,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Femdom",
+          "rank": 20,
+          "category": "Sexual Content"
+        }
+      ],
+      "relations": [],
+      "is_adult": true,
+      "average_score": 50,
+      "popularity": 836,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 7,
+        "day": 7
+      },
+      "studios": [],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 20493,
+      "title_romaji": "Joshikousei Nobunaga-chan!!",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "ONA",
+      "episodes": 10,
+      "duration_min": 4,
+      "genres": [
+        "Comedy",
+        "Ecchi"
+      ],
+      "tags": [
+        {
+          "name": "School",
+          "rank": 79,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Gender Bending",
+          "rank": 79,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Primarily Female Cast",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Body Swapping",
+          "rank": 79,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Teacher",
+          "rank": 79,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Flash",
+          "rank": 79,
+          "category": "Technical"
+        },
+        {
+          "name": "Anachronism",
+          "rank": 79,
+          "category": "Setting-Time"
+        },
+        {
+          "name": "Surreal Comedy",
+          "rank": 60,
+          "category": "Theme-Comedy"
+        },
+        {
+          "name": "Volleyball",
+          "rank": 40,
+          "category": "Theme-Game-Sport"
+        },
+        {
+          "name": "Dissociative Identities",
+          "rank": 20,
+          "category": "Cast-Traits"
+        }
+      ],
+      "relations": [],
+      "is_adult": false,
+      "average_score": 52,
+      "popularity": 645,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 8,
+        "day": 12
+      },
+      "studios": [
+        "WAO World",
+        "MooGoo",
+        "Studio Ranmaru"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 9290,
+      "title_romaji": "Moyashimon CGI Anime",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "OVA",
+      "episodes": 1,
+      "duration_min": 6,
+      "genres": [
+        "Comedy",
+        "Supernatural"
+      ],
+      "tags": [
+        {
+          "name": "School",
+          "rank": 50,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "CGI",
+          "rank": 20,
+          "category": "Technical"
+        }
+      ],
+      "relations": [
+        {
+          "id": 3001,
+          "relation": "PARENT",
+          "title_romaji": "Moyashimon",
+          "format": "TV",
+          "season": "FALL",
+          "season_year": 2007
+        }
+      ],
+      "is_adult": false,
+      "average_score": 53,
+      "popularity": 635,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 7,
+        "day": 6
+      },
+      "studios": [],
+      "source": null,
+      "country": "JP"
+    },
+    {
+      "id": 9566,
+      "title_romaji": "Umi kara no Shisha",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 8,
+      "genres": [
+        "Sci-Fi"
+      ],
+      "tags": [
+        {
+          "name": "Achromatic",
+          "rank": 20,
+          "category": "Technical"
+        }
+      ],
+      "relations": [],
+      "is_adult": false,
+      "average_score": 57,
+      "popularity": 579,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 8,
+        "day": 21
+      },
+      "studios": [],
+      "source": null,
+      "country": "JP"
+    },
+    {
+      "id": 15095,
+      "title_romaji": "Chibi Chibi Enki Shin Koihime Flash: Mukuwarenai Kumi, Mukuwaren to Suru no Koto",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "SPECIAL",
+      "episodes": 1,
+      "duration_min": 12,
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "tags": [],
+      "relations": [
+        {
+          "id": 7774,
+          "relation": "PARENT",
+          "title_romaji": "Shin Koihime†Musou: Otome Ryouran☆Sangokushi Engi OVA",
+          "format": "OVA",
+          "season": "SUMMER",
+          "season_year": 2010
+        }
+      ],
+      "is_adult": false,
+      "average_score": 51,
+      "popularity": 557,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 7,
+        "day": 7
+      },
+      "studios": [],
+      "source": "VISUAL_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 8275,
+      "title_romaji": "Kanin Tokkyuu: Michishio",
+      "title_english": "Special Express 'Mithishio'",
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "OVA",
+      "episodes": 2,
+      "duration_min": 30,
+      "genres": [
+        "Hentai"
+      ],
+      "tags": [
+        {
+          "name": "Trains",
+          "rank": 79,
+          "category": "Theme-Other-Vehicle"
+        },
+        {
+          "name": "Rape",
+          "rank": 79,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Large Breasts",
+          "rank": 60,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Bondage",
+          "rank": 60,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Defloration",
+          "rank": 20,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Sex Toys",
+          "rank": 20,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Fellatio",
+          "rank": 20,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Cunnilingus",
+          "rank": 20,
+          "category": "Sexual Content"
+        },
+        {
+          "name": "Fingering",
+          "rank": 20,
+          "category": "Sexual Content"
+        }
+      ],
+      "relations": [],
+      "is_adult": true,
+      "average_score": 46,
+      "popularity": 531,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 8,
+        "day": 6
+      },
+      "studios": [],
+      "source": "VISUAL_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 18047,
+      "title_romaji": "Seiyuu Deka",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "ONA",
+      "episodes": 1,
+      "duration_min": 3,
+      "genres": [
+        "Comedy"
+      ],
+      "tags": [
+        {
+          "name": "Female Protagonist",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Superhero",
+          "rank": 79,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Acting",
+          "rank": 40,
+          "category": "Theme-Arts"
+        }
+      ],
+      "relations": [],
+      "is_adult": false,
+      "average_score": 41,
+      "popularity": 498,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 8,
+        "day": 4
+      },
+      "studios": [
+        "MooGoo",
+        "Studio Ranmaru",
+        "Sunny Gapen"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 8960,
+      "title_romaji": "MonHun Nikki Girigiri Airuu Mura: ☆Airuu Kiki Ippatsu☆",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "TV_SHORT",
+      "episodes": 10,
+      "duration_min": 3,
+      "genres": [
+        "Action",
+        "Comedy"
+      ],
+      "tags": [
+        {
+          "name": "Animals",
+          "rank": 79,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Flash",
+          "rank": 20,
+          "category": "Technical"
+        }
+      ],
+      "relations": [
+        {
+          "id": 10802,
+          "relation": "SEQUEL",
+          "title_romaji": "MonHun Nikki Girigiri Airuu Mura G",
+          "format": "TV_SHORT",
+          "season": "SUMMER",
+          "season_year": 2011
+        },
+        {
+          "id": 9797,
+          "relation": "SIDE_STORY",
+          "title_romaji": "MonHun Nikki Girigiri Airuu Mura: ☆Airuu Kiki Ippatsu☆ OVA",
+          "format": "OVA",
+          "season": "FALL",
+          "season_year": 2010
+        }
+      ],
+      "is_adult": false,
+      "average_score": 52,
+      "popularity": 474,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 8,
+        "day": 5
+      },
+      "studios": [
+        "DLE"
+      ],
+      "source": "VIDEO_GAME",
+      "country": "JP"
+    },
+    {
+      "id": 9013,
+      "title_romaji": "Kuruneko Season 2",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "TV_SHORT",
+      "episodes": 50,
+      "duration_min": 2,
+      "genres": [
+        "Comedy",
+        "Slice of Life"
+      ],
+      "tags": [
+        {
+          "name": "Animals",
+          "rank": 79,
+          "category": "Theme-Other"
+        }
+      ],
+      "relations": [
+        {
+          "id": 6604,
+          "relation": "PREQUEL",
+          "title_romaji": "Kuruneko",
+          "format": "TV_SHORT",
+          "season": "SUMMER",
+          "season_year": 2009
+        },
+        {
+          "id": 17753,
+          "relation": "SIDE_STORY",
+          "title_romaji": "Kuruneko: Nyaalock Holmes no Bouken",
+          "format": "SPECIAL",
+          "season": "WINTER",
+          "season_year": 2010
+        }
+      ],
+      "is_adult": false,
+      "average_score": 50,
+      "popularity": 415,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 7,
+        "day": 3
+      },
+      "studios": [],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 8141,
+      "title_romaji": "Konchuu Monogatari Mitsubachi Hutch: Yuuki no Melody",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 101,
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Drama"
+      ],
+      "tags": [],
+      "relations": [
+        {
+          "id": 3858,
+          "relation": "ALTERNATIVE",
+          "title_romaji": "Konchuu Monogatari Minashigo Hutch",
+          "format": "TV",
+          "season": "SPRING",
+          "season_year": 1970
+        },
+        {
+          "id": 8140,
+          "relation": "ALTERNATIVE",
+          "title_romaji": "Konchuu Monogatari Minashigo Hutch (1989)",
+          "format": "TV",
+          "season": "SUMMER",
+          "season_year": 1989
+        }
+      ],
+      "is_adult": false,
+      "average_score": 53,
+      "popularity": 413,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 7,
+        "day": 31
+      },
+      "studios": [
+        "Tatsunoko Production",
+        "Group TAC"
+      ],
+      "source": null,
+      "country": "JP"
+    },
+    {
+      "id": 18375,
+      "title_romaji": "Kaitou Reinya Pilot",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "SPECIAL",
+      "episodes": 1,
+      "duration_min": 3,
+      "genres": [
+        "Comedy"
+      ],
+      "tags": [],
+      "relations": [
+        {
+          "id": 7561,
+          "relation": "PARENT",
+          "title_romaji": "Kaitou Reinya",
+          "format": "TV_SHORT",
+          "season": "WINTER",
+          "season_year": 2010
+        }
+      ],
+      "is_adult": false,
+      "average_score": 49,
+      "popularity": 389,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 6,
+        "day": 25
+      },
+      "studios": [],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 9345,
+      "title_romaji": "Gakkou no Kowai Uwasa Shin: Hanako-san ga Kita!!",
+      "title_english": "School's Scary Stories: Hanako-san ga kita!!",
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "TV_SHORT",
+      "episodes": 33,
+      "duration_min": 5,
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Supernatural"
+      ],
+      "tags": [
+        {
+          "name": "School",
+          "rank": 50,
+          "category": "Setting-Scene"
+        }
+      ],
+      "relations": [
+        {
+          "id": 6472,
+          "relation": "ALTERNATIVE",
+          "title_romaji": "Gakkou no Kowai Uwasa: Hanako-san ga Kita!!",
+          "format": "TV_SHORT",
+          "season": "SUMMER",
+          "season_year": 1994
+        }
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 346,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 8,
+        "day": 13
+      },
+      "studios": [],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 10118,
+      "title_romaji": "Ginga Tetsudou 999: Jikuu wo Koeta Energy no Tabi",
+      "title_english": "Galaxy Express 999: Jikuu wo Koeta Energy no Tabi",
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "ONA",
+      "episodes": 5,
+      "duration_min": 4,
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "tags": [
+        {
+          "name": "Trains",
+          "rank": 20,
+          "category": "Theme-Other-Vehicle"
+        },
+        {
+          "name": "Advertisement",
+          "rank": 20,
+          "category": "Technical"
+        }
+      ],
+      "relations": [
+        {
+          "id": 1491,
+          "relation": "OTHER",
+          "title_romaji": "Ginga Tetsudou 999",
+          "format": "TV",
+          "season": "FALL",
+          "season_year": 1978
+        },
+        {
+          "id": 207037,
+          "relation": "SEQUEL",
+          "title_romaji": "Ginga Tetsudou 999: Jikuu wo Koeta Energy no Tabi season.2",
+          "format": "ONA",
+          "season": "WINTER",
+          "season_year": 2011
+        }
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 342,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 7,
+        "day": 24
+      },
+      "studios": [],
+      "source": null,
+      "country": "JP"
+    },
+    {
+      "id": 8957,
+      "title_romaji": "Susume! Gachimuchi 3-Kyoudai",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "ONA",
+      "episodes": 1,
+      "duration_min": 3,
+      "genres": [
+        "Comedy"
+      ],
+      "tags": [
+        {
+          "name": "Male Protagonist",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Primarily Male Cast",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Fitness",
+          "rank": 79,
+          "category": "Theme-Game-Sport"
+        },
+        {
+          "name": "Flash",
+          "rank": 79,
+          "category": "Technical"
+        },
+        {
+          "name": "Nudity",
+          "rank": 60,
+          "category": "Cast-Traits"
+        }
+      ],
+      "relations": [],
+      "is_adult": false,
+      "average_score": 36,
+      "popularity": 340,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 6,
+        "day": 2
+      },
+      "studios": [
+        "MooGoo",
+        "Studio Ranmaru"
+      ],
+      "source": null,
+      "country": "JP"
+    },
+    {
+      "id": 9282,
+      "title_romaji": "Duel Masters Movie 3: Honoo no Kizuna XX",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 20,
+      "genres": [],
+      "tags": [
+        {
+          "name": "Shounen",
+          "rank": 79,
+          "category": "Demographic"
+        },
+        {
+          "name": "Card Battle",
+          "rank": 79,
+          "category": "Theme-Game-Card & Board Game"
+        }
+      ],
+      "relations": [
+        {
+          "id": 1685,
+          "relation": "PARENT",
+          "title_romaji": "Duel Masters",
+          "format": "TV",
+          "season": "FALL",
+          "season_year": 2002
+        }
+      ],
+      "is_adult": false,
+      "average_score": 50,
+      "popularity": 314,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 8,
+        "day": 21
+      },
+      "studios": [],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 9007,
+      "title_romaji": "Sore Ike! Anpanman: Black Nose to Mahou no Uta",
+      "title_english": "Anpanman: Blacknose and the Magical Song",
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 51,
+      "genres": [
+        "Comedy",
+        "Fantasy"
+      ],
+      "tags": [
+        {
+          "name": "Kids",
+          "rank": 79,
+          "category": "Demographic"
+        }
+      ],
+      "relations": [
+        {
+          "id": 1960,
+          "relation": "PARENT",
+          "title_romaji": "Sore Ike! Anpanman",
+          "format": "TV",
+          "season": "FALL",
+          "season_year": 1988
+        }
+      ],
+      "is_adult": false,
+      "average_score": 54,
+      "popularity": 260,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 7,
+        "day": 10
+      },
+      "studios": [],
+      "source": null,
+      "country": "JP"
+    },
+    {
+      "id": 9794,
+      "title_romaji": "Tono to Issho 1.5",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "OVA",
+      "episodes": 1,
+      "duration_min": 4,
+      "genres": [
+        "Comedy"
+      ],
+      "tags": [
+        {
+          "name": "Historical",
+          "rank": 50,
+          "category": "Setting-Time"
+        },
+        {
+          "name": "Parody",
+          "rank": 50,
+          "category": "Theme-Comedy"
+        },
+        {
+          "name": "Swordplay",
+          "rank": 50,
+          "category": "Theme-Action"
+        },
+        {
+          "name": "Seinen",
+          "rank": 50,
+          "category": "Demographic"
+        }
+      ],
+      "relations": [],
+      "is_adult": false,
+      "average_score": 50,
+      "popularity": 224,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 8,
+        "day": 23
+      },
+      "studios": [],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 140340,
+      "title_romaji": "Stitch!: Itazura Alien no Daibouken - Uchuu Ichi no Oniichan",
+      "title_english": "Stitch! ~The Mischievous Alien's Great Adventure~ Son of Sprout",
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "SPECIAL",
+      "episodes": 1,
+      "duration_min": 21,
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Sci-Fi"
+      ],
+      "tags": [],
+      "relations": [
+        {
+          "id": 6899,
+          "relation": "PREQUEL",
+          "title_romaji": "Stitch!: Itazura Alien no Daibouken",
+          "format": "TV",
+          "season": "FALL",
+          "season_year": 2009
+        },
+        {
+          "id": 8964,
+          "relation": "SEQUEL",
+          "title_romaji": "Stitch!: Zutto Saikou no Tomodachi",
+          "format": "TV",
+          "season": "SUMMER",
+          "season_year": 2010
+        }
+      ],
+      "is_adult": false,
+      "average_score": 50,
+      "popularity": 215,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 8,
+        "day": 8
+      },
+      "studios": [
+        "MADHOUSE"
+      ],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 9558,
+      "title_romaji": "Changjiang 7 Hao Ai Diqiu",
+      "title_english": "CJ7: The Cartoon",
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 83,
+      "genres": [],
+      "tags": [
+        {
+          "name": "Kids",
+          "rank": 50,
+          "category": "Demographic"
+        }
+      ],
+      "relations": [],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 204,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 7,
+        "day": 9
+      },
+      "studios": [],
+      "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 8955,
+      "title_romaji": "Senjutsu Choukoukaku Orion",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "SPECIAL",
+      "episodes": 1,
+      "duration_min": 2,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Sci-Fi"
+      ],
+      "tags": [],
+      "relations": [],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 203,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 6,
+        "day": 11
+      },
+      "studios": [],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 121835,
+      "title_romaji": "Sore Ike! Anpanman: Hashire! Wakuwaku Anpanman Grand Prix",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": 20,
+      "genres": [
+        "Fantasy"
+      ],
+      "tags": [
+        {
+          "name": "Cars",
+          "rank": 79,
+          "category": "Theme-Other-Vehicle"
+        },
+        {
+          "name": "Kids",
+          "rank": 60,
+          "category": "Demographic"
+        }
+      ],
+      "relations": [
+        {
+          "id": 1960,
+          "relation": "PARENT",
+          "title_romaji": "Sore Ike! Anpanman",
+          "format": "TV",
+          "season": "FALL",
+          "season_year": 1988
+        }
+      ],
+      "is_adult": false,
+      "average_score": 47,
+      "popularity": 201,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 7,
+        "day": 10
+      },
+      "studios": [],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 120831,
+      "title_romaji": "Himitsukessha Taka no Tsume THE MOVIE 4: Kaspersky wo Motsu Otoko",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "OVA",
+      "episodes": 1,
+      "duration_min": 43,
+      "genres": [
+        "Comedy"
+      ],
+      "tags": [],
+      "relations": [
+        {
+          "id": 8357,
+          "relation": "PREQUEL",
+          "title_romaji": "Himitsukessha Taka no Tsume THE MOVIE 3: http://takanotsume.jp wa Eien ni",
+          "format": "MOVIE",
+          "season": "WINTER",
+          "season_year": 2010
+        },
+        {
+          "id": 13433,
+          "relation": "OTHER",
+          "title_romaji": "himitsukesshatakanotsume.jp",
+          "format": "ONA",
+          "season": "SPRING",
+          "season_year": 2012
+        }
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 196,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 6,
+        "day": 10
+      },
+      "studios": [],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 163828,
+      "title_romaji": "Kkoma Bus Tayo 1",
+      "title_english": "Tayo the Little Bus Season 1",
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "TV_SHORT",
+      "episodes": 26,
+      "duration_min": 11,
+      "genres": [
+        "Adventure"
+      ],
+      "tags": [
+        {
+          "name": "Cars",
+          "rank": 60,
+          "category": "Theme-Other-Vehicle"
+        },
+        {
+          "name": "Space",
+          "rank": 20,
+          "category": "Setting-Universe"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 20,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Ensemble Cast",
+          "rank": 20,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Work",
+          "rank": 20,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Episodic",
+          "rank": 20,
+          "category": "Technical"
+        },
+        {
+          "name": "Urban",
+          "rank": 20,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Anthropomorphism",
+          "rank": 20,
+          "category": "Cast-Traits"
+        }
+      ],
+      "relations": [
+        {
+          "id": 188055,
+          "relation": "SEQUEL",
+          "title_romaji": "Kkoma Bus Tayo 2",
+          "format": "TV_SHORT",
+          "season": "FALL",
+          "season_year": 2011
+        },
+        {
+          "id": 188066,
+          "relation": "SPIN_OFF",
+          "title_romaji": "Titipo Titipo",
+          "format": "TV_SHORT",
+          "season": "WINTER",
+          "season_year": 2018
+        }
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 131,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 8,
+        "day": 23
+      },
+      "studios": [
+        "Gale",
+        "Iconix Entertainment"
+      ],
+      "source": "ORIGINAL",
+      "country": "KR"
+    },
+    {
+      "id": 131570,
+      "title_romaji": "Xi Yangyang You Shibo",
+      "title_english": "Pleasant Goat Touring the Expo",
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "TV_SHORT",
+      "episodes": 20,
+      "duration_min": null,
+      "genres": [
+        "Adventure",
+        "Comedy"
+      ],
+      "tags": [],
+      "relations": [
+        {
+          "id": 107070,
+          "relation": "PARENT",
+          "title_romaji": "Xi Yangyang Yu Hui Tailang",
+          "format": "TV_SHORT",
+          "season": "SUMMER",
+          "season_year": 2005
+        }
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 59,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 8,
+        "day": 1
+      },
+      "studios": [],
+      "source": "ORIGINAL",
+      "country": "CN"
+    },
+    {
+      "id": 199415,
+      "title_romaji": "Xiayi Xiao Qingtian",
+      "title_english": null,
+      "season": "SUMMER",
+      "season_year": 2010,
+      "format": "TV_SHORT",
+      "episodes": 65,
+      "duration_min": 13,
+      "genres": [
+        "Action",
+        "Comedy"
+      ],
+      "tags": [],
+      "relations": [],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 25,
+      "status": "FINISHED",
+      "start_date": {
+        "year": 2010,
+        "month": 7,
+        "day": 2
+      },
+      "studios": [],
+      "source": "ORIGINAL",
+      "country": "CN"
+    }
+  ]
+}
