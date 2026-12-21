@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-20",
+  "collected_at": "2026-12-21",
   "season": "WINTER",
   "season_year": 2027,
   "count": 106,
@@ -18,9 +18,66 @@
         "Comedy",
         "Fantasy"
       ],
+      "tags": [
+        {
+          "name": "Magic",
+          "rank": 90,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Fitness",
+          "rank": 88,
+          "category": "Theme-Game-Sport"
+        },
+        {
+          "name": "Kuudere",
+          "rank": 80,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Parody",
+          "rank": 79,
+          "category": "Theme-Comedy"
+        },
+        {
+          "name": "Super Power",
+          "rank": 79,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Medieval",
+          "rank": 79,
+          "category": "Setting-Time"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 64,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "School",
+          "rank": 60,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Shounen",
+          "rank": 60,
+          "category": "Demographic"
+        }
+      ],
+      "relations": [
+        {
+          "id": 166610,
+          "relation": "PREQUEL",
+          "title_romaji": "MASHLE: Kami Shinkakusha Kouho Senbatsu Shiken-hen",
+          "format": "TV",
+          "season": "WINTER",
+          "season_year": 2024
+        }
+      ],
       "is_adult": false,
       "average_score": null,
-      "popularity": 50205,
+      "popularity": 50916,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -49,9 +106,61 @@
         "Fantasy",
         "Sci-Fi"
       ],
+      "tags": [
+        {
+          "name": "Virtual World",
+          "rank": 100,
+          "category": "Setting-Universe"
+        },
+        {
+          "name": "Video Games",
+          "rank": 84,
+          "category": "Theme-Game"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 83,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Swordplay",
+          "rank": 79,
+          "category": "Theme-Action"
+        },
+        {
+          "name": "Shounen",
+          "rank": 66,
+          "category": "Demographic"
+        },
+        {
+          "name": "Animals",
+          "rank": 66,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "E-Sports",
+          "rank": 65,
+          "category": "Theme-Game"
+        },
+        {
+          "name": "Dungeon",
+          "rank": 53,
+          "category": "Setting-Scene"
+        }
+      ],
+      "relations": [
+        {
+          "id": 176508,
+          "relation": "PREQUEL",
+          "title_romaji": "Shangri-La Frontier 2nd Season",
+          "format": "TV",
+          "season": "FALL",
+          "season_year": 2024
+        }
+      ],
       "is_adult": false,
       "average_score": null,
-      "popularity": 45405,
+      "popularity": 45921,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -77,9 +186,72 @@
         "Music",
         "Romance"
       ],
+      "tags": [
+        {
+          "name": "Yuri",
+          "rank": 94,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "School",
+          "rank": 92,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 90,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Rock Music",
+          "rank": 89,
+          "category": "Theme-Arts-Music"
+        },
+        {
+          "name": "Primarily Teen Cast",
+          "rank": 88,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "LGBTQ+ Themes",
+          "rank": 86,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Iyashikei",
+          "rank": 80,
+          "category": "Theme-Slice of Life"
+        },
+        {
+          "name": "Tomboy",
+          "rank": 78,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Gyaru",
+          "rank": 74,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Work",
+          "rank": 70,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Fashion",
+          "rank": 70,
+          "category": "Theme-Arts"
+        },
+        {
+          "name": "Josei",
+          "rank": 60,
+          "category": "Demographic"
+        }
+      ],
+      "relations": [],
       "is_adult": false,
       "average_score": null,
-      "popularity": 44582,
+      "popularity": 45543,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -105,9 +277,56 @@
         "Action",
         "Comedy"
       ],
+      "tags": [
+        {
+          "name": "Assassins",
+          "rank": 100,
+          "category": "Theme-Other-Organisations"
+        },
+        {
+          "name": "Shounen",
+          "rank": 79,
+          "category": "Demographic"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Primarily Male Cast",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Guns",
+          "rank": 79,
+          "category": "Theme-Action"
+        },
+        {
+          "name": "Found Family",
+          "rank": 79,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Gore",
+          "rank": 60,
+          "category": "Theme-Other"
+        }
+      ],
+      "relations": [
+        {
+          "id": 184237,
+          "relation": "PREQUEL",
+          "title_romaji": "SAKAMOTO DAYS Part 2",
+          "format": "ONA",
+          "season": "SUMMER",
+          "season_year": 2025
+        }
+      ],
       "is_adult": false,
       "average_score": null,
-      "popularity": 35327,
+      "popularity": 35928,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -132,9 +351,81 @@
       "genres": [
         "Adventure"
       ],
+      "tags": [
+        {
+          "name": "Pirates",
+          "rank": 96,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Travel",
+          "rank": 96,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Shounen",
+          "rank": 93,
+          "category": "Demographic"
+        },
+        {
+          "name": "Ensemble Cast",
+          "rank": 93,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Found Family",
+          "rank": 92,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Super Power",
+          "rank": 89,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Politics",
+          "rank": 83,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 82,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Ships",
+          "rank": 82,
+          "category": "Theme-Other-Vehicle"
+        },
+        {
+          "name": "Anti-Hero",
+          "rank": 62,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Primarily Adult Cast",
+          "rank": 56,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Swordplay",
+          "rank": 55,
+          "category": "Theme-Action"
+        }
+      ],
+      "relations": [
+        {
+          "id": 21,
+          "relation": "ALTERNATIVE",
+          "title_romaji": "ONE PIECE",
+          "format": "TV",
+          "season": "FALL",
+          "season_year": 1999
+        }
+      ],
       "is_adult": false,
       "average_score": null,
-      "popularity": 34852,
+      "popularity": 35270,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -164,9 +455,41 @@
         "Mystery",
         "Romance"
       ],
+      "tags": [
+        {
+          "name": "Assassins",
+          "rank": 80,
+          "category": "Theme-Other-Organisations"
+        },
+        {
+          "name": "Isekai",
+          "rank": 75,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Female Harem",
+          "rank": 50,
+          "category": "Theme-Romance"
+        }
+      ],
+      "relations": [
+        {
+          "id": 129898,
+          "relation": "PREQUEL",
+          "title_romaji": "Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru",
+          "format": "TV",
+          "season": "FALL",
+          "season_year": 2021
+        }
+      ],
       "is_adult": false,
       "average_score": null,
-      "popularity": 34399,
+      "popularity": 34965,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -194,9 +517,62 @@
         "Fantasy",
         "Supernatural"
       ],
+      "tags": [
+        {
+          "name": "Swordplay",
+          "rank": 96,
+          "category": "Theme-Action"
+        },
+        {
+          "name": "Ninja",
+          "rank": 92,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Samurai",
+          "rank": 87,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "War",
+          "rank": 80,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Historical",
+          "rank": 73,
+          "category": "Setting-Time"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 70,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Primarily Male Cast",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Primarily Adult Cast",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Youkai",
+          "rank": 55,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Martial Arts",
+          "rank": 30,
+          "category": "Theme-Action"
+        }
+      ],
+      "relations": [],
       "is_adult": false,
       "average_score": null,
-      "popularity": 25754,
+      "popularity": 26318,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -224,9 +600,56 @@
         "Sci-Fi",
         "Supernatural"
       ],
+      "tags": [
+        {
+          "name": "Superhero",
+          "rank": 84,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Seinen",
+          "rank": 73,
+          "category": "Demographic"
+        },
+        {
+          "name": "Super Power",
+          "rank": 70,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Urban Fantasy",
+          "rank": 66,
+          "category": "Setting-Universe"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Primarily Male Cast",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Primarily Adult Cast",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        }
+      ],
+      "relations": [
+        {
+          "id": 153800,
+          "relation": "PREQUEL",
+          "title_romaji": "One Punch Man 3",
+          "format": "TV",
+          "season": "FALL",
+          "season_year": 2025
+        }
+      ],
       "is_adult": false,
       "average_score": null,
-      "popularity": 21669,
+      "popularity": 22086,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -253,9 +676,111 @@
         "Fantasy",
         "Romance"
       ],
+      "tags": [
+        {
+          "name": "Economics",
+          "rank": 93,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Medieval",
+          "rank": 85,
+          "category": "Setting-Time"
+        },
+        {
+          "name": "Heterosexual",
+          "rank": 84,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Age Gap",
+          "rank": 79,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Interspecies",
+          "rank": 79,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 76,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Historical",
+          "rank": 75,
+          "category": "Setting-Time"
+        },
+        {
+          "name": "Politics",
+          "rank": 75,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Work",
+          "rank": 73,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Kemonomimi",
+          "rank": 72,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Travel",
+          "rank": 72,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 66,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Rural",
+          "rank": 66,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Primarily Adult Cast",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Foreign",
+          "rank": 60,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Gods",
+          "rank": 60,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Religion",
+          "rank": 60,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Tsundere",
+          "rank": 40,
+          "category": "Cast-Traits"
+        }
+      ],
+      "relations": [
+        {
+          "id": 145728,
+          "relation": "PREQUEL",
+          "title_romaji": "Ookami to Koushinryou: MERCHANT MEETS THE WISE WOLF",
+          "format": "TV",
+          "season": "SPRING",
+          "season_year": 2024
+        }
+      ],
       "is_adult": false,
       "average_score": null,
-      "popularity": 19918,
+      "popularity": 20235,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -282,9 +807,47 @@
         "Ecchi",
         "Romance"
       ],
+      "tags": [
+        {
+          "name": "Gyaru",
+          "rank": 88,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Otaku Culture",
+          "rank": 80,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Heterosexual",
+          "rank": 80,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Drawing",
+          "rank": 79,
+          "category": "Theme-Arts"
+        },
+        {
+          "name": "School",
+          "rank": 60,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Seinen",
+          "rank": 60,
+          "category": "Demographic"
+        },
+        {
+          "name": "Primarily Teen Cast",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        }
+      ],
+      "relations": [],
       "is_adult": false,
       "average_score": null,
-      "popularity": 18552,
+      "popularity": 18978,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -312,9 +875,56 @@
         "Drama",
         "Romance"
       ],
+      "tags": [
+        {
+          "name": "Urban Fantasy",
+          "rank": 79,
+          "category": "Setting-Universe"
+        },
+        {
+          "name": "Assassins",
+          "rank": 79,
+          "category": "Theme-Other-Organisations"
+        },
+        {
+          "name": "Marriage",
+          "rank": 79,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Shounen",
+          "rank": 60,
+          "category": "Demographic"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Primarily Adult Cast",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Boys' Love",
+          "rank": 20,
+          "category": "Theme-Romance"
+        }
+      ],
+      "relations": [
+        {
+          "id": 199547,
+          "relation": "PREQUEL",
+          "title_romaji": "MARRIAGETOXIN",
+          "format": "TV",
+          "season": "SPRING",
+          "season_year": 2026
+        }
+      ],
       "is_adult": false,
       "average_score": null,
-      "popularity": 18352,
+      "popularity": 18656,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -341,9 +951,32 @@
         "Romance",
         "Slice of Life"
       ],
+      "tags": [
+        {
+          "name": "Heterosexual",
+          "rank": 80,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Iyashikei",
+          "rank": 79,
+          "category": "Theme-Slice of Life"
+        },
+        {
+          "name": "School",
+          "rank": 60,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Shounen",
+          "rank": 60,
+          "category": "Demographic"
+        }
+      ],
+      "relations": [],
       "is_adult": false,
       "average_score": null,
-      "popularity": 16253,
+      "popularity": 16674,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -371,9 +1004,36 @@
         "Fantasy",
         "Romance"
       ],
+      "tags": [
+        {
+          "name": "Super Power",
+          "rank": 20,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 20,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Isekai",
+          "rank": 20,
+          "category": "Theme-Fantasy"
+        }
+      ],
+      "relations": [
+        {
+          "id": 170110,
+          "relation": "PREQUEL",
+          "title_romaji": "Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta",
+          "format": "SPECIAL",
+          "season": "WINTER",
+          "season_year": 2026
+        }
+      ],
       "is_adult": false,
       "average_score": null,
-      "popularity": 15492,
+      "popularity": 15906,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -400,9 +1060,56 @@
         "Fantasy",
         "Romance"
       ],
+      "tags": [
+        {
+          "name": "Body Swapping",
+          "rank": 80,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Royal Affairs",
+          "rank": 80,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 75,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Villainess",
+          "rank": 75,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Ojou-sama",
+          "rank": 70,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Ancient China",
+          "rank": 66,
+          "category": "Setting-Time"
+        },
+        {
+          "name": "Historical",
+          "rank": 53,
+          "category": "Setting-Time"
+        }
+      ],
+      "relations": [
+        {
+          "id": 188139,
+          "relation": "PREQUEL",
+          "title_romaji": "Futsutsuka na Akujo de wa Gozaimasu ga: Suuguu Chouso Torikae Den",
+          "format": "TV",
+          "season": "SUMMER",
+          "season_year": 2026
+        }
+      ],
       "is_adult": false,
       "average_score": null,
-      "popularity": 13476,
+      "popularity": 13781,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -429,9 +1136,32 @@
         "Adventure",
         "Fantasy"
       ],
+      "tags": [
+        {
+          "name": "Time Manipulation",
+          "rank": 90,
+          "category": "Theme-Sci-Fi"
+        },
+        {
+          "name": "Suicide",
+          "rank": 82,
+          "category": "Theme-Drama"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 73,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Dungeon",
+          "rank": 50,
+          "category": "Setting-Scene"
+        }
+      ],
+      "relations": [],
       "is_adult": false,
       "average_score": null,
-      "popularity": 12590,
+      "popularity": 13087,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -457,9 +1187,61 @@
         "Comedy",
         "Romance"
       ],
+      "tags": [
+        {
+          "name": "Heterosexual",
+          "rank": 79,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "School",
+          "rank": 66,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 66,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Female Harem",
+          "rank": 60,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Primarily Teen Cast",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Shounen",
+          "rank": 53,
+          "category": "Demographic"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 20,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Tomboy",
+          "rank": 20,
+          "category": "Cast-Traits"
+        }
+      ],
+      "relations": [
+        {
+          "id": 177552,
+          "relation": "PREQUEL",
+          "title_romaji": "Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai",
+          "format": "TV",
+          "season": "WINTER",
+          "season_year": 2025
+        }
+      ],
       "is_adult": false,
       "average_score": null,
-      "popularity": 11494,
+      "popularity": 11650,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -486,9 +1268,42 @@
         "Drama",
         "Slice of Life"
       ],
+      "tags": [
+        {
+          "name": "Iyashikei",
+          "rank": 100,
+          "category": "Theme-Slice of Life"
+        },
+        {
+          "name": "Seinen",
+          "rank": 79,
+          "category": "Demographic"
+        },
+        {
+          "name": "Family Life",
+          "rank": 79,
+          "category": "Theme-Slice of Life"
+        },
+        {
+          "name": "Primarily Adult Cast",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 40,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "LGBTQ+ Themes",
+          "rank": 13,
+          "category": "Theme-Other"
+        }
+      ],
+      "relations": [],
       "is_adult": false,
       "average_score": null,
-      "popularity": 11078,
+      "popularity": 11481,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -517,9 +1332,22 @@
         "Fantasy",
         "Romance"
       ],
+      "tags": [
+        {
+          "name": "Seinen",
+          "rank": 50,
+          "category": "Demographic"
+        },
+        {
+          "name": "Ojou-sama",
+          "rank": 20,
+          "category": "Cast-Traits"
+        }
+      ],
+      "relations": [],
       "is_adult": false,
       "average_score": null,
-      "popularity": 10879,
+      "popularity": 11299,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -528,39 +1356,6 @@
       },
       "studios": [
         "BLADE"
-      ],
-      "source": "LIGHT_NOVEL",
-      "country": "JP"
-    },
-    {
-      "id": 190244,
-      "title_romaji": "Date A Live F Last Date",
-      "title_english": null,
-      "season": "WINTER",
-      "season_year": 2027,
-      "format": "MOVIE",
-      "episodes": 1,
-      "duration_min": null,
-      "genres": [
-        "Action",
-        "Comedy",
-        "Ecchi",
-        "Fantasy",
-        "Mecha",
-        "Romance",
-        "Sci-Fi"
-      ],
-      "is_adult": false,
-      "average_score": null,
-      "popularity": 9889,
-      "status": "NOT_YET_RELEASED",
-      "start_date": {
-        "year": 2027,
-        "month": 3,
-        "day": 26
-      },
-      "studios": [
-        "Fugaku"
       ],
       "source": "LIGHT_NOVEL",
       "country": "JP"
@@ -582,9 +1377,46 @@
         "Supernatural",
         "Thriller"
       ],
+      "tags": [
+        {
+          "name": "Male Protagonist",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Primarily Adult Cast",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Foreign",
+          "rank": 20,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Amnesia",
+          "rank": 20,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Isekai",
+          "rank": 20,
+          "category": "Theme-Fantasy"
+        }
+      ],
+      "relations": [
+        {
+          "id": 137667,
+          "relation": "PREQUEL",
+          "title_romaji": "Guimi Zhi Zhu: Xiaochou Pian",
+          "format": "ONA",
+          "season": "SUMMER",
+          "season_year": 2025
+        }
+      ],
       "is_adult": false,
       "average_score": null,
-      "popularity": 9833,
+      "popularity": 10095,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -598,6 +1430,71 @@
       "country": "CN"
     },
     {
+      "id": 190244,
+      "title_romaji": "Date A Live F Last Date",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Ecchi",
+        "Fantasy",
+        "Mecha",
+        "Romance",
+        "Sci-Fi"
+      ],
+      "tags": [
+        {
+          "name": "Female Harem",
+          "rank": 80,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Primarily Female Cast",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Love Triangle",
+          "rank": 60,
+          "category": "Theme-Romance"
+        }
+      ],
+      "relations": [
+        {
+          "id": 151380,
+          "relation": "PREQUEL",
+          "title_romaji": "Date A Live V",
+          "format": "TV",
+          "season": "SPRING",
+          "season_year": 2024
+        }
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 10019,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 3,
+        "day": 26
+      },
+      "studios": [
+        "Fugaku"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
       "id": 208766,
       "title_romaji": "Bless",
       "title_english": null,
@@ -609,9 +1506,52 @@
       "genres": [
         "Slice of Life"
       ],
+      "tags": [
+        {
+          "name": "Fashion",
+          "rank": 60,
+          "category": "Theme-Arts"
+        },
+        {
+          "name": "Makeup",
+          "rank": 60,
+          "category": "Theme-Arts"
+        },
+        {
+          "name": "Heterosexual",
+          "rank": 50,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Shounen",
+          "rank": 20,
+          "category": "Demographic"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 20,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 20,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Coming of Age",
+          "rank": 20,
+          "category": "Theme-Drama"
+        },
+        {
+          "name": "Modeling",
+          "rank": 20,
+          "category": "Theme-Arts"
+        }
+      ],
+      "relations": [],
       "is_adult": false,
       "average_score": null,
-      "popularity": 9575,
+      "popularity": 9950,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -636,9 +1576,22 @@
       "genres": [
         "Supernatural"
       ],
+      "tags": [
+        {
+          "name": "Female Protagonist",
+          "rank": 96,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Denpa",
+          "rank": 60,
+          "category": "Theme-Other"
+        }
+      ],
+      "relations": [],
       "is_adult": false,
       "average_score": null,
-      "popularity": 9536,
+      "popularity": 9713,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -649,33 +1602,6 @@
         "MADHOUSE"
       ],
       "source": "ORIGINAL",
-      "country": "JP"
-    },
-    {
-      "id": 213360,
-      "title_romaji": "Akane-banashi 2nd Season",
-      "title_english": "Akane-banashi Season 2",
-      "season": "WINTER",
-      "season_year": 2027,
-      "format": "TV",
-      "episodes": null,
-      "duration_min": null,
-      "genres": [
-        "Drama"
-      ],
-      "is_adult": false,
-      "average_score": null,
-      "popularity": 8932,
-      "status": "NOT_YET_RELEASED",
-      "start_date": {
-        "year": 2027,
-        "month": 1,
-        "day": 9
-      },
-      "studios": [
-        "ZEXCS"
-      ],
-      "source": "MANGA",
       "country": "JP"
     },
     {
@@ -692,9 +1618,67 @@
         "Adventure",
         "Fantasy"
       ],
+      "tags": [
+        {
+          "name": "Shounen",
+          "rank": 79,
+          "category": "Demographic"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Full CGI",
+          "rank": 66,
+          "category": "Technical"
+        },
+        {
+          "name": "Anti-Hero",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Isekai",
+          "rank": 60,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Dungeon",
+          "rank": 60,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Board Game",
+          "rank": 60,
+          "category": "Theme-Game"
+        },
+        {
+          "name": "Magic",
+          "rank": 40,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Female Harem",
+          "rank": 30,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Swordplay",
+          "rank": 20,
+          "category": "Theme-Action"
+        },
+        {
+          "name": "Elf",
+          "rank": 20,
+          "category": "Cast-Traits"
+        }
+      ],
+      "relations": [],
       "is_adult": false,
       "average_score": null,
-      "popularity": 8861,
+      "popularity": 9103,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -703,6 +1687,85 @@
       },
       "studios": [
         "Durandal"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 213360,
+      "title_romaji": "Akane-banashi 2nd Season",
+      "title_english": "Akane-banashi Season 2",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Drama"
+      ],
+      "tags": [
+        {
+          "name": "Rakugo",
+          "rank": 92,
+          "category": "Theme-Arts"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 84,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Acting",
+          "rank": 75,
+          "category": "Theme-Arts"
+        },
+        {
+          "name": "Shounen",
+          "rank": 66,
+          "category": "Demographic"
+        },
+        {
+          "name": "Coming of Age",
+          "rank": 60,
+          "category": "Theme-Drama"
+        },
+        {
+          "name": "Primarily Adult Cast",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Work",
+          "rank": 60,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Found Family",
+          "rank": 60,
+          "category": "Theme-Other"
+        }
+      ],
+      "relations": [
+        {
+          "id": 196935,
+          "relation": "PREQUEL",
+          "title_romaji": "Akane-banashi",
+          "format": "TV",
+          "season": "SPRING",
+          "season_year": 2026
+        }
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 9081,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 9
+      },
+      "studios": [
+        "ZEXCS"
       ],
       "source": "MANGA",
       "country": "JP"
@@ -721,9 +1784,47 @@
         "Drama",
         "Psychological"
       ],
+      "tags": [
+        {
+          "name": "Historical",
+          "rank": 79,
+          "category": "Setting-Time"
+        },
+        {
+          "name": "Gore",
+          "rank": 60,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Body Horror",
+          "rank": 50,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Seinen",
+          "rank": 20,
+          "category": "Demographic"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 20,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Foreign",
+          "rank": 20,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Medieval",
+          "rank": 10,
+          "category": "Setting-Time"
+        }
+      ],
+      "relations": [],
       "is_adult": false,
       "average_score": null,
-      "popularity": 8443,
+      "popularity": 8723,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -750,9 +1851,32 @@
         "Fantasy",
         "Romance"
       ],
+      "tags": [
+        {
+          "name": "Magic",
+          "rank": 20,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 20,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Heterosexual",
+          "rank": 20,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Marriage",
+          "rank": 20,
+          "category": "Theme-Other"
+        }
+      ],
+      "relations": [],
       "is_adult": false,
       "average_score": null,
-      "popularity": 8280,
+      "popularity": 8551,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -781,9 +1905,32 @@
         "Sci-Fi",
         "Supernatural"
       ],
+      "tags": [
+        {
+          "name": "Male Protagonist",
+          "rank": 73,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 73,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Reincarnation",
+          "rank": 60,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Revenge",
+          "rank": 20,
+          "category": "Theme-Drama"
+        }
+      ],
+      "relations": [],
       "is_adult": false,
       "average_score": null,
-      "popularity": 8004,
+      "popularity": 8373,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2026,
@@ -813,9 +1960,47 @@
         "Mystery",
         "Romance"
       ],
+      "tags": [
+        {
+          "name": "Heterosexual",
+          "rank": 79,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Shounen",
+          "rank": 60,
+          "category": "Demographic"
+        },
+        {
+          "name": "Age Gap",
+          "rank": 60,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Work",
+          "rank": 60,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Espionage",
+          "rank": 60,
+          "category": "Theme-Action"
+        },
+        {
+          "name": "Detective",
+          "rank": 60,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Primarily Adult Cast",
+          "rank": 20,
+          "category": "Cast-Main Cast"
+        }
+      ],
+      "relations": [],
       "is_adult": false,
       "average_score": null,
-      "popularity": 7275,
+      "popularity": 7501,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -841,9 +2026,51 @@
         "Action",
         "Comedy"
       ],
+      "tags": [
+        {
+          "name": "Adoption",
+          "rank": 79,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Shounen",
+          "rank": 60,
+          "category": "Demographic"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Ensemble Cast",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Gangs",
+          "rank": 60,
+          "category": "Theme-Other-Organisations"
+        },
+        {
+          "name": "Mafia",
+          "rank": 60,
+          "category": "Theme-Other-Organisations"
+        }
+      ],
+      "relations": [
+        {
+          "id": 107693,
+          "relation": "PARENT",
+          "title_romaji": "Mairimashita! Iruma-kun",
+          "format": "TV",
+          "season": "FALL",
+          "season_year": 2019
+        }
+      ],
       "is_adult": false,
       "average_score": null,
-      "popularity": 7116,
+      "popularity": 7316,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -870,9 +2097,51 @@
         "Psychological",
         "Sports"
       ],
+      "tags": [
+        {
+          "name": "Ice Sports",
+          "rank": 86,
+          "category": "Theme-Game-Sport"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 76,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 66,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Coming of Age",
+          "rank": 66,
+          "category": "Theme-Drama"
+        },
+        {
+          "name": "Seinen",
+          "rank": 60,
+          "category": "Demographic"
+        },
+        {
+          "name": "Athletics",
+          "rank": 60,
+          "category": "Theme-Game-Sport"
+        }
+      ],
+      "relations": [
+        {
+          "id": 189275,
+          "relation": "PREQUEL",
+          "title_romaji": "Medalist 2nd Season",
+          "format": "TV",
+          "season": "WINTER",
+          "season_year": 2026
+        }
+      ],
       "is_adult": false,
       "average_score": null,
-      "popularity": 7064,
+      "popularity": 7158,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -899,9 +2168,72 @@
         "Comedy",
         "Supernatural"
       ],
+      "tags": [
+        {
+          "name": "Gore",
+          "rank": 80,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Anti-Hero",
+          "rank": 80,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Assassins",
+          "rank": 80,
+          "category": "Theme-Other-Organisations"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 77,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Police",
+          "rank": 76,
+          "category": "Theme-Other-Organisations"
+        },
+        {
+          "name": "Nudity",
+          "rank": 75,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Guns",
+          "rank": 75,
+          "category": "Theme-Action"
+        },
+        {
+          "name": "Detective",
+          "rank": 75,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Yuri",
+          "rank": 74,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Seinen",
+          "rank": 73,
+          "category": "Demographic"
+        },
+        {
+          "name": "Primarily Female Cast",
+          "rank": 70,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "LGBTQ+ Themes",
+          "rank": 70,
+          "category": "Theme-Other"
+        }
+      ],
+      "relations": [],
       "is_adult": false,
       "average_score": null,
-      "popularity": 6211,
+      "popularity": 6451,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -912,33 +2244,6 @@
         "Satelight",
         "Staple Entertainment"
       ],
-      "source": "MANGA",
-      "country": "JP"
-    },
-    {
-      "id": 210073,
-      "title_romaji": "Golden Kamuy: Saishuushou - Bousou Ressha-hen",
-      "title_english": null,
-      "season": "WINTER",
-      "season_year": 2027,
-      "format": null,
-      "episodes": null,
-      "duration_min": null,
-      "genres": [
-        "Action",
-        "Adventure",
-        "Comedy"
-      ],
-      "is_adult": false,
-      "average_score": null,
-      "popularity": 6123,
-      "status": "NOT_YET_RELEASED",
-      "start_date": {
-        "year": null,
-        "month": null,
-        "day": null
-      },
-      "studios": [],
       "source": "MANGA",
       "country": "JP"
     },
@@ -955,9 +2260,22 @@
         "Action",
         "Fantasy"
       ],
+      "tags": [
+        {
+          "name": "Magic",
+          "rank": 79,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Seinen",
+          "rank": 20,
+          "category": "Demographic"
+        }
+      ],
+      "relations": [],
       "is_adult": false,
       "average_score": null,
-      "popularity": 6034,
+      "popularity": 6284,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -968,6 +2286,80 @@
         "J.C.STAFF"
       ],
       "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 210073,
+      "title_romaji": "Golden Kamuy: Saishuushou - Bousou Ressha-hen",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": null,
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "tags": [
+        {
+          "name": "Historical",
+          "rank": 73,
+          "category": "Setting-Time"
+        },
+        {
+          "name": "Military",
+          "rank": 73,
+          "category": "Theme-Other-Organisations"
+        },
+        {
+          "name": "Seinen",
+          "rank": 73,
+          "category": "Demographic"
+        },
+        {
+          "name": "Trains",
+          "rank": 70,
+          "category": "Theme-Other-Vehicle"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Guns",
+          "rank": 60,
+          "category": "Theme-Action"
+        }
+      ],
+      "relations": [
+        {
+          "id": 166521,
+          "relation": "PREQUEL",
+          "title_romaji": "Golden Kamuy: Saishuushou",
+          "format": "TV",
+          "season": "WINTER",
+          "season_year": 2026
+        }
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 6180,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": null,
+        "month": null,
+        "day": null
+      },
+      "studios": [],
+      "source": "MANGA",
       "country": "JP"
     },
     {
@@ -984,9 +2376,32 @@
         "Adventure",
         "Fantasy"
       ],
+      "tags": [
+        {
+          "name": "Medieval",
+          "rank": 79,
+          "category": "Setting-Time"
+        },
+        {
+          "name": "Magic",
+          "rank": 60,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Reincarnation",
+          "rank": 60,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Elf",
+          "rank": 60,
+          "category": "Cast-Traits"
+        }
+      ],
+      "relations": [],
       "is_adult": false,
       "average_score": null,
-      "popularity": 5670,
+      "popularity": 5980,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2026,
@@ -1012,9 +2427,46 @@
         "Drama",
         "Music"
       ],
+      "tags": [
+        {
+          "name": "Primarily Female Cast",
+          "rank": 100,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 100,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Band",
+          "rank": 100,
+          "category": "Theme-Arts-Music"
+        },
+        {
+          "name": "Rock Music",
+          "rank": 79,
+          "category": "Theme-Arts-Music"
+        },
+        {
+          "name": "Yuri",
+          "rank": 66,
+          "category": "Theme-Romance"
+        }
+      ],
+      "relations": [
+        {
+          "id": 197543,
+          "relation": "PREQUEL",
+          "title_romaji": "BanG Dream! Ave Mujica: prima aurora",
+          "format": "MOVIE",
+          "season": "FALL",
+          "season_year": 2026
+        }
+      ],
       "is_adult": false,
       "average_score": null,
-      "popularity": 5639,
+      "popularity": 5701,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -1043,9 +2495,61 @@
         "Romance",
         "Thriller"
       ],
+      "tags": [
+        {
+          "name": "Yakuza",
+          "rank": 75,
+          "category": "Theme-Other-Organisations"
+        },
+        {
+          "name": "Assassins",
+          "rank": 75,
+          "category": "Theme-Other-Organisations"
+        },
+        {
+          "name": "Seinen",
+          "rank": 73,
+          "category": "Demographic"
+        },
+        {
+          "name": "Urban",
+          "rank": 73,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Crime",
+          "rank": 73,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Primarily Adult Cast",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Surreal Comedy",
+          "rank": 60,
+          "category": "Theme-Comedy"
+        },
+        {
+          "name": "Guns",
+          "rank": 50,
+          "category": "Theme-Action"
+        }
+      ],
+      "relations": [
+        {
+          "id": 166910,
+          "relation": "PREQUEL",
+          "title_romaji": "The Fable",
+          "format": "TV",
+          "season": "SPRING",
+          "season_year": 2024
+        }
+      ],
       "is_adult": false,
       "average_score": null,
-      "popularity": 5517,
+      "popularity": 5624,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -1072,9 +2576,52 @@
         "Drama",
         "Romance"
       ],
+      "tags": [
+        {
+          "name": "Age Gap",
+          "rank": 80,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Shoujo",
+          "rank": 79,
+          "category": "Demographic"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 65,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Heterosexual",
+          "rank": 60,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "School",
+          "rank": 20,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Software Development",
+          "rank": 20,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Primarily Teen Cast",
+          "rank": 20,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Orphan",
+          "rank": 20,
+          "category": "Cast-Traits"
+        }
+      ],
+      "relations": [],
       "is_adult": false,
       "average_score": null,
-      "popularity": 5220,
+      "popularity": 5404,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -1093,7 +2640,7 @@
       "title_english": "The Fledgling Demon Lord's Starter Shop",
       "season": "WINTER",
       "season_year": 2027,
-      "format": "TV",
+      "format": "ONA",
       "episodes": null,
       "duration_min": null,
       "genres": [
@@ -1102,14 +2649,22 @@
         "Comedy",
         "Fantasy"
       ],
+      "tags": [
+        {
+          "name": "Shounen",
+          "rank": 20,
+          "category": "Demographic"
+        }
+      ],
+      "relations": [],
       "is_adult": false,
       "average_score": null,
-      "popularity": 4977,
+      "popularity": 5189,
       "status": "NOT_YET_RELEASED",
       "start_date": {
-        "year": 2027,
-        "month": 1,
-        "day": 4
+        "year": 2026,
+        "month": 12,
+        "day": 31
       },
       "studios": [
         "project No.9"
@@ -1130,9 +2685,52 @@
         "Fantasy",
         "Romance"
       ],
+      "tags": [
+        {
+          "name": "Yandere",
+          "rank": 79,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Heterosexual",
+          "rank": 79,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Villainess",
+          "rank": 60,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Josei",
+          "rank": 20,
+          "category": "Demographic"
+        },
+        {
+          "name": "Reincarnation",
+          "rank": 20,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Isekai",
+          "rank": 20,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Body Image",
+          "rank": 20,
+          "category": "Theme-Other"
+        }
+      ],
+      "relations": [],
       "is_adult": false,
       "average_score": null,
-      "popularity": 4946,
+      "popularity": 5141,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -1160,9 +2758,37 @@
         "Drama",
         "Fantasy"
       ],
+      "tags": [
+        {
+          "name": "Vampire",
+          "rank": 60,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Reincarnation",
+          "rank": 50,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Dungeon",
+          "rank": 40,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Seinen",
+          "rank": 20,
+          "category": "Demographic"
+        }
+      ],
+      "relations": [],
       "is_adult": false,
       "average_score": null,
-      "popularity": 4555,
+      "popularity": 4802,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -1191,9 +2817,67 @@
         "Fantasy",
         "Sci-Fi"
       ],
+      "tags": [
+        {
+          "name": "Ojou-sama",
+          "rank": 100,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Tokusatsu",
+          "rank": 60,
+          "category": "Theme-Sci-Fi"
+        },
+        {
+          "name": "Aliens",
+          "rank": 50,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Kaiju",
+          "rank": 50,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Robots",
+          "rank": 40,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Episodic",
+          "rank": 40,
+          "category": "Technical"
+        },
+        {
+          "name": "Surreal Comedy",
+          "rank": 40,
+          "category": "Theme-Comedy"
+        },
+        {
+          "name": "Parody",
+          "rank": 20,
+          "category": "Theme-Comedy"
+        },
+        {
+          "name": "Shounen",
+          "rank": 20,
+          "category": "Demographic"
+        },
+        {
+          "name": "Meta",
+          "rank": 20,
+          "category": "Theme-Other"
+        }
+      ],
+      "relations": [],
       "is_adult": false,
       "average_score": null,
-      "popularity": 4529,
+      "popularity": 4689,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -1221,9 +2905,37 @@
         "Supernatural",
         "Thriller"
       ],
+      "tags": [
+        {
+          "name": "Zombie",
+          "rank": 73,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Seinen",
+          "rank": 60,
+          "category": "Demographic"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Post-Apocalyptic",
+          "rank": 60,
+          "category": "Setting-Universe"
+        },
+        {
+          "name": "Nudity",
+          "rank": 20,
+          "category": "Cast-Traits"
+        }
+      ],
+      "relations": [],
       "is_adult": false,
       "average_score": null,
-      "popularity": 4497,
+      "popularity": 4636,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -1254,9 +2966,32 @@
         "Fantasy",
         "Romance"
       ],
+      "tags": [
+        {
+          "name": "Female Harem",
+          "rank": 60,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Shounen",
+          "rank": 60,
+          "category": "Demographic"
+        },
+        {
+          "name": "Isekai",
+          "rank": 60,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Medieval",
+          "rank": 60,
+          "category": "Setting-Time"
+        }
+      ],
+      "relations": [],
       "is_adult": false,
       "average_score": null,
-      "popularity": 4337,
+      "popularity": 4489,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -1285,9 +3020,57 @@
         "Fantasy",
         "Romance"
       ],
+      "tags": [
+        {
+          "name": "Nudity",
+          "rank": 84,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Cohabitation",
+          "rank": 79,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Age Gap",
+          "rank": 73,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Slapstick",
+          "rank": 66,
+          "category": "Theme-Comedy"
+        },
+        {
+          "name": "Swordplay",
+          "rank": 60,
+          "category": "Theme-Action"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Tsundere",
+          "rank": 60,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Heterosexual",
+          "rank": 60,
+          "category": "Theme-Romance"
+        }
+      ],
+      "relations": [],
       "is_adult": false,
       "average_score": null,
-      "popularity": 4161,
+      "popularity": 4385,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -1314,9 +3097,37 @@
         "Action",
         "Slice of Life"
       ],
+      "tags": [
+        {
+          "name": "Samurai",
+          "rank": 50,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Historical",
+          "rank": 40,
+          "category": "Setting-Time"
+        },
+        {
+          "name": "Primarily Male Cast",
+          "rank": 20,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Amnesia",
+          "rank": 20,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Flash",
+          "rank": 20,
+          "category": "Technical"
+        }
+      ],
+      "relations": [],
       "is_adult": false,
       "average_score": null,
-      "popularity": 4122,
+      "popularity": 4295,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -1328,35 +3139,6 @@
         "Drive"
       ],
       "source": "ORIGINAL",
-      "country": "JP"
-    },
-    {
-      "id": 202282,
-      "title_romaji": "Disney Twisted-Wonderland: THE ANIMATION - Season 2: EPISODE of SAVANACLAW",
-      "title_english": null,
-      "season": "WINTER",
-      "season_year": 2027,
-      "format": "ONA",
-      "episodes": 8,
-      "duration_min": null,
-      "genres": [
-        "Adventure",
-        "Fantasy"
-      ],
-      "is_adult": false,
-      "average_score": null,
-      "popularity": 3844,
-      "status": "NOT_YET_RELEASED",
-      "start_date": {
-        "year": 2026,
-        "month": 12,
-        "day": 23
-      },
-      "studios": [
-        "Yumeta Company",
-        "Graphinica"
-      ],
-      "source": "VIDEO_GAME",
       "country": "JP"
     },
     {
@@ -1373,9 +3155,17 @@
         "Fantasy",
         "Romance"
       ],
+      "tags": [
+        {
+          "name": "Royal Affairs",
+          "rank": 20,
+          "category": "Theme-Other"
+        }
+      ],
+      "relations": [],
       "is_adult": false,
       "average_score": null,
-      "popularity": 3819,
+      "popularity": 3986,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -1386,6 +3176,46 @@
         "Maho Film"
       ],
       "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 202282,
+      "title_romaji": "Disney Twisted-Wonderland: THE ANIMATION - Season 2: EPISODE of SAVANACLAW",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "ONA",
+      "episodes": 8,
+      "duration_min": null,
+      "genres": [
+        "Adventure",
+        "Fantasy"
+      ],
+      "tags": [],
+      "relations": [
+        {
+          "id": 140291,
+          "relation": "PREQUEL",
+          "title_romaji": "Disney Twisted-Wonderland: THE ANIMATION - Season 1: EPISODE of HEARTSLABYUL",
+          "format": "ONA",
+          "season": "FALL",
+          "season_year": 2025
+        }
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 3893,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2026,
+        "month": 12,
+        "day": 23
+      },
+      "studios": [
+        "Yumeta Company",
+        "Graphinica"
+      ],
+      "source": "VIDEO_GAME",
       "country": "JP"
     },
     {
@@ -1402,9 +3232,52 @@
         "Adventure",
         "Fantasy"
       ],
+      "tags": [
+        {
+          "name": "Dissociative Identities",
+          "rank": 66,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Reincarnation",
+          "rank": 60,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Isekai",
+          "rank": 60,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 50,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Politics",
+          "rank": 50,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Female Harem",
+          "rank": 40,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "War",
+          "rank": 40,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Seinen",
+          "rank": 20,
+          "category": "Demographic"
+        }
+      ],
+      "relations": [],
       "is_adult": false,
       "average_score": null,
-      "popularity": 3500,
+      "popularity": 3661,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -1430,9 +3303,56 @@
         "Adventure",
         "Fantasy"
       ],
+      "tags": [
+        {
+          "name": "Anthropomorphism",
+          "rank": 79,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Magic",
+          "rank": 60,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Iyashikei",
+          "rank": 60,
+          "category": "Theme-Slice of Life"
+        },
+        {
+          "name": "Dragons",
+          "rank": 60,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Animals",
+          "rank": 60,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Found Family",
+          "rank": 60,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Primarily Animal Cast",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        }
+      ],
+      "relations": [
+        {
+          "id": 186863,
+          "relation": "PREQUEL",
+          "title_romaji": "Neko to Ryuu",
+          "format": "ONA",
+          "season": "SUMMER",
+          "season_year": 2026
+        }
+      ],
       "is_adult": false,
       "average_score": null,
-      "popularity": 3415,
+      "popularity": 3523,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -1458,9 +3378,52 @@
         "Comedy",
         "Romance"
       ],
+      "tags": [
+        {
+          "name": "Drawing",
+          "rank": 79,
+          "category": "Theme-Arts"
+        },
+        {
+          "name": "Heterosexual",
+          "rank": 66,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Primarily Adult Cast",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Rotoscoping",
+          "rank": 60,
+          "category": "Technical"
+        },
+        {
+          "name": "Achromatic",
+          "rank": 60,
+          "category": "Technical"
+        },
+        {
+          "name": "Mixed Media",
+          "rank": 60,
+          "category": "Technical"
+        }
+      ],
+      "relations": [],
       "is_adult": false,
       "average_score": null,
-      "popularity": 3371,
+      "popularity": 3482,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -1485,9 +3448,47 @@
         "Comedy",
         "Fantasy"
       ],
+      "tags": [
+        {
+          "name": "Family Life",
+          "rank": 79,
+          "category": "Theme-Slice of Life"
+        },
+        {
+          "name": "Parenthood",
+          "rank": 79,
+          "category": "Theme-Slice of Life"
+        },
+        {
+          "name": "Found Family",
+          "rank": 60,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Food",
+          "rank": 20,
+          "category": "Theme-Arts"
+        },
+        {
+          "name": "Adoption",
+          "rank": 20,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Travel",
+          "rank": 20,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Exiled",
+          "rank": 20,
+          "category": "Theme-Other"
+        }
+      ],
+      "relations": [],
       "is_adult": false,
       "average_score": null,
-      "popularity": 3024,
+      "popularity": 3221,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -1513,9 +3514,36 @@
         "Action",
         "Adventure"
       ],
+      "tags": [
+        {
+          "name": "Swordplay",
+          "rank": 20,
+          "category": "Theme-Action"
+        },
+        {
+          "name": "Shounen",
+          "rank": 20,
+          "category": "Demographic"
+        },
+        {
+          "name": "Samurai",
+          "rank": 20,
+          "category": "Cast-Traits"
+        }
+      ],
+      "relations": [
+        {
+          "id": 177476,
+          "relation": "PREQUEL",
+          "title_romaji": "Shin Samurai-den YAIBA",
+          "format": "TV",
+          "season": "SPRING",
+          "season_year": 2025
+        }
+      ],
       "is_adult": false,
       "average_score": null,
-      "popularity": 2898,
+      "popularity": 2953,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -1542,9 +3570,32 @@
         "Adventure",
         "Fantasy"
       ],
+      "tags": [
+        {
+          "name": "Magic",
+          "rank": 20,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Seinen",
+          "rank": 20,
+          "category": "Demographic"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 20,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Isekai",
+          "rank": 20,
+          "category": "Theme-Fantasy"
+        }
+      ],
+      "relations": [],
       "is_adult": false,
       "average_score": null,
-      "popularity": 2659,
+      "popularity": 2878,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -1570,9 +3621,37 @@
         "Comedy",
         "Romance"
       ],
+      "tags": [
+        {
+          "name": "Yakuza",
+          "rank": 79,
+          "category": "Theme-Other-Organisations"
+        },
+        {
+          "name": "Age Gap",
+          "rank": 60,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Seinen",
+          "rank": 20,
+          "category": "Demographic"
+        },
+        {
+          "name": "Flash",
+          "rank": 20,
+          "category": "Technical"
+        },
+        {
+          "name": "Heterosexual",
+          "rank": 20,
+          "category": "Theme-Romance"
+        }
+      ],
+      "relations": [],
       "is_adult": false,
       "average_score": null,
-      "popularity": 2596,
+      "popularity": 2731,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -1599,9 +3678,27 @@
         "Adventure",
         "Sci-Fi"
       ],
+      "tags": [
+        {
+          "name": "Post-Apocalyptic",
+          "rank": 20,
+          "category": "Setting-Universe"
+        },
+        {
+          "name": "Survival",
+          "rank": 20,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Rescue",
+          "rank": 20,
+          "category": "Theme-Other"
+        }
+      ],
+      "relations": [],
       "is_adult": false,
       "average_score": null,
-      "popularity": 2446,
+      "popularity": 2630,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -1612,34 +3709,6 @@
         "Akatsuki"
       ],
       "source": "OTHER",
-      "country": "JP"
-    },
-    {
-      "id": 188546,
-      "title_romaji": "Ore to Yuu-nii!",
-      "title_english": null,
-      "season": "WINTER",
-      "season_year": 2027,
-      "format": "TV",
-      "episodes": null,
-      "duration_min": null,
-      "genres": [
-        "Romance",
-        "Slice of Life"
-      ],
-      "is_adult": false,
-      "average_score": null,
-      "popularity": 2381,
-      "status": "NOT_YET_RELEASED",
-      "start_date": {
-        "year": 2027,
-        "month": 1,
-        "day": 10
-      },
-      "studios": [
-        "Studio Hibari"
-      ],
-      "source": "MANGA",
       "country": "JP"
     },
     {
@@ -1656,9 +3725,11 @@
         "Fantasy",
         "Romance"
       ],
+      "tags": [],
+      "relations": [],
       "is_adult": false,
       "average_score": null,
-      "popularity": 2380,
+      "popularity": 2564,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -1667,6 +3738,133 @@
       },
       "studios": [
         "Tsumugi Akita Anime Lab"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 188546,
+      "title_romaji": "Ore to Yuu-nii!",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Romance",
+        "Slice of Life"
+      ],
+      "tags": [
+        {
+          "name": "Age Gap",
+          "rank": 96,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Boys' Love",
+          "rank": 80,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Cute Boys Doing Cute Things",
+          "rank": 50,
+          "category": "Theme-Slice of Life"
+        }
+      ],
+      "relations": [],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 2483,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 10
+      },
+      "studios": [
+        "Studio Hibari"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 207328,
+      "title_romaji": "Yuukyuu no Gusha Asley no, Kenja no Susume",
+      "title_english": "The Eternal Fool's Words of Wisdom: A Pawsitively Fantastic Adventure",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Romance",
+        "Supernatural"
+      ],
+      "tags": [
+        {
+          "name": "Seinen",
+          "rank": 20,
+          "category": "Demographic"
+        }
+      ],
+      "relations": [],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 2401,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 9
+      },
+      "studios": [
+        "Studio elle"
+      ],
+      "source": "LIGHT_NOVEL",
+      "country": "JP"
+    },
+    {
+      "id": 209224,
+      "title_romaji": "Game Sekai Tensei <Dankatsu>: Gamer wa [Dungeon Shuukatsu no Susume] wo <Hajime kara> Play Suru",
+      "title_english": "REINCARNATED IN A WORLD OF ROLEPLAYING GAME DAN-KATSU A GAMER STARTS A NEW GAME OF \"ADVICES TO PROGRESS THROUGH THE DUNGEONS\"",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Romance"
+      ],
+      "tags": [
+        {
+          "name": "Reincarnation",
+          "rank": 60,
+          "category": "Theme-Other"
+        }
+      ],
+      "relations": [],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 2396,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 10
+      },
+      "studios": [
+        "Studio Massket"
       ],
       "source": "LIGHT_NOVEL",
       "country": "JP"
@@ -1685,9 +3883,52 @@
         "Mystery",
         "Romance"
       ],
+      "tags": [
+        {
+          "name": "Detective",
+          "rank": 60,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Heterosexual",
+          "rank": 60,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Drawing",
+          "rank": 50,
+          "category": "Theme-Arts"
+        },
+        {
+          "name": "Police",
+          "rank": 20,
+          "category": "Theme-Other-Organisations"
+        },
+        {
+          "name": "Seinen",
+          "rank": 20,
+          "category": "Demographic"
+        },
+        {
+          "name": "Age Gap",
+          "rank": 20,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Crime",
+          "rank": 20,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Disability",
+          "rank": 20,
+          "category": "Cast-Traits"
+        }
+      ],
+      "relations": [],
       "is_adult": false,
       "average_score": null,
-      "popularity": 2274,
+      "popularity": 2347,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -1701,66 +3942,6 @@
       "country": "JP"
     },
     {
-      "id": 209224,
-      "title_romaji": "Game Sekai Tensei <Dankatsu>: Gamer wa [Dungeon Shuukatsu no Susume] wo <Hajime kara> Play Suru",
-      "title_english": "REINCARNATED IN A WORLD OF ROLEPLAYING GAME DAN-KATSU A GAMER STARTS A NEW GAME OF \"ADVICES TO PROGRESS THROUGH THE DUNGEONS\"",
-      "season": "WINTER",
-      "season_year": 2027,
-      "format": "TV",
-      "episodes": null,
-      "duration_min": null,
-      "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy",
-        "Romance"
-      ],
-      "is_adult": false,
-      "average_score": null,
-      "popularity": 2236,
-      "status": "NOT_YET_RELEASED",
-      "start_date": {
-        "year": 2027,
-        "month": 1,
-        "day": 10
-      },
-      "studios": [
-        "Studio Massket"
-      ],
-      "source": "LIGHT_NOVEL",
-      "country": "JP"
-    },
-    {
-      "id": 207328,
-      "title_romaji": "Yuukyuu no Gusha Asley no, Kenja no Susume",
-      "title_english": "The Eternal Fool's Words of Wisdom: A Pawsitively Fantastic Adventure",
-      "season": "WINTER",
-      "season_year": 2027,
-      "format": "TV",
-      "episodes": null,
-      "duration_min": null,
-      "genres": [
-        "Comedy",
-        "Fantasy",
-        "Romance",
-        "Supernatural"
-      ],
-      "is_adult": false,
-      "average_score": null,
-      "popularity": 2234,
-      "status": "NOT_YET_RELEASED",
-      "start_date": {
-        "year": 2027,
-        "month": 1,
-        "day": 9
-      },
-      "studios": [
-        "Studio elle"
-      ],
-      "source": "LIGHT_NOVEL",
-      "country": "JP"
-    },
-    {
       "id": 185697,
       "title_romaji": "ARCANADEA",
       "title_english": "ARCANADEA",
@@ -1770,9 +3951,11 @@
       "episodes": null,
       "duration_min": null,
       "genres": [],
+      "tags": [],
+      "relations": [],
       "is_adult": false,
       "average_score": null,
-      "popularity": 2222,
+      "popularity": 2336,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -1798,9 +3981,22 @@
         "Fantasy",
         "Mystery"
       ],
+      "tags": [
+        {
+          "name": "Female Protagonist",
+          "rank": 73,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Fairy Tale",
+          "rank": 73,
+          "category": "Theme-Fantasy"
+        }
+      ],
+      "relations": [],
       "is_adult": false,
       "average_score": null,
-      "popularity": 2113,
+      "popularity": 2253,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -1825,9 +4021,62 @@
       "genres": [
         "Action"
       ],
+      "tags": [
+        {
+          "name": "Martial Arts",
+          "rank": 79,
+          "category": "Theme-Action"
+        },
+        {
+          "name": "Nudity",
+          "rank": 79,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Work",
+          "rank": 79,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Tanned Skin",
+          "rank": 79,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Gyaru",
+          "rank": 79,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Seinen",
+          "rank": 60,
+          "category": "Demographic"
+        },
+        {
+          "name": "Primarily Female Cast",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Primarily Adult Cast",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "LGBTQ+ Themes",
+          "rank": 13,
+          "category": "Theme-Other"
+        }
+      ],
+      "relations": [],
       "is_adult": false,
       "average_score": null,
-      "popularity": 1887,
+      "popularity": 2063,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -1855,9 +4104,51 @@
         "Romance",
         "Sci-Fi"
       ],
+      "tags": [
+        {
+          "name": "Urban Fantasy",
+          "rank": 60,
+          "category": "Setting-Universe"
+        },
+        {
+          "name": "Super Power",
+          "rank": 20,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Ensemble Cast",
+          "rank": 20,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Monster Girl",
+          "rank": 20,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Video Games",
+          "rank": 20,
+          "category": "Theme-Game"
+        },
+        {
+          "name": "Heterosexual",
+          "rank": 20,
+          "category": "Theme-Romance"
+        }
+      ],
+      "relations": [
+        {
+          "id": 21288,
+          "relation": "PARENT",
+          "title_romaji": "Monster Strike",
+          "format": "ONA",
+          "season": "FALL",
+          "season_year": 2015
+        }
+      ],
       "is_adult": false,
       "average_score": null,
-      "popularity": 1632,
+      "popularity": 1751,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -1884,9 +4175,46 @@
         "Music",
         "Slice of Life"
       ],
+      "tags": [
+        {
+          "name": "Idol",
+          "rank": 100,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Primarily Female Cast",
+          "rank": 80,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 80,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Ensemble Cast",
+          "rank": 73,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Yuri",
+          "rank": 50,
+          "category": "Theme-Romance"
+        }
+      ],
+      "relations": [
+        {
+          "id": 194167,
+          "relation": "PREQUEL",
+          "title_romaji": "Love Live! Hasunosora Jogakuin School Idol Club: Bloom Garden Party",
+          "format": "MOVIE",
+          "season": "SPRING",
+          "season_year": 2026
+        }
+      ],
       "is_adult": false,
       "average_score": null,
-      "popularity": 1618,
+      "popularity": 1678,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -1915,9 +4243,36 @@
         "Romance",
         "Sci-Fi"
       ],
+      "tags": [],
+      "relations": [
+        {
+          "id": 134761,
+          "relation": "SEQUEL",
+          "title_romaji": "Kidou Senshi Gundam SEED FREEDOM",
+          "format": "MOVIE",
+          "season": "WINTER",
+          "season_year": 2024
+        },
+        {
+          "id": 94,
+          "relation": "PREQUEL",
+          "title_romaji": "Kidou Senshi Gundam SEED DESTINY",
+          "format": "TV",
+          "season": "FALL",
+          "season_year": 2004
+        },
+        {
+          "id": 1241,
+          "relation": "PREQUEL",
+          "title_romaji": "Kidou Senshi Gundam SEED DESTINY FINAL PLUS: Erabareta Mirai",
+          "format": "OVA",
+          "season": "WINTER",
+          "season_year": 2005
+        }
+      ],
       "is_adult": false,
       "average_score": null,
-      "popularity": 1557,
+      "popularity": 1577,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -1928,6 +4283,46 @@
         "Sunrise"
       ],
       "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
+      "id": 219866,
+      "title_romaji": "Isekai Douraku ni Akitara",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Romance"
+      ],
+      "tags": [
+        {
+          "name": "Flash",
+          "rank": 20,
+          "category": "Technical"
+        }
+      ],
+      "relations": [],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 1475,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 8
+      },
+      "studios": [
+        "Imageworks Studio",
+        "Imagica Infos"
+      ],
+      "source": "LIGHT_NOVEL",
       "country": "JP"
     },
     {
@@ -1943,9 +4338,51 @@
         "Music",
         "Slice of Life"
       ],
+      "tags": [
+        {
+          "name": "Idol",
+          "rank": 80,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Primarily Female Cast",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Dancing",
+          "rank": 79,
+          "category": "Theme-Arts-Music"
+        },
+        {
+          "name": "Primarily Teen Cast",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 73,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Ensemble Cast",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        }
+      ],
+      "relations": [
+        {
+          "id": 183384,
+          "relation": "PREQUEL",
+          "title_romaji": "Love Live! Nijigasaki Gakuen School Idol Doukoukai: Kanketsu-hen 2",
+          "format": "MOVIE",
+          "season": "FALL",
+          "season_year": 2025
+        }
+      ],
       "is_adult": false,
       "average_score": null,
-      "popularity": 1447,
+      "popularity": 1464,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -1971,9 +4408,130 @@
         "Comedy",
         "Music"
       ],
+      "tags": [
+        {
+          "name": "Primarily Male Cast",
+          "rank": 50,
+          "category": "Cast-Main Cast"
+        }
+      ],
+      "relations": [
+        {
+          "id": 194229,
+          "relation": "CHARACTER",
+          "title_romaji": "Charisma Pizza Party",
+          "format": "MUSIC",
+          "season": null,
+          "season_year": null
+        },
+        {
+          "id": 189708,
+          "relation": "CHARACTER",
+          "title_romaji": "Charisma tte Ii na",
+          "format": "MUSIC",
+          "season": null,
+          "season_year": null
+        },
+        {
+          "id": 197643,
+          "relation": "CHARACTER",
+          "title_romaji": "Charisma Onsenkyou",
+          "format": "MUSIC",
+          "season": null,
+          "season_year": null
+        },
+        {
+          "id": 188943,
+          "relation": "CHARACTER",
+          "title_romaji": "Mecha Mecha Charisma",
+          "format": "MUSIC",
+          "season": null,
+          "season_year": null
+        },
+        {
+          "id": 192298,
+          "relation": "CHARACTER",
+          "title_romaji": "Charisma in Da House",
+          "format": "MUSIC",
+          "season": null,
+          "season_year": null
+        },
+        {
+          "id": 194945,
+          "relation": "CHARACTER",
+          "title_romaji": "Charisma Sabira",
+          "format": "MUSIC",
+          "season": null,
+          "season_year": null
+        },
+        {
+          "id": 189085,
+          "relation": "CHARACTER",
+          "title_romaji": "Charisma 1-shuukan",
+          "format": "MUSIC",
+          "season": null,
+          "season_year": null
+        },
+        {
+          "id": 189509,
+          "relation": "CHARACTER",
+          "title_romaji": "Otsucharisma! Bounenkai",
+          "format": "MUSIC",
+          "season": null,
+          "season_year": null
+        },
+        {
+          "id": 190325,
+          "relation": "CHARACTER",
+          "title_romaji": "Charisma Picnic",
+          "format": "MUSIC",
+          "season": null,
+          "season_year": null
+        },
+        {
+          "id": 191059,
+          "relation": "CHARACTER",
+          "title_romaji": "Charisma Jamboree",
+          "format": "MUSIC",
+          "season": null,
+          "season_year": null
+        },
+        {
+          "id": 196864,
+          "relation": "CHARACTER",
+          "title_romaji": "Tottemo Carichuma",
+          "format": "MUSIC",
+          "season": null,
+          "season_year": null
+        },
+        {
+          "id": 199438,
+          "relation": "CHARACTER",
+          "title_romaji": "FUJIYAMA CHARISMA",
+          "format": "MUSIC",
+          "season": null,
+          "season_year": null
+        },
+        {
+          "id": 203250,
+          "relation": "CHARACTER",
+          "title_romaji": "Chou Charisma Bon-Odori",
+          "format": "MUSIC",
+          "season": null,
+          "season_year": null
+        },
+        {
+          "id": 213317,
+          "relation": "CHARACTER",
+          "title_romaji": "Roman Jet Charisma",
+          "format": "MUSIC",
+          "season": null,
+          "season_year": null
+        }
+      ],
       "is_adult": false,
       "average_score": null,
-      "popularity": 1369,
+      "popularity": 1406,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -1984,38 +4542,6 @@
         "PIERROT FILMS"
       ],
       "source": "OTHER",
-      "country": "JP"
-    },
-    {
-      "id": 219866,
-      "title_romaji": "Isekai Douraku ni Akitara",
-      "title_english": null,
-      "season": "WINTER",
-      "season_year": 2027,
-      "format": "TV",
-      "episodes": null,
-      "duration_min": null,
-      "genres": [
-        "Action",
-        "Adventure",
-        "Comedy",
-        "Fantasy",
-        "Romance"
-      ],
-      "is_adult": false,
-      "average_score": null,
-      "popularity": 1335,
-      "status": "NOT_YET_RELEASED",
-      "start_date": {
-        "year": 2027,
-        "month": 1,
-        "day": 8
-      },
-      "studios": [
-        "Imageworks Studio",
-        "Imagica Infos"
-      ],
-      "source": "LIGHT_NOVEL",
       "country": "JP"
     },
     {
@@ -2031,9 +4557,11 @@
         "Drama",
         "Romance"
       ],
+      "tags": [],
+      "relations": [],
       "is_adult": false,
       "average_score": null,
-      "popularity": 1326,
+      "popularity": 1386,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -2060,9 +4588,51 @@
         "Fantasy",
         "Slice of Life"
       ],
+      "tags": [
+        {
+          "name": "Shounen",
+          "rank": 79,
+          "category": "Demographic"
+        },
+        {
+          "name": "Iyashikei",
+          "rank": 79,
+          "category": "Theme-Slice of Life"
+        },
+        {
+          "name": "Restaurant",
+          "rank": 79,
+          "category": "Setting-Scene"
+        },
+        {
+          "name": "Ensemble Cast",
+          "rank": 60,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Primarily Animal Cast",
+          "rank": 50,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 20,
+          "category": "Cast-Main Cast"
+        }
+      ],
+      "relations": [
+        {
+          "id": 170998,
+          "relation": "PREQUEL",
+          "title_romaji": "Ramen Aka Neko",
+          "format": "TV",
+          "season": "SUMMER",
+          "season_year": 2024
+        }
+      ],
       "is_adult": false,
       "average_score": null,
-      "popularity": 1304,
+      "popularity": 1320,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -2087,9 +4657,37 @@
       "genres": [
         "Slice of Life"
       ],
+      "tags": [
+        {
+          "name": "Primarily Female Cast",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Food",
+          "rank": 79,
+          "category": "Theme-Arts"
+        },
+        {
+          "name": "Travel",
+          "rank": 79,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Flash",
+          "rank": 20,
+          "category": "Technical"
+        }
+      ],
+      "relations": [],
       "is_adult": false,
       "average_score": null,
-      "popularity": 1097,
+      "popularity": 1133,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -2114,9 +4712,204 @@
       "genres": [
         "Mahou Shoujo"
       ],
+      "tags": [
+        {
+          "name": "Kids",
+          "rank": 79,
+          "category": "Demographic"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Henshin",
+          "rank": 79,
+          "category": "Theme-Fantasy"
+        }
+      ],
+      "relations": [
+        {
+          "id": 603,
+          "relation": "ALTERNATIVE",
+          "title_romaji": "Futari wa Precure",
+          "format": "TV",
+          "season": "WINTER",
+          "season_year": 2004
+        },
+        {
+          "id": 1534,
+          "relation": "ALTERNATIVE",
+          "title_romaji": "Futari wa Precure: Splash☆Star",
+          "format": "TV",
+          "season": "WINTER",
+          "season_year": 2006
+        },
+        {
+          "id": 1932,
+          "relation": "ALTERNATIVE",
+          "title_romaji": "Yes! Precure 5",
+          "format": "TV",
+          "season": "WINTER",
+          "season_year": 2007
+        },
+        {
+          "id": 5684,
+          "relation": "ALTERNATIVE",
+          "title_romaji": "Fresh Precure!",
+          "format": "TV",
+          "season": "WINTER",
+          "season_year": 2009
+        },
+        {
+          "id": 7645,
+          "relation": "ALTERNATIVE",
+          "title_romaji": "Heartcatch Precure!",
+          "format": "TV",
+          "season": "WINTER",
+          "season_year": 2010
+        },
+        {
+          "id": 9893,
+          "relation": "ALTERNATIVE",
+          "title_romaji": "Suite Precure♪",
+          "format": "TV",
+          "season": "WINTER",
+          "season_year": 2011
+        },
+        {
+          "id": 12191,
+          "relation": "ALTERNATIVE",
+          "title_romaji": "Smile Precure!",
+          "format": "TV",
+          "season": "WINTER",
+          "season_year": 2012
+        },
+        {
+          "id": 16419,
+          "relation": "ALTERNATIVE",
+          "title_romaji": "Dokidoki! Precure",
+          "format": "TV",
+          "season": "WINTER",
+          "season_year": 2013
+        },
+        {
+          "id": 20577,
+          "relation": "ALTERNATIVE",
+          "title_romaji": "HappinessCharge Precure!",
+          "format": "TV",
+          "season": "WINTER",
+          "season_year": 2014
+        },
+        {
+          "id": 21001,
+          "relation": "ALTERNATIVE",
+          "title_romaji": "Go! Princess Precure",
+          "format": "TV",
+          "season": "WINTER",
+          "season_year": 2015
+        },
+        {
+          "id": 21506,
+          "relation": "ALTERNATIVE",
+          "title_romaji": "Mahoutsukai Precure!",
+          "format": "TV",
+          "season": "WINTER",
+          "season_year": 2016
+        },
+        {
+          "id": 98059,
+          "relation": "ALTERNATIVE",
+          "title_romaji": "Kirakira☆Precure a la Mode",
+          "format": "TV",
+          "season": "WINTER",
+          "season_year": 2017
+        },
+        {
+          "id": 100661,
+          "relation": "ALTERNATIVE",
+          "title_romaji": "HUGtto! Precure",
+          "format": "TV",
+          "season": "WINTER",
+          "season_year": 2018
+        },
+        {
+          "id": 105857,
+          "relation": "ALTERNATIVE",
+          "title_romaji": "Star☆Twinkle Precure",
+          "format": "TV",
+          "season": "WINTER",
+          "season_year": 2019
+        },
+        {
+          "id": 112748,
+          "relation": "ALTERNATIVE",
+          "title_romaji": "Healin' Good♥Precure",
+          "format": "TV",
+          "season": "WINTER",
+          "season_year": 2020
+        },
+        {
+          "id": 126905,
+          "relation": "ALTERNATIVE",
+          "title_romaji": "Tropical-Rouge! Precure",
+          "format": "TV",
+          "season": "WINTER",
+          "season_year": 2021
+        },
+        {
+          "id": 142080,
+          "relation": "ALTERNATIVE",
+          "title_romaji": "Delicious Party♡Precure",
+          "format": "TV",
+          "season": "WINTER",
+          "season_year": 2022
+        },
+        {
+          "id": 157883,
+          "relation": "ALTERNATIVE",
+          "title_romaji": "Hirogaru Sky! Precure",
+          "format": "TV",
+          "season": "WINTER",
+          "season_year": 2023
+        },
+        {
+          "id": 171030,
+          "relation": "ALTERNATIVE",
+          "title_romaji": "Wonderful Precure!",
+          "format": "TV",
+          "season": "WINTER",
+          "season_year": 2024
+        },
+        {
+          "id": 185073,
+          "relation": "ALTERNATIVE",
+          "title_romaji": "Kimi to Idol Precure♪",
+          "format": "TV",
+          "season": "WINTER",
+          "season_year": 2025
+        },
+        {
+          "id": 202957,
+          "relation": "ALTERNATIVE",
+          "title_romaji": "Meitantei Precure!",
+          "format": "TV",
+          "season": "WINTER",
+          "season_year": 2026
+        },
+        {
+          "id": 218257,
+          "relation": "SIDE_STORY",
+          "title_romaji": "Eiga Precure Saishinsaku (Provisional Title)",
+          "format": "MOVIE",
+          "season": null,
+          "season_year": null
+        }
+      ],
       "is_adult": false,
       "average_score": null,
-      "popularity": 1081,
+      "popularity": 1096,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -2145,9 +4938,52 @@
         "Psychological",
         "Supernatural"
       ],
+      "tags": [
+        {
+          "name": "Body Horror",
+          "rank": 70,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Cultivation",
+          "rank": 50,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Male Protagonist",
+          "rank": 20,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Full CGI",
+          "rank": 20,
+          "category": "Technical"
+        },
+        {
+          "name": "Gore",
+          "rank": 20,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Dystopian",
+          "rank": 20,
+          "category": "Setting-Time"
+        },
+        {
+          "name": "Heterosexual",
+          "rank": 20,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Human Experimentation",
+          "rank": 20,
+          "category": "Theme-Other"
+        }
+      ],
+      "relations": [],
       "is_adult": false,
       "average_score": null,
-      "popularity": 845,
+      "popularity": 931,
       "status": "RELEASING",
       "start_date": {
         "year": 2026,
@@ -2174,14 +5010,44 @@
         "Romance",
         "Slice of Life"
       ],
+      "tags": [
+        {
+          "name": "Boys' Love",
+          "rank": 60,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Flash",
+          "rank": 20,
+          "category": "Technical"
+        }
+      ],
+      "relations": [
+        {
+          "id": 199446,
+          "relation": "OTHER",
+          "title_romaji": "Saioshi no Gikei wo Mederu Tame, Nagaikishimasu!",
+          "format": "ONA",
+          "season": "WINTER",
+          "season_year": 2026
+        },
+        {
+          "id": 213666,
+          "relation": "OTHER",
+          "title_romaji": "Perfect Addiction",
+          "format": "ONA",
+          "season": "SUMMER",
+          "season_year": 2026
+        }
+      ],
       "is_adult": false,
       "average_score": null,
-      "popularity": 725,
+      "popularity": 781,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
         "month": 1,
-        "day": null
+        "day": 8
       },
       "studios": [
         "Imageworks Studio",
@@ -2202,9 +5068,41 @@
       "genres": [
         "Comedy"
       ],
+      "tags": [
+        {
+          "name": "Male Protagonist",
+          "rank": 20,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Primarily Male Cast",
+          "rank": 20,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Primarily Adult Cast",
+          "rank": 20,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Work",
+          "rank": 20,
+          "category": "Setting-Scene"
+        }
+      ],
+      "relations": [
+        {
+          "id": 185584,
+          "relation": "PREQUEL",
+          "title_romaji": "Everyday Host",
+          "format": "TV_SHORT",
+          "season": "SPRING",
+          "season_year": 2025
+        }
+      ],
       "is_adult": false,
       "average_score": null,
-      "popularity": 587,
+      "popularity": 598,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -2229,9 +5127,20 @@
       "genres": [
         "Mecha"
       ],
+      "tags": [],
+      "relations": [
+        {
+          "id": 212652,
+          "relation": "PREQUEL",
+          "title_romaji": "Kidou Keisatsu Patlabor EZY File 2",
+          "format": "OVA",
+          "season": "SUMMER",
+          "season_year": 2026
+        }
+      ],
       "is_adult": false,
       "average_score": null,
-      "popularity": 533,
+      "popularity": 544,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -2257,9 +5166,31 @@
         "Drama",
         "Slice of Life"
       ],
+      "tags": [
+        {
+          "name": "Food",
+          "rank": 73,
+          "category": "Theme-Arts"
+        },
+        {
+          "name": "Seinen",
+          "rank": 20,
+          "category": "Demographic"
+        }
+      ],
+      "relations": [
+        {
+          "id": 1093,
+          "relation": "ALTERNATIVE",
+          "title_romaji": "Oishinbo",
+          "format": "TV",
+          "season": "FALL",
+          "season_year": 1988
+        }
+      ],
       "is_adult": false,
       "average_score": null,
-      "popularity": 521,
+      "popularity": 544,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -2274,33 +5205,6 @@
       "country": "JP"
     },
     {
-      "id": 213814,
-      "title_romaji": "Aikatsu Stars!: Hoshiboshi no Progress",
-      "title_english": null,
-      "season": "WINTER",
-      "season_year": 2027,
-      "format": "MOVIE",
-      "episodes": 1,
-      "duration_min": null,
-      "genres": [
-        "Music"
-      ],
-      "is_adult": false,
-      "average_score": null,
-      "popularity": 445,
-      "status": "NOT_YET_RELEASED",
-      "start_date": {
-        "year": 2027,
-        "month": 1,
-        "day": 22
-      },
-      "studios": [
-        "Bandai Namco Pictures"
-      ],
-      "source": "VIDEO_GAME",
-      "country": "JP"
-    },
-    {
       "id": 220346,
       "title_romaji": "Otaku Tomodachi to no Sex wa Saikou ni Kimochi Ii THE ANIMATION",
       "title_english": null,
@@ -2312,9 +5216,20 @@
       "genres": [
         "Hentai"
       ],
+      "tags": [],
+      "relations": [
+        {
+          "id": 216171,
+          "relation": "OTHER",
+          "title_romaji": "Majime na Kimi ni Hamaru Karada THE ANIMATION",
+          "format": "OVA",
+          "season": "FALL",
+          "season_year": 2026
+        }
+      ],
       "is_adult": true,
       "average_score": null,
-      "popularity": 417,
+      "popularity": 457,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -2325,6 +5240,60 @@
         "T-REX"
       ],
       "source": "OTHER",
+      "country": "JP"
+    },
+    {
+      "id": 213814,
+      "title_romaji": "Aikatsu Stars!: Hoshiboshi no Progress",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "MOVIE",
+      "episodes": 1,
+      "duration_min": null,
+      "genres": [
+        "Music"
+      ],
+      "tags": [
+        {
+          "name": "Primarily Female Cast",
+          "rank": 20,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Female Protagonist",
+          "rank": 20,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Idol",
+          "rank": 20,
+          "category": "Cast-Traits"
+        }
+      ],
+      "relations": [
+        {
+          "id": 98542,
+          "relation": "PREQUEL",
+          "title_romaji": "Aikatsu Stars! Hoshi no Tsubasa",
+          "format": "TV",
+          "season": "SPRING",
+          "season_year": 2017
+        }
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 448,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 22
+      },
+      "studios": [
+        "Bandai Namco Pictures"
+      ],
+      "source": "VIDEO_GAME",
       "country": "JP"
     },
     {
@@ -2339,9 +5308,20 @@
       "genres": [
         "Comedy"
       ],
+      "tags": [],
+      "relations": [
+        {
+          "id": 188034,
+          "relation": "PARENT",
+          "title_romaji": "Girls und Panzer: Motto Love Love Sakusen desu!",
+          "format": "TV",
+          "season": "FALL",
+          "season_year": 2026
+        }
+      ],
       "is_adult": false,
       "average_score": null,
-      "popularity": 404,
+      "popularity": 417,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -2350,6 +5330,64 @@
       },
       "studios": [
         "Actas"
+      ],
+      "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 220422,
+      "title_romaji": "Mob-gao Reijou: Otomege Sekai no Akuyaku Reijou ni Tensei Shita noni Doushite Kou Natta",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Romance"
+      ],
+      "tags": [
+        {
+          "name": "Josei",
+          "rank": 79,
+          "category": "Demographic"
+        },
+        {
+          "name": "Heterosexual",
+          "rank": 79,
+          "category": "Theme-Romance"
+        },
+        {
+          "name": "Isekai",
+          "rank": 60,
+          "category": "Theme-Fantasy"
+        },
+        {
+          "name": "Villainess",
+          "rank": 60,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Flash",
+          "rank": 20,
+          "category": "Technical"
+        }
+      ],
+      "relations": [],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 388,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 7
+      },
+      "studios": [
+        "Imagica Infos",
+        "Imageworks Studio"
       ],
       "source": "MANGA",
       "country": "JP"
@@ -2367,9 +5405,20 @@
         "Action",
         "Fantasy"
       ],
+      "tags": [],
+      "relations": [
+        {
+          "id": 185723,
+          "relation": "PREQUEL",
+          "title_romaji": "Zhen Hun Jie 4",
+          "format": "ONA",
+          "season": "FALL",
+          "season_year": 2024
+        }
+      ],
       "is_adult": false,
       "average_score": null,
-      "popularity": 347,
+      "popularity": 376,
       "status": "RELEASING",
       "start_date": {
         "year": 2026,
@@ -2383,31 +5432,30 @@
       "country": "CN"
     },
     {
-      "id": 220422,
-      "title_romaji": "Mob-gao Reijou: Otomege Sekai no Akuyaku Reijou ni Tensei Shita noni Doushite Kou Natta",
+      "id": 219080,
+      "title_romaji": "Inaka no Hitozuma-tachi The Animation",
       "title_english": null,
       "season": "WINTER",
       "season_year": 2027,
-      "format": "TV",
+      "format": "OVA",
       "episodes": null,
-      "duration_min": null,
+      "duration_min": 20,
       "genres": [
-        "Comedy",
-        "Fantasy",
-        "Romance"
+        "Hentai"
       ],
-      "is_adult": false,
+      "tags": [],
+      "relations": [],
+      "is_adult": true,
       "average_score": null,
-      "popularity": 342,
+      "popularity": 354,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
         "month": 1,
-        "day": 7
+        "day": 29
       },
       "studios": [
-        "Imagica Infos",
-        "Imageworks Studio"
+        "Shion"
       ],
       "source": "MANGA",
       "country": "JP"
@@ -2422,9 +5470,42 @@
       "episodes": null,
       "duration_min": null,
       "genres": [],
+      "tags": [
+        {
+          "name": "Card Battle",
+          "rank": 79,
+          "category": "Theme-Game-Card & Board Game"
+        }
+      ],
+      "relations": [
+        {
+          "id": 121962,
+          "relation": "OTHER",
+          "title_romaji": "Cardfight!! Vanguard: overDress",
+          "format": "TV",
+          "season": "SPRING",
+          "season_year": 2021
+        },
+        {
+          "id": 101594,
+          "relation": "OTHER",
+          "title_romaji": "Cardfight!! Vanguard (2018)",
+          "format": "TV",
+          "season": "SPRING",
+          "season_year": 2018
+        },
+        {
+          "id": 9539,
+          "relation": "OTHER",
+          "title_romaji": "Cardfight!! Vanguard",
+          "format": "TV",
+          "season": "WINTER",
+          "season_year": 2011
+        }
+      ],
       "is_adult": false,
       "average_score": null,
-      "popularity": 339,
+      "popularity": 350,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -2440,33 +5521,6 @@
       "country": "JP"
     },
     {
-      "id": 219080,
-      "title_romaji": "Inaka no Hitozuma-tachi The Animation",
-      "title_english": null,
-      "season": "WINTER",
-      "season_year": 2027,
-      "format": "OVA",
-      "episodes": null,
-      "duration_min": 20,
-      "genres": [
-        "Hentai"
-      ],
-      "is_adult": true,
-      "average_score": null,
-      "popularity": 333,
-      "status": "NOT_YET_RELEASED",
-      "start_date": {
-        "year": 2027,
-        "month": 1,
-        "day": 29
-      },
-      "studios": [
-        "Shion"
-      ],
-      "source": "MANGA",
-      "country": "JP"
-    },
-    {
       "id": 218798,
       "title_romaji": "Kenja Time no Sukkiri Hitozuma Bouken-ki!",
       "title_english": null,
@@ -2479,9 +5533,11 @@
         "Fantasy",
         "Hentai"
       ],
+      "tags": [],
+      "relations": [],
       "is_adult": true,
       "average_score": null,
-      "popularity": 312,
+      "popularity": 334,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -2506,9 +5562,20 @@
       "genres": [
         "Comedy"
       ],
+      "tags": [],
+      "relations": [
+        {
+          "id": 21741,
+          "relation": "PARENT",
+          "title_romaji": "Touken Ranbu: Hanamaru",
+          "format": "TV",
+          "season": "FALL",
+          "season_year": 2016
+        }
+      ],
       "is_adult": false,
       "average_score": null,
-      "popularity": 306,
+      "popularity": 315,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -2519,33 +5586,6 @@
         "Fanworks"
       ],
       "source": "VIDEO_GAME",
-      "country": "JP"
-    },
-    {
-      "id": 215695,
-      "title_romaji": "Komadori Mofmof Parade",
-      "title_english": null,
-      "season": "WINTER",
-      "season_year": 2027,
-      "format": "TV",
-      "episodes": null,
-      "duration_min": null,
-      "genres": [
-        "Comedy"
-      ],
-      "is_adult": false,
-      "average_score": null,
-      "popularity": 263,
-      "status": "NOT_YET_RELEASED",
-      "start_date": {
-        "year": 2027,
-        "month": 1,
-        "day": 10
-      },
-      "studios": [
-        "dwarf"
-      ],
-      "source": "OTHER",
       "country": "JP"
     },
     {
@@ -2560,9 +5600,11 @@
       "genres": [
         "Hentai"
       ],
+      "tags": [],
+      "relations": [],
       "is_adult": true,
       "average_score": null,
-      "popularity": 254,
+      "popularity": 277,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -2573,6 +5615,60 @@
         "NewGeneration"
       ],
       "source": "MANGA",
+      "country": "JP"
+    },
+    {
+      "id": 215695,
+      "title_romaji": "Komadori Mofmof Parade",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Comedy"
+      ],
+      "tags": [
+        {
+          "name": "Stop Motion",
+          "rank": 79,
+          "category": "Technical"
+        },
+        {
+          "name": "Aliens",
+          "rank": 60,
+          "category": "Cast-Traits"
+        },
+        {
+          "name": "Chibi",
+          "rank": 60,
+          "category": "Theme-Other"
+        }
+      ],
+      "relations": [
+        {
+          "id": 87495,
+          "relation": "PARENT",
+          "title_romaji": "IDOLiSH7",
+          "format": "TV",
+          "season": "WINTER",
+          "season_year": 2018
+        }
+      ],
+      "is_adult": false,
+      "average_score": null,
+      "popularity": 270,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 1,
+        "day": 10
+      },
+      "studios": [
+        "dwarf"
+      ],
+      "source": "OTHER",
       "country": "JP"
     },
     {
@@ -2587,9 +5683,31 @@
       "genres": [
         "Sports"
       ],
+      "tags": [
+        {
+          "name": "Primarily Female Cast",
+          "rank": 79,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Dancing",
+          "rank": 79,
+          "category": "Theme-Arts-Music"
+        }
+      ],
+      "relations": [
+        {
+          "id": 163363,
+          "relation": "PREQUEL",
+          "title_romaji": "Pole Princess!! Movie",
+          "format": "MOVIE",
+          "season": "FALL",
+          "season_year": 2023
+        }
+      ],
       "is_adult": false,
       "average_score": null,
-      "popularity": 210,
+      "popularity": 221,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -2614,9 +5732,11 @@
       "genres": [
         "Hentai"
       ],
+      "tags": [],
+      "relations": [],
       "is_adult": true,
       "average_score": null,
-      "popularity": 197,
+      "popularity": 220,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -2642,9 +5762,31 @@
         "Fantasy",
         "Sci-Fi"
       ],
+      "tags": [
+        {
+          "name": "Male Protagonist",
+          "rank": 20,
+          "category": "Cast-Main Cast"
+        },
+        {
+          "name": "Full CGI",
+          "rank": 20,
+          "category": "Technical"
+        }
+      ],
+      "relations": [
+        {
+          "id": 141857,
+          "relation": "PREQUEL",
+          "title_romaji": "Diyi Xulie",
+          "format": "ONA",
+          "season": "SUMMER",
+          "season_year": 2023
+        }
+      ],
       "is_adult": false,
       "average_score": null,
-      "popularity": 192,
+      "popularity": 204,
       "status": "RELEASING",
       "start_date": {
         "year": 2026,
@@ -2669,9 +5811,17 @@
         "Adventure",
         "Fantasy"
       ],
+      "tags": [
+        {
+          "name": "Full CGI",
+          "rank": 20,
+          "category": "Technical"
+        }
+      ],
+      "relations": [],
       "is_adult": false,
       "average_score": null,
-      "popularity": 156,
+      "popularity": 182,
       "status": "RELEASING",
       "start_date": {
         "year": 2026,
@@ -2697,9 +5847,11 @@
         "Action",
         "Fantasy"
       ],
+      "tags": [],
+      "relations": [],
       "is_adult": false,
       "average_score": null,
-      "popularity": 146,
+      "popularity": 169,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2026,
@@ -2724,9 +5876,11 @@
       "genres": [
         "Hentai"
       ],
+      "tags": [],
+      "relations": [],
       "is_adult": true,
       "average_score": null,
-      "popularity": 136,
+      "popularity": 152,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -2751,9 +5905,17 @@
       "genres": [
         "Slice of Life"
       ],
+      "tags": [
+        {
+          "name": "Flash",
+          "rank": 20,
+          "category": "Technical"
+        }
+      ],
+      "relations": [],
       "is_adult": false,
       "average_score": null,
-      "popularity": 135,
+      "popularity": 142,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -2769,8 +5931,8 @@
       "country": "JP"
     },
     {
-      "id": 220267,
-      "title_romaji": "Nariiki Shimai",
+      "id": 220974,
+      "title_romaji": "Suieibu Kanojo wa Kashidashi-chuu.",
       "title_english": null,
       "season": "WINTER",
       "season_year": 2027,
@@ -2780,19 +5942,19 @@
       "genres": [
         "Hentai"
       ],
+      "tags": [],
+      "relations": [],
       "is_adult": true,
       "average_score": null,
-      "popularity": 129,
+      "popularity": 142,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
-        "month": 2,
+        "month": 3,
         "day": 26
       },
-      "studios": [
-        "Nur"
-      ],
-      "source": "ORIGINAL",
+      "studios": [],
+      "source": "OTHER",
       "country": "JP"
     },
     {
@@ -2810,9 +5972,26 @@
         "Sci-Fi",
         "Thriller"
       ],
+      "tags": [
+        {
+          "name": "Full CGI",
+          "rank": 20,
+          "category": "Technical"
+        }
+      ],
+      "relations": [
+        {
+          "id": 114123,
+          "relation": "ALTERNATIVE",
+          "title_romaji": "San Ti",
+          "format": "ONA",
+          "season": "WINTER",
+          "season_year": 2023
+        }
+      ],
       "is_adult": false,
       "average_score": null,
-      "popularity": 123,
+      "popularity": 140,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2026,
@@ -2826,6 +6005,35 @@
       "country": "CN"
     },
     {
+      "id": 220267,
+      "title_romaji": "Nariiki Shimai",
+      "title_english": null,
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "OVA",
+      "episodes": null,
+      "duration_min": null,
+      "genres": [
+        "Hentai"
+      ],
+      "tags": [],
+      "relations": [],
+      "is_adult": true,
+      "average_score": null,
+      "popularity": 139,
+      "status": "NOT_YET_RELEASED",
+      "start_date": {
+        "year": 2027,
+        "month": 2,
+        "day": 26
+      },
+      "studios": [
+        "Nur"
+      ],
+      "source": "ORIGINAL",
+      "country": "JP"
+    },
+    {
       "id": 220969,
       "title_romaji": "Hitozuma to Netorare Ryokou Ge: Hitozuma ga Ochiyuku Yoru",
       "title_english": null,
@@ -2837,39 +6045,25 @@
       "genres": [
         "Hentai"
       ],
+      "tags": [],
+      "relations": [
+        {
+          "id": 217941,
+          "relation": "PREQUEL",
+          "title_romaji": "Hitozuma to Netorare Ryokou Jou: Hajimete no Netorare",
+          "format": "OVA",
+          "season": "FALL",
+          "season_year": 2026
+        }
+      ],
       "is_adult": true,
       "average_score": null,
-      "popularity": 108,
+      "popularity": 137,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
         "month": 3,
         "day": 12
-      },
-      "studios": [],
-      "source": "OTHER",
-      "country": "JP"
-    },
-    {
-      "id": 220974,
-      "title_romaji": "Suieibu Kanojo wa Kashidashi-chuu.",
-      "title_english": null,
-      "season": "WINTER",
-      "season_year": 2027,
-      "format": "OVA",
-      "episodes": null,
-      "duration_min": null,
-      "genres": [
-        "Hentai"
-      ],
-      "is_adult": true,
-      "average_score": null,
-      "popularity": 107,
-      "status": "NOT_YET_RELEASED",
-      "start_date": {
-        "year": 2027,
-        "month": 3,
-        "day": 26
       },
       "studios": [],
       "source": "OTHER",
@@ -2885,9 +6079,20 @@
       "episodes": null,
       "duration_min": 3,
       "genres": [],
+      "tags": [],
+      "relations": [
+        {
+          "id": 213359,
+          "relation": "PREQUEL",
+          "title_romaji": "Yami Shibai 17",
+          "format": "TV_SHORT",
+          "season": "SUMMER",
+          "season_year": 2026
+        }
+      ],
       "is_adult": false,
       "average_score": null,
-      "popularity": 106,
+      "popularity": 114,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -2913,9 +6118,22 @@
         "Comedy",
         "Sci-Fi"
       ],
+      "tags": [
+        {
+          "name": "Chibi",
+          "rank": 20,
+          "category": "Theme-Other"
+        },
+        {
+          "name": "Animals",
+          "rank": 20,
+          "category": "Theme-Other"
+        }
+      ],
+      "relations": [],
       "is_adult": false,
       "average_score": null,
-      "popularity": 101,
+      "popularity": 103,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -2940,9 +6158,11 @@
       "genres": [
         "Action"
       ],
+      "tags": [],
+      "relations": [],
       "is_adult": false,
       "average_score": null,
-      "popularity": 78,
+      "popularity": 86,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -2967,6 +6187,8 @@
         "Fantasy",
         "Slice of Life"
       ],
+      "tags": [],
+      "relations": [],
       "is_adult": false,
       "average_score": null,
       "popularity": 43,
@@ -2995,9 +6217,20 @@
         "Comedy",
         "Slice of Life"
       ],
+      "tags": [],
+      "relations": [
+        {
+          "id": 203146,
+          "relation": "PREQUEL",
+          "title_romaji": "Atashinchi NEXT 2",
+          "format": "ONA",
+          "season": "FALL",
+          "season_year": 2025
+        }
+      ],
       "is_adult": false,
       "average_score": null,
-      "popularity": 33,
+      "popularity": 35,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,
@@ -3020,9 +6253,20 @@
       "genres": [
         "Comedy"
       ],
+      "tags": [],
+      "relations": [
+        {
+          "id": 205116,
+          "relation": "PREQUEL",
+          "title_romaji": "Aware! Meisaku-kun (2026)",
+          "format": "TV_SHORT",
+          "season": "SUMMER",
+          "season_year": 2026
+        }
+      ],
       "is_adult": false,
       "average_score": null,
-      "popularity": 29,
+      "popularity": 30,
       "status": "NOT_YET_RELEASED",
       "start_date": {
         "year": 2027,

@@ -1,11 +1,11 @@
 {
   "metodo": "Holt amortecido ETS(A,Ad,N) misturado ao sazonal ingenuo",
-  "pontos": 8,
-  "previsao": 117.1,
-  "intervalo80": [90.9, 143.2],
-  "intervalo95": [77.1, 157.1],
-  "alpha": 0.95,
-  "beta": 0.15,
+  "pontos": 37,
+  "previsao": 128.7,
+  "intervalo80": [105.8, 151.5],
+  "intervalo95": [93.6, 163.7],
+  "alpha": 0.55,
+  "beta": 0.00,
   "phi": 0.80,
-  "rmse": 20.43
+  "rmse": 17.87
 }
