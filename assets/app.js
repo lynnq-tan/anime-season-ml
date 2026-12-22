@@ -1,5 +1,5 @@
 import { h, render } from 'https://esm.sh/preact@10.24.3';
-import { useEffect, useState } from 'https://esm.sh/preact@10.24.3/hooks';
+import { useEffect, useMemo, useState } from 'https://esm.sh/preact@10.24.3/hooks';
 import htm from 'https://esm.sh/htm@3.1.1';
 const html = htm.bind(h);
 
@@ -124,10 +124,9 @@ function agrupar(items, chave) {
   })).sort((a, b) => b.total - a.total);
 }
 
-function PaginaInicio({ historico, corpus, relacoes }) {
-  const snap = historico[historico.length - 1];
-  const notaCorpus = media(corpus.map(i => i.average_score).filter(x => x != null));
-  const recall = relacoes?.metricas?.validacao?.recall_top_k;
+function PaginaInicio({ resumo }) {
+  const snap = resumo.atual;
+  const recall = resumo.metricas?.validacao?.recall_top_k;
   const atalhos = [
     ['Catálogo', 'catalogo.html', 'Busque e filtre os 12 mil animes do corpus.'],
     ['Temporadas', 'temporadas.html', '88 temporadas, de 2005 até a próxima.'],
@@ -142,26 +141,21 @@ function PaginaInicio({ historico, corpus, relacoes }) {
     <${CabecalhoPagina} titulo="Início"
       descricao="Panorama do corpus completo e da temporada mais recente. Escolha uma área abaixo ou use a navegação no topo." />
     <${Kpis} itens=${[
-      ['Animes no corpus', corpus.length],
-      ['Temporadas', historico.length],
-      ['Estúdios', contar(corpus, i => i.studios).length],
-      ['Nota média do corpus', fmt(notaCorpus)],
+      ['Animes no corpus', resumo.total],
+      ['Temporadas', resumo.temporadas],
+      ['Estúdios', resumo.inicio.estudios],
+      ['Nota média do corpus', fmt(resumo.inicio.nota_media)],
       [rotuloTemporada(snap), snap.count + ' animes'],
       ['Recall@10 das relações', recall == null ? '-' : fmt(recall, 3)]
     ]} />
     <main class="grade grade-3">
-      <${Grafico} titulo="Gêneros mais frequentes no corpus" unidade="animes"
-        dados=${contar(corpus, i => i.genres)} />
-      <${Grafico} titulo="Temas mais frequentes no corpus" unidade="animes"
-        dados=${contar(corpus, i => (i.tags || []).map(nomeTag))} />
+      <${Grafico} titulo="Gêneros mais frequentes no corpus" unidade="animes" dados=${resumo.inicio.generos} />
+      <${Grafico} titulo="Temas mais frequentes no corpus" unidade="animes" dados=${resumo.inicio.temas} />
       <${Grafico} titulo="Lançamentos nas últimas 12 temporadas" unidade="animes"
-        dados=${historico.slice(-12).map(s => [rotuloTemporada(s), s.count])} limite=${12} />
-      <${Grafico} titulo="Formatos no corpus" unidade="animes"
-        dados=${contar(corpus, i => i.format)} />
-      <${Grafico} titulo="Fontes no corpus" unidade="animes"
-        dados=${contar(corpus, i => i.source)} />
-      <${Grafico} titulo=${'Gêneros de ' + rotuloTemporada(snap)} unidade="animes"
-        dados=${contar(snap.items, i => i.genres)} />
+        dados=${resumo.historico.slice(-12).map(t => [rotuloTemporada(t), t.count])} limite=${12} />
+      <${Grafico} titulo="Formatos no corpus" unidade="animes" dados=${resumo.inicio.formatos} />
+      <${Grafico} titulo="Fontes no corpus" unidade="animes" dados=${resumo.inicio.fontes} />
+      <${Grafico} titulo=${'Gêneros de ' + rotuloTemporada(snap)} unidade="animes" dados=${resumo.inicio.generos_atual} />
     </main>
     <section class="painel">
       <h2>Áreas do sistema</h2>
@@ -177,28 +171,34 @@ function PaginaInicio({ historico, corpus, relacoes }) {
   </div>`;
 }
 
-function PaginaCatalogo({ corpus }) {
+function PaginaCatalogo({ corpus, listas }) {
   const [busca, setBusca] = useState('');
   const [genero, setGenero] = useState('');
   const [formato, setFormato] = useState('');
   const [decada, setDecada] = useState('');
   const [notaMin, setNotaMin] = useState('');
   const [ordem, setOrdem] = useState('popularidade');
-  const generos = contar(corpus, i => i.genres).map(g => g[0]);
-  const formatos = contar(corpus, i => i.format).map(g => g[0]);
-  const decadas = [...new Set(corpus.map(i => i.season_year && Math.floor(i.season_year / 10) * 10).filter(Boolean))].sort();
-  const termo = busca.trim().toLowerCase();
-  const filtrados = corpus.filter(i =>
-    (!termo || (i.title_romaji || '').toLowerCase().includes(termo))
+  const [termo, setTermo] = useState('');
+  useEffect(() => {
+    const timer = setTimeout(() => setTermo(busca.trim().toLowerCase()), 150);
+    return () => clearTimeout(timer);
+  }, [busca]);
+  const generos = listas?.generos || [];
+  const formatos = listas?.formatos || [];
+  const decadas = listas?.decadas || [];
+  const ordenados = useMemo(() => corpus.filter(i =>
+    (!termo || i._busca.includes(termo))
     && (!genero || (i.genres || []).includes(genero))
     && (!formato || i.format === formato)
     && (!decada || (i.season_year >= Number(decada) && i.season_year < Number(decada) + 10))
-    && (!notaMin || (i.average_score || 0) >= Number(notaMin)));
-  const ordenados = [...filtrados].sort((a, b) =>
-    ordem === 'nota' ? (b.average_score || 0) - (a.average_score || 0)
-    : ordem === 'recente' ? (b.season_year || 0) - (a.season_year || 0) || (b.popularity || 0) - (a.popularity || 0)
-    : ordem === 'antigo' ? (a.season_year || 9999) - (b.season_year || 9999)
-    : (b.popularity || 0) - (a.popularity || 0));
+    && (!notaMin || (i.average_score || 0) >= Number(notaMin)))
+    .sort((a, b) =>
+      ordem === 'nota' ? (b.average_score || 0) - (a.average_score || 0)
+      : ordem === 'recente' ? (b.season_year || 0) - (a.season_year || 0) || (b.popularity || 0) - (a.popularity || 0)
+      : ordem === 'antigo' ? (a.season_year || 9999) - (b.season_year || 9999)
+      : (b.popularity || 0) - (a.popularity || 0)),
+  [corpus, termo, genero, formato, decada, notaMin, ordem]);
+  const filtrados = ordenados;
   const linhas = ordenados.slice(0, 100).map(i => [
     i.title_romaji, i.season_year || '-', (i.studios || []).join(', '), (i.genres || []).join(', '),
     i.format || '-', i.episodes ?? '-', i.duration_min ? i.duration_min + ' min' : '-',
@@ -253,24 +253,22 @@ function PaginaCatalogo({ corpus }) {
   </div>`;
 }
 
-function PaginaEstudios({ corpus, atual, rotuloAtual }) {
+function PaginaEstudios({ resumo, rotuloAtual }) {
   const [escopo, setEscopo] = useState('corpus');
-  const items = escopo === 'corpus' ? corpus : atual;
-  const linhas = agrupar(items, i => i.studios).slice(0, 40)
-    .map(g => [g.nome, g.total, fmt(g.nota), Math.round(g.popularidade), fmt(g.episodios), fmt(g.duracao) + ' min', g.adultos]);
+  const dados = resumo.estudios[escopo];
+  const linhas = dados.linhas.map(g => [g.nome, g.total, fmt(g.nota), Math.round(g.popularidade), fmt(g.episodios), fmt(g.duracao) + ' min', g.adultos]);
   return html`<div class="pilha">
     <${CabecalhoPagina} titulo="Estúdios"
       descricao="Volume, nota e tamanho médio por estúdio. Alterne entre o corpus completo e a temporada mais recente." />
     <${Escopo} valor=${escopo} aoMudar=${setEscopo} rotuloAtual=${rotuloAtual} />
     <${Kpis} itens=${[
-      ['Estúdios', contar(items, i => i.studios).length],
-      ['Animes no recorte', items.length],
-      ['Maior catálogo', agrupar(items, i => i.studios)[0]?.nome || '-'],
-      ['Nota média do recorte', fmt(media(items.map(i => i.average_score).filter(x => x != null)))]
+      ['Estúdios', dados.total_grupos],
+      ['Animes no recorte', dados.total_animes],
+      ['Maior catálogo', dados.maior],
+      ['Nota média do recorte', fmt(dados.nota_media)]
     ]} />
     <div class="grade grade-larga">
-      <${Grafico} titulo="Estúdios com mais animes" unidade="animes"
-        dados=${contar(items, i => i.studios)} limite=${20} />
+      <${Grafico} titulo="Estúdios com mais animes" unidade="animes" dados=${dados.contagem} limite=${20} />
       <${Tabela} titulo="Estúdios em detalhe (40 maiores)"
         colunas=${['Estúdio', 'Animes', 'Nota média', 'Popularidade média', 'Episódios médios', 'Duração média', 'Adultos']}
         linhas=${linhas} />
@@ -278,28 +276,24 @@ function PaginaEstudios({ corpus, atual, rotuloAtual }) {
   </div>`;
 }
 
-function PaginaGeneros({ corpus, atual, rotuloAtual }) {
+function PaginaGeneros({ resumo, rotuloAtual }) {
   const [escopo, setEscopo] = useState('corpus');
-  const items = escopo === 'corpus' ? corpus : atual;
-  const linhas = agrupar(items, i => i.genres)
-    .map(g => [g.nome, g.total, fmt(g.nota), Math.round(g.popularidade), fmt(g.episodios), g.adultos]);
+  const dados = resumo.generos[escopo];
+  const linhas = dados.linhas.map(g => [g.nome, g.total, fmt(g.nota), Math.round(g.popularidade), fmt(g.episodios), g.adultos]);
   return html`<div class="pilha">
     <${CabecalhoPagina} titulo="Gêneros e temas"
       descricao="Gêneros são as categorias amplas da AniList. Temas são as tags sem spoiler, mais específicas." />
     <${Escopo} valor=${escopo} aoMudar=${setEscopo} rotuloAtual=${rotuloAtual} />
     <${Kpis} itens=${[
-      ['Gêneros', contar(items, i => i.genres).length],
-      ['Temas', contar(items, i => (i.tags || []).map(nomeTag)).length],
-      ['Animes no recorte', items.length],
-      ['Gênero líder', contar(items, i => i.genres)[0]?.[0] || '-']
+      ['Gêneros', dados.total_grupos],
+      ['Temas', dados.total_temas],
+      ['Animes no recorte', dados.total_animes],
+      ['Gênero líder', dados.maior]
     ]} />
     <div class="grade grade-3">
-      <${Grafico} titulo="Gêneros mais frequentes" unidade="animes"
-        dados=${contar(items, i => i.genres)} limite=${20} />
-      <${Grafico} titulo="Temas mais frequentes" unidade="animes"
-        dados=${contar(items, i => (i.tags || []).map(nomeTag))} limite=${20} />
-      <${Grafico} titulo="Fontes de adaptação" unidade="animes"
-        dados=${contar(items, i => i.source)} />
+      <${Grafico} titulo="Gêneros mais frequentes" unidade="animes" dados=${dados.contagem} limite=${20} />
+      <${Grafico} titulo="Temas mais frequentes" unidade="animes" dados=${dados.temas} limite=${20} />
+      <${Grafico} titulo="Fontes de adaptação" unidade="animes" dados=${dados.fontes} />
     </div>
     <${Tabela} titulo="Gêneros em detalhe"
       colunas=${['Gênero', 'Animes', 'Nota média', 'Popularidade média', 'Episódios médios', 'Adultos']}
@@ -307,13 +301,11 @@ function PaginaGeneros({ corpus, atual, rotuloAtual }) {
   </div>`;
 }
 
-function PaginaTemporadas({ historico }) {
-  const linhas = [...historico].reverse().map(s => [
-    rotuloTemporada(s), s.count, contar(s.items, i => i.studios).length,
-    fmt(media(s.items.map(i => i.average_score).filter(x => x != null))),
-    s.items.filter(i => i.is_adult).length,
-    contar(s.items, i => i.genres)[0]?.[0] || '-',
-    contar(s.items, i => i.studios)[0]?.[0] || '-'
+function PaginaTemporadas({ resumo }) {
+  const historico = resumo.historico;
+  const linhas = [...historico].reverse().map(t => [
+    rotuloTemporada(t), t.count, t.estudios, fmt(t.nota_media), t.adultos,
+    t.genero_lider, t.estudio_lider
   ]);
   const maior = [...historico].sort((a, b) => b.count - a.count)[0];
   return html`<div class="pilha">
@@ -322,15 +314,14 @@ function PaginaTemporadas({ historico }) {
     <${Kpis} itens=${[
       ['Temporadas coletadas', historico.length],
       ['Período', rotuloTemporada(historico[0]) + ' a ' + rotuloTemporada(historico[historico.length - 1])],
-      ['Média por temporada', fmt(media(historico.map(s => s.count)), 0) + ' animes'],
+      ['Média por temporada', fmt(media(historico.map(t => t.count)), 0) + ' animes'],
       ['Temporada maior', rotuloTemporada(maior) + ' (' + maior.count + ')']
     ]} />
     <div class="grade grade-larga">
       <${Grafico} titulo="Lançamentos por temporada (últimas 24)" unidade="animes"
-        dados=${historico.slice(-24).map(s => [rotuloTemporada(s), s.count])} limite=${24} />
+        dados=${historico.slice(-24).map(t => [rotuloTemporada(t), t.count])} limite=${24} />
       <${Grafico} titulo="Nota média por temporada (últimas 24)" unidade="pontos de 0 a 100"
-        dados=${historico.slice(-24).map(s => [rotuloTemporada(s),
-          Math.round(media(s.items.map(i => i.average_score).filter(x => x != null)))])} limite=${24} />
+        dados=${historico.slice(-24).map(t => [rotuloTemporada(t), Math.round(t.nota_media)])} limite=${24} />
     </div>
     <${Tabela} titulo="Todas as temporadas"
       colunas=${['Temporada', 'Animes', 'Estúdios', 'Nota média', 'Adultos', 'Gênero líder', 'Estúdio líder']}
@@ -338,78 +329,164 @@ function PaginaTemporadas({ historico }) {
   </div>`;
 }
 
-function PaginaTendencias({ historico, corpus, previsao }) {
-  const anos = [...new Set(corpus.map(i => i.season_year).filter(Boolean))].sort();
-  const porAno = anos.map(ano => corpus.filter(i => i.season_year === ano));
-  const generosTop = contar(corpus, i => i.genres).slice(0, 6).map(g => g[0]);
-  const decadas = [...new Set(anos.map(a => Math.floor(a / 10) * 10))];
-  const linhasDecada = generosTop.map(g => [g, ...decadas.map(d => {
-    const recorte = corpus.filter(i => i.season_year >= d && i.season_year < d + 10);
-    const total = recorte.filter(i => (i.genres || []).includes(g)).length;
-    return recorte.length ? fmt(total / recorte.length * 100, 0) + '%' : '-';
-  })]);
-  const contagens = historico.map(s => s.count);
+function PaginaTendencias({ resumo, previsao }) {
+  const t = resumo.tendencias;
+  const linhasDecada = t.linhas_decada.map(linha => [linha[0],
+    ...linha.slice(1).map(v => v == null ? '-' : v + '%')]);
   return html`<div class="pilha">
     <${CabecalhoPagina} titulo="Tendências"
       descricao="Como volume, nota e gêneros mudaram ao longo dos anos, e o que o motor em Rust espera da próxima temporada." />
     <${Kpis} itens=${[
-      ['Anos cobertos', anos[0] + ' a ' + anos[anos.length - 1]],
-      ['Média recente', fmt(media(contagens.slice(-4)), 0) + ' animes por temporada'],
+      ['Anos cobertos', t.anos[0] + ' a ' + t.anos[t.anos.length - 1]],
+      ['Média recente', fmt(media(t.contagens.slice(-4)), 0) + ' animes por temporada'],
       ['Previsão da próxima temporada', previsao ? fmt(previsao.previsao, 0) + ' animes' : '-'],
       ['Intervalo de 80%', previsao ? fmt(previsao.intervalo80[0], 0) + ' a ' + fmt(previsao.intervalo80[1], 0) : '-'],
       ['Erro típico (RMSE)', previsao ? fmt(previsao.rmse) : '-']
     ]} />
     <main class="grade grade-3">
       <${Grafico} titulo="Lançamentos por ano" unidade="animes"
-        dados=${anos.map((ano, i) => [String(ano), porAno[i].length])} limite=${30} />
+        dados=${t.anos.map((ano, i) => [String(ano), t.lancamentos[i]])} limite=${30} />
       <${Grafico} titulo="Nota média por ano" unidade="pontos de 0 a 100"
-        dados=${anos.map((ano, i) => [String(ano),
-          Math.round(media(porAno[i].map(x => x.average_score).filter(x => x != null)))])} limite=${30} />
+        dados=${t.anos.map((ano, i) => [String(ano), t.nota_media[i]])} limite=${30} />
       <${Grafico} titulo="Estúdios ativos por ano" unidade="estúdios"
-        dados=${anos.map((ano, i) => [String(ano), contar(porAno[i], x => x.studios).length])} limite=${30} />
+        dados=${t.anos.map((ano, i) => [String(ano), t.estudios[i]])} limite=${30} />
       <${Grafico} titulo="Adultos por ano" unidade="animes"
-        dados=${anos.map((ano, i) => [String(ano), porAno[i].filter(x => x.is_adult).length])} limite=${30} />
+        dados=${t.anos.map((ano, i) => [String(ano), t.adultos[i]])} limite=${30} />
     </main>
     <${Tabela} titulo="Participação dos gêneros líderes por década"
-      colunas=${['Gênero', ...decadas.map(d => d + 's')]} linhas=${linhasDecada}
+      colunas=${['Gênero', ...t.decadas.map(d => d + 's')]} linhas=${linhasDecada}
       nota="Percentual dos animes da década que carregam o gênero. Um anime pode ter vários gêneros, então a soma passa de 100%." />
     <section class="painel">
       <h2>Como ler a previsão</h2>
-      <p class="text-sm">Motor em Rust com Holt amortecido ETS(A,Ad,N) misturado ao sazonal ingênuo, treinado nas ${historico.length} temporadas coletadas. A previsão é o centro esperado e o intervalo de 80% mostra a faixa mais provável. RMSE é o erro típico em temporadas passadas.</p>
+      <p class="text-sm">Motor em Rust com Holt amortecido ETS(A,Ad,N) misturado ao sazonal ingênuo, treinado nas ${resumo.temporadas} temporadas coletadas. A previsão é o centro esperado e o intervalo de 80% mostra a faixa mais provável. RMSE é o erro típico em temporadas passadas.</p>
     </section>
   </div>`;
 }
 
-function PaginaRelacoes({ corpus, relacoes }) {
-  const populares = [...corpus].sort((a, b) => (b.popularity || 0) - (a.popularity || 0));
+const cacheFragmentos = new Map();
+function buscarFragmento(caminho) {
+  if (!cacheFragmentos.has(caminho)) {
+    cacheFragmentos.set(caminho, fetch(caminho).then(async resposta => {
+      if (!resposta.ok) throw new Error(caminho + ': ' + resposta.status);
+      return resposta.json();
+    }));
+  }
+  return cacheFragmentos.get(caminho);
+}
+function decodificarLinhas(dados) {
+  return (dados.items || []).map(linha => {
+    const item = Object.fromEntries(dados.campos.map((campo, i) => [campo, linha[i]]));
+    item._busca = (item.title_romaji || '').toLowerCase();
+    return item;
+  });
+}
+async function carregarDetalhes(ids) {
+  const restos = [...new Set(ids.map(id => id % 32))];
+  const fragmentos = await Promise.all(restos.map(r =>
+    buscarFragmento(`data/frag/item-${String(r).padStart(2, '0')}.json`)));
+  const mapa = new Map();
+  for (const fragmento of fragmentos) {
+    for (const [id, linha] of Object.entries(fragmento.items || {})) {
+      mapa.set(Number(id), Object.fromEntries(
+        fragmento.campos.map((campo, i) => [campo, linha[i]])));
+    }
+  }
+  return mapa;
+}
+async function carregarVizinhos(ids) {
+  const restos = [...new Set(ids.map(id => id % 64))];
+  const fragmentos = await Promise.all(restos.map(r =>
+    buscarFragmento(`data/frag/viz-${String(r).padStart(2, '0')}.json`)));
+  const mapa = {};
+  for (const fragmento of fragmentos) {
+    for (const [id, linhas] of Object.entries(fragmento)) {
+      mapa[id] = linhas.map(l => ({
+        id: l[0], pontos: l[1], porque: l[2],
+        item: { id: l[0], title_romaji: l[3], season: l[4], season_year: l[5],
+          format: l[6], episodes: l[7], average_score: l[8], popularity: l[9],
+          genres: l[10], studios: l[11] }
+      }));
+    }
+  }
+  return mapa;
+}
+let promessaSupabase = null;
+function carregarScript(src) {
+  return new Promise((resolve, reject) => {
+    const script = document.createElement('script');
+    script.src = src; script.onload = resolve; script.onerror = reject;
+    document.head.appendChild(script);
+  });
+}
+function obterClienteSupabase() {
+  if (!promessaSupabase) {
+    promessaSupabase = (async () => {
+      await carregarScript('assets/supabase-config.js');
+      const cfg = window.SUPABASE_CONFIG || {};
+      if (!cfg.url || !cfg.anonKey) return null;
+      await carregarScript('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2');
+      return window.supabase ? window.supabase.createClient(cfg.url, cfg.anonKey) : null;
+    })().catch(() => null);
+  }
+  return promessaSupabase;
+}
+function useClienteSupabase() {
+  const [estado, setEstado] = useState({ cliente: null, pronto: false });
+  useEffect(() => {
+    let vivo = true;
+    obterClienteSupabase().then(cliente => { if (vivo) setEstado({ cliente, pronto: true }); });
+    return () => { vivo = false; };
+  }, []);
+  return estado;
+}
+function useBuscaDebounced(busca, espera = 150) {
+  const [termo, setTermo] = useState('');
+  useEffect(() => {
+    const timer = setTimeout(() => setTermo(busca.trim().toLowerCase()), espera);
+    return () => clearTimeout(timer);
+  }, [busca]);
+  return termo;
+}
+
+function PaginaRelacoes({ corpus, resumo }) {
   const [busca, setBusca] = useState('');
-  const [selecionado, setSelecionado] = useState(populares[0]?.id);
-  const porId = new Map(corpus.map(i => [i.id, i]));
-  const anime = porId.get(selecionado) || populares[0];
-  const vizinhos = (relacoes?.vizinhos?.[String(anime?.id)] || [])
-    .map(v => ({ ...v, item: porId.get(v.id) })).filter(v => v.item);
-  const resultados = busca.trim()
-    ? corpus.filter(i => (i.title_romaji || '').toLowerCase().includes(busca.toLowerCase()))
-        .sort((a, b) => (b.popularity || 0) - (a.popularity || 0)).slice(0, 8)
-    : [];
-  const metricas = relacoes?.metricas || {};
+  const termo = useBuscaDebounced(busca);
+  const [selecionado, setSelecionado] = useState(corpus[0]?.id);
+  const [detalhe, setDetalhe] = useState(null);
+  const [vizinhos, setVizinhos] = useState([]);
+  const base = useMemo(() => corpus.find(i => i.id === selecionado) || corpus[0], [corpus, selecionado]);
+  const anime = detalhe && detalhe.id === base?.id ? detalhe : base;
+  useEffect(() => {
+    if (!base) return;
+    let vivo = true;
+    Promise.all([carregarDetalhes([base.id]), carregarVizinhos([base.id])])
+      .then(([detalhes, mapaVizinhos]) => {
+        if (!vivo) return;
+        setDetalhe(detalhes.get(base.id) || base);
+        setVizinhos(mapaVizinhos[String(base.id)] || []);
+      }).catch(() => { if (vivo) setVizinhos([]); });
+    return () => { vivo = false; };
+  }, [base?.id]);
+  const resultados = useMemo(() => termo
+    ? corpus.filter(i => i._busca.includes(termo)).slice(0, 8) : [], [corpus, termo]);
+  const metricas = resumo.metricas || {};
   const validacao = metricas.validacao || {};
   return html`<div class="pilha">
     <${CabecalhoPagina} titulo="Relações entre animes"
       descricao="Escolha um anime e veja os 10 vizinhos mais parecidos no mapa TF-IDF, com os motivos de cada relação." />
     <${Kpis} itens=${[
-      ['Animes no mapa', corpus.length],
+      ['Animes no mapa', resumo.total],
       ['Vizinhos por anime', metricas.vizinhos_por_anime || 10],
       ['Cobertura', metricas.cobertura == null ? '-' : fmt(metricas.cobertura * 100, 0) + '%'],
       ['Similaridade média do top-10', fmt(metricas.similaridade_media_top_k, 3)],
       ['Recall@10', fmt(validacao.recall_top_k, 3)],
-      ['Atributos do modelo', relacoes?.corpus?.atributos || '-']
+      ['Atributos do modelo', resumo.corpus?.atributos || '-']
     ]} />
     <section class="painel">
       <label class="campo campo-largo">Buscar anime
         <input class="busca" placeholder="Ex.: Cowboy Bebop" value=${busca}
           onInput=${e => setBusca(e.target.value)} /></label>
-      ${busca.trim() && resultados.length === 0 && html`
+      ${termo && resultados.length === 0 && html`
         <p class="nota-secao">Nenhum título com esse nome no corpus. Tente o nome em romaji.</p>`}
       <div class="flex flex-wrap gap-2 mt-3">
         ${resultados.map(i => html`
@@ -424,13 +501,13 @@ function PaginaRelacoes({ corpus, relacoes }) {
         <p class="text-sm">${rotuloTemporada({ season: anime.season, season_year: anime.season_year })} · ${anime.format || '-'} · ${anime.episodes ?? '-'} episódios · nota ${anime.average_score ?? '-'}</p>
         <p class="text-sm">Estúdio: ${(anime.studios || []).join(', ') || '-'}</p>
         <p class="text-sm">Gêneros: ${(anime.genres || []).join(', ') || '-'}</p>
-        <p class="text-sm">Temas: ${(anime.tags || []).slice(0, 8).map(nomeTag).join(', ') || '-'}</p>
+        <p class="text-sm">Temas: ${(anime.tags || []).slice(0, 8).map(nomeTag).join(', ') || 'carregando...'}</p>
         <p class="nota-secao">Similaridade é o cosseno entre vetores TF-IDF ponderados por campo. Franquia pesa mais, depois gênero, estúdio e tema. Clique num vizinho para explorar a partir dele.</p>
       </section>
       <section class="painel">
         <h2>Vizinhos mais parecidos</h2>
         ${vizinhos.length === 0
-          ? html`<p class="text-sm">Sem vizinhos calculados para este anime.</p>`
+          ? html`<p class="text-sm">Carregando vizinhos...</p>`
           : html`<ol class="space-y-3">
             ${vizinhos.map((v, idx) => html`
               <li class="flex items-baseline gap-3" title="${v.item.title_romaji}: similaridade ${v.pontos}">
@@ -448,12 +525,6 @@ function PaginaRelacoes({ corpus, relacoes }) {
   </div>`;
 }
 
-function clienteSupabase() {
-  const cfg = window.SUPABASE_CONFIG || {};
-  return cfg.url && cfg.anonKey && window.supabase
-    ? window.supabase.createClient(cfg.url, cfg.anonKey) : null;
-}
-
 function pesoHistorico(entrada) {
   if (entrada.favorito) return 2;
   if (entrada.nota != null) return (entrada.nota - 60) / 20;
@@ -463,46 +534,6 @@ function pesoHistorico(entrada) {
 function nomeTag(tag) {
   if (Array.isArray(tag)) return tag[0];
   return typeof tag === 'string' ? tag : tag?.name;
-}
-
-function decodificarRelacoes(dados) {
-  if (!dados) return null;
-  if (dados.campos_items && Array.isArray(dados.items?.[0])) {
-    dados.items = dados.items.map(linha => Object.fromEntries(
-      dados.campos_items.map((campo, indice) => [campo, linha[indice]])
-    ));
-  }
-  if (dados.vizinhos) {
-    for (const [id, linhas] of Object.entries(dados.vizinhos)) {
-      dados.vizinhos[id] = linhas.map(linha => Array.isArray(linha)
-        ? { id: linha[0], pontos: linha[1], porque: linha[2] }
-        : linha);
-    }
-  }
-  return dados;
-}
-
-function historicoDoCorpus(corpus) {
-  const ordem = { WINTER: 0, SPRING: 1, SUMMER: 2, FALL: 3 };
-  const mapa = new Map();
-  for (const item of corpus) {
-    if (!item.season || !item.season_year) continue;
-    const chave = `${item.season}-${item.season_year}`;
-    if (!mapa.has(chave)) {
-      mapa.set(chave, {
-        season: item.season,
-        season_year: item.season_year,
-        collected_at: '',
-        count: 0,
-        items: []
-      });
-    }
-    const snap = mapa.get(chave);
-    snap.items.push(item);
-    snap.count += 1;
-  }
-  return [...mapa.values()].sort((a, b) =>
-    a.season_year - b.season_year || ordem[a.season] - ordem[b.season]);
 }
 
 function historicoDoUsuario(corpus, favoritos, assistidos) {
@@ -562,15 +593,16 @@ function TabelaCruzada({ titulo, historico, linha, coluna }) {
   return html`<${Tabela} titulo=${titulo} colunas=${['', ...colunasTop]} linhas=${linhas} />`;
 }
 
-function recomendarPorRelacoes(historico, corpus, relacoes, limite = 12) {
-  const porId = new Map(corpus.map(item => [item.id, item]));
+function recomendarPorRelacoes(historico, vizinhosPorId, limite = 12) {
+  const candidatos = new Map();
   const vistos = new Set(historico.map(item => item.id));
   const pontos = new Map();
   const motivos = new Map();
   for (const entrada of historico) {
     const peso = pesoHistorico(entrada);
-    for (const vizinho of relacoes?.vizinhos?.[String(entrada.id)] || []) {
-      if (vistos.has(vizinho.id) || !porId.has(vizinho.id)) continue;
+    for (const vizinho of vizinhosPorId?.[String(entrada.id)] || []) {
+      if (vistos.has(vizinho.id) || !vizinho.item) continue;
+      candidatos.set(vizinho.id, vizinho.item);
       const contribuicao = peso * vizinho.pontos;
       pontos.set(vizinho.id, (pontos.get(vizinho.id) || 0) + contribuicao);
       const lista = motivos.get(vizinho.id) || [];
@@ -588,7 +620,7 @@ function recomendarPorRelacoes(historico, corpus, relacoes, limite = 12) {
         if (!fatores.some(([nome]) => nome === motivo)) fatores.push([motivo, Math.round(valor * 100) / 100]);
         if (fatores.length === 4) break;
       }
-      return [porId.get(id), Math.round(total * 100) / 100, fatores];
+      return [candidatos.get(id), Math.round(total * 100) / 100, fatores];
     });
 }
 
@@ -612,13 +644,13 @@ function ListaRecomendacoes({ titulo, recomendados }) {
     </section>`;
 }
 
-function PaginaRecomendacao({ items, corpus, relacoes }) {
-  const candidatos = corpus?.length ? corpus : items;
+function PaginaRecomendacao({ corpus }) {
+  const candidatos = corpus;
   const [favoritos, setFavoritos] = useState(() => new Set());
   const [assistidos, setAssistidos] = useState([]);
   const [usuario, setUsuario] = useState(null);
   const [busca, setBusca] = useState('');
-  const cliente = clienteSupabase();
+  const { cliente } = useClienteSupabase();
   useEffect(() => {
     if (!cliente) return;
     (async () => {
@@ -634,12 +666,12 @@ function PaginaRecomendacao({ items, corpus, relacoes }) {
         if (ass.data) setAssistidos(ass.data);
       }
     })();
-  }, []);
-  const historico = historicoDoUsuario(candidatos, favoritos, assistidos);
-  const populares = [...candidatos]
-    .filter(item => !busca || (item.title_romaji || '').toLowerCase().includes(busca.toLowerCase()))
-    .sort((a, b) => (b.popularity || 0) - (a.popularity || 0))
-    .slice(0, 24);
+  }, [cliente]);
+  const historico = useMemo(() => historicoDoUsuario(candidatos, favoritos, assistidos), [candidatos, favoritos, assistidos]);
+  const termo = useBuscaDebounced(busca);
+  const populares = useMemo(() => (termo
+    ? candidatos.filter(item => item._busca.includes(termo))
+    : candidatos).slice(0, 24), [candidatos, termo]);
   const alternar = async id => {
     const tinha = favoritos.has(id);
     setFavoritos(prev => {
@@ -652,10 +684,20 @@ function PaginaRecomendacao({ items, corpus, relacoes }) {
       else await cliente.from('favoritos').insert({ usuario_id: usuario.id, anime_id: id });
     }
   };
-  const recomendados = historico.length === 0
-    ? [...candidatos].sort((a, b) => (b.average_score || 0) - (a.average_score || 0)).slice(0, 12)
-        .map(c => [c, null, [['popular bem avaliado', 0]]])
-    : recomendarPorRelacoes(historico, candidatos, relacoes, 12);
+  const [recomendados, setRecomendados] = useState([]);
+  useEffect(() => {
+    if (historico.length === 0) {
+      setRecomendados([...candidatos]
+        .sort((a, b) => (b.average_score || 0) - (a.average_score || 0)).slice(0, 12)
+        .map(c => [c, null, [['popular bem avaliado', 0]]]));
+      return;
+    }
+    let vivo = true;
+    carregarVizinhos(historico.map(item => item.id))
+      .then(mapa => { if (vivo) setRecomendados(recomendarPorRelacoes(historico, mapa, 12)); })
+      .catch(() => { if (vivo) setRecomendados([]); });
+    return () => { vivo = false; };
+  }, [historico]);
   return html`<div class="pilha">
     <${CabecalhoPagina} titulo="Para você"
       descricao="Marque favoritos e o modelo agrega os vizinhos mais parecidos de cada um. Logado, suas listas do perfil entram sozinhas." />
@@ -679,7 +721,7 @@ function PaginaRecomendacao({ items, corpus, relacoes }) {
   </div>`;
 }
 
-function PaginaPerfil({ corpus, relacoes }) {
+function PaginaPerfil({ corpus, resumo }) {
   const [email, setEmail] = useState('');
   const [senha, setSenha] = useState('');
   const [usuario, setUsuario] = useState(null);
@@ -687,7 +729,7 @@ function PaginaPerfil({ corpus, relacoes }) {
   const [favoritos, setFavoritos] = useState(() => new Set());
   const [assistidos, setAssistidos] = useState([]);
   const [busca, setBusca] = useState('');
-  const cliente = clienteSupabase();
+  const { cliente, pronto } = useClienteSupabase();
   const configurado = Boolean(cliente);
 
   const carregarListas = async user => {
@@ -709,7 +751,23 @@ function PaginaPerfil({ corpus, relacoes }) {
       setUsuario(user);
       await carregarListas(user);
     });
-  }, []);
+  }, [cliente]);
+
+  const termoBusca = useBuscaDebounced(busca);
+  const [detalhes, setDetalhes] = useState(new Map());
+  const [vizinhosPorId, setVizinhosPorId] = useState({});
+  const idsChave = [...favoritos, ...assistidos.map(l => l.anime_id)].join(',');
+  useEffect(() => {
+    const ids = idsChave ? [...new Set(idsChave.split(',').map(Number))] : [];
+    if (!ids.length) { setDetalhes(new Map()); setVizinhosPorId({}); return; }
+    let vivo = true;
+    Promise.all([carregarDetalhes(ids), carregarVizinhos(ids)])
+      .then(([mapaDetalhes, mapaVizinhos]) => {
+        if (!vivo) return;
+        setDetalhes(mapaDetalhes); setVizinhosPorId(mapaVizinhos);
+      }).catch(() => {});
+    return () => { vivo = false; };
+  }, [idsChave]);
 
   const agir = async acao => {
     if (!cliente) return;
@@ -777,6 +835,11 @@ function PaginaPerfil({ corpus, relacoes }) {
     await cliente.from('assistidos').upsert({ usuario_id: usuario.id, anime_id: id, nota });
   };
 
+  if (!pronto) return html`
+    <section class="painel" aria-busy="true">
+      <h2>Meu perfil</h2>
+      <p class="text-sm">Carregando login...</p>
+    </section>`;
   if (!configurado) return html`
     <section class="painel">
       <h2>Meu perfil</h2>
@@ -821,12 +884,14 @@ function PaginaPerfil({ corpus, relacoes }) {
     </section>
     </div>`;
 
-  const historico = historicoDoUsuario(corpus, favoritos, assistidos);
+  const historicoBase = historicoDoUsuario(corpus, favoritos, assistidos);
+  const historico = historicoBase.map(item => ({ ...(detalhes.get(item.id) || item),
+    favorito: item.favorito, assistido: item.assistido, nota: item.nota }));
   const idsHistorico = new Set(historico.map(item => item.id));
   const relacoesInternas = [];
   const paresVistos = new Set();
   for (const item of historico) {
-    for (const vizinho of relacoes?.vizinhos?.[String(item.id)] || []) {
+    for (const vizinho of vizinhosPorId[String(item.id)] || []) {
       if (!idsHistorico.has(vizinho.id)) continue;
       const chave = [item.id, vizinho.id].sort((a, b) => a - b).join('-');
       if (paresVistos.has(chave)) continue;
@@ -841,10 +906,9 @@ function PaginaPerfil({ corpus, relacoes }) {
     }
   }
   relacoesInternas.sort((a, b) => b[2] - a[2]);
-  const recomendados = recomendarPorRelacoes(historico, corpus, relacoes, 12);
-  const resultadosBusca = busca.trim()
-    ? corpus.filter(item => (item.title_romaji || '').toLowerCase().includes(busca.toLowerCase()))
-        .sort((a, b) => (b.popularity || 0) - (a.popularity || 0)).slice(0, 12)
+  const recomendados = recomendarPorRelacoes(historico, vizinhosPorId, 12);
+  const resultadosBusca = termoBusca
+    ? corpus.filter(item => item._busca.includes(termoBusca)).slice(0, 12)
     : [];
   const notasUsuario = assistidos.map(linha => linha.nota).filter(nota => nota != null);
   const kpis = [
@@ -853,7 +917,7 @@ function PaginaPerfil({ corpus, relacoes }) {
     ['No corpus', historico.length],
     ['Nota média sua', notasUsuario.length ? fmt(media(notasUsuario)) : '-'],
     ['Relações internas', relacoesInternas.length],
-    ['Animes no corpus', corpus.length]
+    ['Animes no corpus', resumo.total]
   ];
 
   return html`<div class="pilha">
@@ -969,9 +1033,7 @@ function PaginaChat() {
   const [nome, setNome] = useState('');
   const [usuario, setUsuario] = useState(null);
   const [aviso, setAviso] = useState('');
-  const cfg = window.SUPABASE_CONFIG || {};
-  const cliente = cfg.url && cfg.anonKey && window.supabase
-    ? window.supabase.createClient(cfg.url, cfg.anonKey) : null;
+  const { cliente } = useClienteSupabase();
   useEffect(() => {
     if (!cliente) return;
     let canal;
@@ -988,7 +1050,7 @@ function PaginaChat() {
         .subscribe();
     })();
     return () => { if (canal) cliente.removeChannel(canal); };
-  }, []);
+  }, [cliente]);
   const enviar = async () => {
     if (!cliente || !texto.trim()) return;
     if (!usuario) { setAviso('Entre em Meu perfil, nem que seja como visitante, para falar na comunidade, pyon pyon.'); return; }
@@ -1026,38 +1088,39 @@ function PaginaChat() {
 }
 
 function App() {
-  const [historico, setHistorico] = useState(null);
-  const [relacoes, setRelacoes] = useState(null);
+  const [resumo, setResumo] = useState(null);
+  const [corpus, setCorpus] = useState(null);
+  const [listas, setListas] = useState(null);
   const [previsao, setPrevisao] = useState(null);
   const [erro, setErro] = useState(null);
   const pagina = document.body.dataset.pagina || 'inicio';
   useEffect(() => {
     (async () => {
       try {
-        const resposta = await fetch('data/relacoes.json');
-        if (!resposta.ok) throw new Error('data/relacoes.json: ' + resposta.status);
-        const dados = decodificarRelacoes(await resposta.json());
-        setRelacoes(dados);
-        setHistorico(historicoDoCorpus(dados.items || []));
-        try {
-          const respPrev = await fetch('data/previsao.json');
-          if (respPrev.ok) setPrevisao(await respPrev.json());
-        } catch (e) { /* previsao opcional */ }
+        const dadosResumo = await buscarFragmento('data/frag/resumo.json');
+        setResumo(dadosResumo);
+        if (pagina === 'catalogo') {
+          const dados = await buscarFragmento('data/frag/catalogo.json');
+          setListas(dados); setCorpus(decodificarLinhas(dados));
+        } else if (['relacoes', 'para-voce', 'perfil'].includes(pagina)) {
+          setCorpus(decodificarLinhas(await buscarFragmento('data/frag/busca.json')));
+        } else if (pagina === 'tendencias') {
+          try { setPrevisao(await buscarFragmento('data/previsao.json')); } catch (e) { /* opcional */ }
+        }
       } catch (e) { setErro(String(e)); }
     })();
-  }, []);
+  }, [pagina]);
   if (erro) return html`<div class="painel">
     <p class="font-bold text-rosaforte">Nao consegui carregar os dados, Mateus-san ToT</p>
     <p class="text-sm mt-2">${erro}</p>
     <button class="mt-4 px-4 py-2 rounded-full bg-rosaforte text-white" onClick=${() => location.reload()}>Tentar de novo</button>
   </div>`;
-  if (!historico) return html`<div class="pilha" aria-busy="true">
+  if (!resumo) return html`<div class="pilha" aria-busy="true">
     <p class="font-bold">Carregando, pyon pyon...</p>
     ${[1,2,3].map(() => html`<div class="esqueleto"></div>`)}
   </div>`;
-  const snap = historico[historico.length - 1];
-  const items = snap.items;
-  const corpus = relacoes?.items?.length ? relacoes.items : historico.flatMap(s => s.items);
+  const snap = resumo.atual;
+  const precisaCorpus = ['catalogo', 'relacoes', 'para-voce', 'perfil'].includes(pagina);
   return html`
     <header class="topo">
       <div class="marca">
@@ -1065,7 +1128,7 @@ function App() {
         <p>Corpus, padrões, relações e seus gostos em anime, de 2005 até a próxima temporada.</p>
       </div>
       <p class="selo-corpus" title="Temporada atual e tamanho do corpus">
-        ${rotuloTemporada(snap)} · ${snap.count} animes · ${historico.length} temporadas · ${corpus.length} no corpus
+        ${rotuloTemporada(snap)} · ${snap.count} animes · ${resumo.temporadas} temporadas · ${resumo.total} no corpus
       </p>
       <nav class="navegacao" aria-label="Páginas">
         ${GRUPOS_NAV.map(([grupo, paginas]) => html`
@@ -1076,15 +1139,19 @@ function App() {
           </span>`)}
       </nav>
     </header>
-    ${pagina === 'inicio' && html`<${PaginaInicio} historico=${historico} corpus=${corpus} relacoes=${relacoes} />`}
-    ${pagina === 'catalogo' && html`<${PaginaCatalogo} corpus=${corpus} />`}
-    ${pagina === 'temporadas' && html`<${PaginaTemporadas} historico=${historico} />`}
-    ${pagina === 'estudios' && html`<${PaginaEstudios} corpus=${corpus} atual=${items} rotuloAtual=${rotuloTemporada(snap)} />`}
-    ${pagina === 'generos' && html`<${PaginaGeneros} corpus=${corpus} atual=${items} rotuloAtual=${rotuloTemporada(snap)} />`}
-    ${pagina === 'tendencias' && html`<${PaginaTendencias} historico=${historico} corpus=${corpus} previsao=${previsao} />`}
-    ${pagina === 'relacoes' && html`<${PaginaRelacoes} corpus=${corpus} relacoes=${relacoes} />`}
-    ${pagina === 'para-voce' && html`<${PaginaRecomendacao} items=${items} corpus=${corpus} relacoes=${relacoes} />`}
-    ${pagina === 'perfil' && html`<${PaginaPerfil} corpus=${corpus} relacoes=${relacoes} />`}
+    ${precisaCorpus && !corpus && html`<div class="pilha" aria-busy="true">
+      <p class="font-bold">Carregando dados desta página, pyon pyon...</p>
+      ${[1,2].map(() => html`<div class="esqueleto"></div>`)}
+    </div>`}
+    ${pagina === 'inicio' && html`<${PaginaInicio} resumo=${resumo} />`}
+    ${pagina === 'catalogo' && corpus && html`<${PaginaCatalogo} corpus=${corpus} listas=${listas} />`}
+    ${pagina === 'temporadas' && html`<${PaginaTemporadas} resumo=${resumo} />`}
+    ${pagina === 'estudios' && html`<${PaginaEstudios} resumo=${resumo} rotuloAtual=${rotuloTemporada(snap)} />`}
+    ${pagina === 'generos' && html`<${PaginaGeneros} resumo=${resumo} rotuloAtual=${rotuloTemporada(snap)} />`}
+    ${pagina === 'tendencias' && html`<${PaginaTendencias} resumo=${resumo} previsao=${previsao} />`}
+    ${pagina === 'relacoes' && corpus && html`<${PaginaRelacoes} corpus=${corpus} resumo=${resumo} />`}
+    ${pagina === 'para-voce' && corpus && html`<${PaginaRecomendacao} corpus=${corpus} />`}
+    ${pagina === 'perfil' && corpus && html`<${PaginaPerfil} corpus=${corpus} resumo=${resumo} />`}
     ${pagina === 'comunidade' && html`<${PaginaChat} />`}
     <footer class="rodape">
       <span>Lynnq-tan com Mateus, doki doki.</span>

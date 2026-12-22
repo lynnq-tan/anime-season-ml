@@ -13,8 +13,9 @@ Interface ao vivo: https://lynnq-tan.github.io/anime-season-ml/
 - `src/relations.py`: modelo de relações entre animes com vetores TF-IDF ponderados por campo, similaridade cosseno e vizinhos top-10. Gera `data/relacoes.json`, com corpus deduplicado, motivos de cada relação, cobertura e validação por recall de relações diretas da AniList sem usar franquia como atributo.
 - `engine/`: motor de inferência em Rust sem dependências. Holt amortecido ETS(A,Ad,N) misturado ao sazonal ingênuo, previsão da próxima temporada com intervalos de 80% e 95% em `data/previsao.json`.
 - `src/recommend.py`: recomendação por favoritos e assistidos. Perfil de gosto com pesos por gênero, tema, estúdio, formato e fonte, agregação dos vizinhos do modelo de relações, ranking com explicação e cold start com os populares bem avaliados.
-- Páginas HTML separadas em Preact e Tailwind via CDN, paleta rosinha, vidro fosco, botões molhados com reflexo e grades densas, agrupadas por intenção na navegação. Número visível, unidade e tooltip em todos os gráficos.
+- Páginas HTML separadas em Preact com CSS local, paleta rosinha, vidro fosco, botões molhados com reflexo e grades densas, agrupadas por intenção na navegação. Número visível, unidade e tooltip em todos os gráficos.
 - `.github/workflows/ci.yml`: CI/CD desde o primeiro passo. Testes Python, sintaxe da interface e Rust em todo push; coleta, análise, relações e previsão semanais commitadas pelo pipeline; backfill manual retomável por anos ou ano inicial; interface no GitHub Pages.
+- `src/fragmentar.py`: fragmenta `data/relacoes.json` em `data/frag/` para cada página baixar só os dados que usa: resumo agregado, catálogo, busca leve e fragmentos de detalhe e vizinhos sob demanda. O Supabase só carrega nas páginas com login ou chat.
 - `docs/arquitetura.md`: documentação com UML em Mermaid (componentes, sequência semanal e modelo de dados).
 
 ## Mapa das páginas
@@ -45,6 +46,7 @@ o retorno dos logins sociais.
 python src/collect.py --from-season SPRING --from-year 2005 --season WINTER --year 2027 --skip-existing
 python src/analyze.py
 python src/relations.py data 10
+python src/fragmentar.py
 cargo run --release --manifest-path engine/Cargo.toml -- data/analise.json data/previsao.json
 python -m pytest tests/ -q
 cargo test --manifest-path engine/Cargo.toml

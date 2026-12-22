@@ -46,7 +46,7 @@ jobs:
       - name: Rodar testes
         run: python -m pytest tests/ -q
       - name: Compilar módulos Python
-        run: python -m py_compile src/collect.py src/analyze.py src/recommend.py src/relations.py
+        run: python -m py_compile src/collect.py src/analyze.py src/recommend.py src/relations.py src/fragmentar.py
       - name: Conferir sintaxe da interface
         run: node --check assets/app.js
       - name: Testar motor em Rust
@@ -87,6 +87,7 @@ jobs:
         run: |
           python src/analyze.py
           python src/relations.py data 10
+          python src/fragmentar.py
       - name: Prever próxima temporada com o motor em Rust
         if: always()
         run: cargo run --release --manifest-path engine/Cargo.toml -- data/analise.json data/previsao.json

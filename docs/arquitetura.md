@@ -16,7 +16,9 @@ flowchart LR
     Motor --> Previsao[(data/previsao.json)]
     Snapshots --> Relacoes[src/relations.py<br/>TF-IDF + cosseno top-k]
     Relacoes --> RelacoesJson[(data/relacoes.json<br/>corpus + vizinhos + métricas)]
-    RelacoesJson --> Interface[páginas HTML<br/>Preact + Tailwind via CDN]
+    RelacoesJson --> Fragmentar[src/fragmentar.py]
+    Fragmentar --> Frag[(data/frag/<br/>resumo, catálogo, busca, detalhe e vizinhos)]
+    Frag --> Interface[páginas HTML<br/>Preact + CSS local]
     Snapshots --> Interface
     Recomendacao[src/recommend.py<br/>perfil + vizinhos] -. mesma regra .-> Interface
     Supabase[(Supabase Auth + RLS<br/>favoritos e assistidos)] --> Interface
@@ -43,6 +45,7 @@ sequenceDiagram
     Cron->>Analise: analyze.py
     Analise->>Repo: data/analise.json
     Cron->>Repo: relations.py gera data/relacoes.json
+    Cron->>Repo: fragmentar.py gera data/frag/
     Cron->>Motor: cargo run -- data/analise.json
     Motor->>Repo: data/previsao.json
     Cron->>Repo: commit da coleta semanal

@@ -89,3 +89,37 @@ ol li{border-radius:12px;padding:4px 6px}ol li:hover{background:rgba(255,255,255
 .botao-titulo::after{display:none}
 .botao-titulo:hover{filter:none;transform:none;box-shadow:none;color:var(--rosa-fundo);text-decoration:underline}
 @media (max-width:640px){.grupo-nav{border-right:none;padding-right:0}.rotulo-grupo{width:100%}}
+
+/* Utilidades locais que substituem o Tailwind CDN no caminho critico. */
+.flex{display:flex}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.flex-1{flex:1 1 0%}
+.items-center{align-items:center}.items-baseline{align-items:baseline}.justify-between{justify-content:space-between}
+.gap-2{gap:.5rem}.gap-3{gap:.75rem}.block{display:block}.w-full{width:100%}.w-6{width:1.5rem}.w-20{width:5rem}.min-w-48{min-width:12rem}
+.px-2{padding-left:.5rem;padding-right:.5rem}.px-3{padding-left:.75rem;padding-right:.75rem}.px-4{padding-left:1rem;padding-right:1rem}
+.py-1{padding-top:.25rem;padding-bottom:.25rem}.py-1\.5{padding-top:.375rem;padding-bottom:.375rem}.py-2{padding-top:.5rem;padding-bottom:.5rem}
+.pr-2{padding-right:.5rem}.pr-4{padding-right:1rem}.pl-5{padding-left:1.25rem}
+.mb-1{margin-bottom:.25rem}.mb-2{margin-bottom:.5rem}.mr-3{margin-right:.75rem}.mt-2{margin-top:.5rem}
+.border{border:1px solid rgba(247,168,196,.6)}.border-b{border-bottom:1px solid rgba(253,231,240,.9)}
+.border-t{border-top:1px solid rgba(247,168,196,.5)}
+.border-rosa\/50{border-color:rgba(247,168,196,.5)}.border-rosa\/60{border-color:rgba(247,168,196,.6)}
+.border-rosaclaro{border-color:#fde7f0}.border-rosaforte{border-color:#d93d73}
+.bg-white{background-color:#fff}.bg-rosaclaro{background-color:#fde7f0}.bg-rosaforte{background-color:#d93d73}
+.text-white{color:#fff}.text-rosaforte{color:#d93d73}.text-left{text-align:left}.text-lg{font-size:1.125rem}
+.font-bold{font-weight:700}.font-semibold{font-weight:600}.font-black{font-weight:900}
+.font-mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.rounded-full{border-radius:999px}.rounded-lg{border-radius:.5rem}.rounded-xl{border-radius:.75rem}
+.overflow-y-auto{overflow-y:auto}.list-disc{list-style:disc}.list-decimal{list-style:decimal}
+.space-y-1>*+*{margin-top:.25rem}
+@media (min-width:640px){.sm\:flex-row{flex-direction:row}.sm\:w-40{width:10rem}}
+
+/* Desempenho: paineis fora da tela nao pintam, vidro mais barato no celular. */
+.painel,.kpi{content-visibility:auto;contain-intrinsic-size:auto 180px}
+.topo,.cabecalho-pagina,.cabecalho-perfil{content-visibility:visible}
+@media (max-width:768px){
+  body{background-attachment:scroll}
+  .topo{backdrop-filter:blur(8px) saturate(1.35);-webkit-backdrop-filter:blur(8px) saturate(1.35)}
+  .painel,.kpi,section,.rodape{backdrop-filter:blur(6px) saturate(1.3);-webkit-backdrop-filter:blur(6px) saturate(1.3);
+    box-shadow:0 4px 14px rgba(185,44,94,.12),inset 0 1px 0 #fff}
+  button,.botao-nav{box-shadow:inset 0 1px 0 #fff,inset 0 -6px 9px rgba(217,61,115,.14),0 2px 6px rgba(185,44,94,.16)}
+  .barra{transition:none}
+}
+@media (prefers-reduced-motion:reduce){.barra{transition:none}}
